@@ -27,3 +27,8 @@ I haven't found a way to allow only a single program using HttpListener through 
 1. mv <release_dir> /var/db/plex_requests
 1. screen mono /var/db/plex_requests/PlexRequests.exe
 1. dedatch screen with ctrl + a d
+
+### How can I change the port of Plex Requests.Net without actually launching the application?
+You can do this by passing a valid port via the command line/terminal e.g. `PlexRequests.exe 8080`.
+
+This will start the application up on port 8080 but it will not save this port to the settings. So if you then launch the application without passing in the port like the above it will go back to the old settings.
