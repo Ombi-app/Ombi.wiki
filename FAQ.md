@@ -1,5 +1,3 @@
-# FAQ
-
 Here are some frequently asked questions! 
 If you feel like there should be something added please edit this page!
 
