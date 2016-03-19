@@ -1,6 +1,11 @@
 Here are some frequently asked questions! 
 If you feel like there should be something added please edit this page!
 
+### How can I upgrade to the newest version of Plex Requests.Net?
+So you need to download the latest release (You can find this in the Status settings page).
+Once you have downloaded the latests `.zip` (Unblock if on Windows) you can then just overwrite your previous install directory. All your settings will stay, since Plex Requests.Net creates a Database when it starts (`PlexRequests.sqlite`), so you will not be overwriting the database (which contains all of your settings).
+
+
 ### I'm getting a 500 Internal Server error on launching Plex Requests.Net
 This is because you never unblocked the `.zip` file!
 
