@@ -5,12 +5,15 @@ If you feel like there should be something added please edit this page!
 So you need to download the latest release (You can find this in the Status settings page).
 Once you have downloaded the latests `.zip` (Unblock if on Windows) you can then just overwrite your previous install directory. All your settings will stay, since Plex Requests.Net creates a Database when it starts (`PlexRequests.sqlite`), so you will not be overwriting the database (which contains all of your settings).
 
+***
 
 ### I'm getting a 500 Internal Server error on launching Plex Requests.Net
 This is because you never unblocked the `.zip` file!
 
 You will need to Right Click the `.zip` > Properties > Unblock.
 You can now extract the `.zip` and run PlexRequests.Net !
+
+***
 
 ### I am having issues allowing Plex Requests.Net through my firewall
 This is because HttpListener is built on top of http.sys which will listen on the port you specified on behalf of your program.
@@ -20,7 +23,9 @@ I haven't found a way to allow only a single program using HttpListener through 
  - Entering typing system in the field "This program" in the tab "Program and services"
  - Selecting protocol type TCP in the tab "Protocols and Ports" together with the port you will be listening on
 
-### How can I run this on FreeBSD
+***
+
+### How can I run this on FreeBSD - Thanks to [derblub](https://www.reddit.com/user/derblub)
 
 1. Create a new standard 64bit jail
 1. SSH into your freenas server
@@ -33,7 +38,34 @@ I haven't found a way to allow only a single program using HttpListener through 
 1. screen mono /var/db/plex_requests/PlexRequests.exe
 1. dedatch screen with ctrl + a d
 
+***
+
 ### How can I change the port of Plex Requests.Net without actually launching the application?
 You can do this by passing a valid port via the command line/terminal e.g. `PlexRequests.exe 8080`.
 
 This will start the application up on port 8080 but it will not save this port to the settings. So if you then launch the application without passing in the port like the above it will go back to the old settings.
+
+***
+
+### How to run PlexRequests.Net with [NSSM](https://nssm.cc/) - Thanks [theginger3469](https://www.reddit.com/user/theginger3469):
+1. Hit Windows Key
+1. Type "CMD" (Command Prompt should pop up as top hit)
+1. Right click the CMD result and select "Run as Administrator" OR Ctrl+Shift+Enter (This will start it as admin as well)
+1. Navigate to where you have NSSM (For me its "CD C:\nssm\win64\")
+1. type "nssm install plexrequest" (it will pop up the NSSM GUI)
+1. In the Application tab select the `...` next to Path.
+1. Navigate to where you unzipped `PlexRequest.exe` and select it.
+1. Notice that the Path is the path to PlexRequest.exe and Start directory should be the directory that PlexRequest.exe resides in.
+1. In the same CMD admin window type "nssm start plexrequest"
+1. Click Install Service
+1. Type "nssm start plexrequest"
+1. Enjoy!
+
+> Useful CMD commands for plexrequest:
+* "nssm status plexrequest" - status of the service
+* "nssm stop plexrequest" - stops the service
+* "nssm start plexrequest" - starts the service
+* "nssm restart plexrequest" - restarts the service
+All of these assuming you named the service plexrequest and your cmd session is navigated to where you have nssm installed.
+
+***
