@@ -15,6 +15,21 @@ You can now extract the `.zip` and run PlexRequests.Net !
 
 ***
 
+### I am getting `Access is denied` in the console window when running as non-admin. 
+If you want to run Plex Requests.Net as a non administrator, you will need to add a URL reservation for the port Plex Requests.Net is listening on.
+
+You can do this with the following command in an admin cmd window:
+
+    netsh http add urlacl url=http://+:8080/ user=DOMAIN\username
+Replace `8080` with the port you plan running Plex Requests.Net under, and also replace `DOMAIN\username` with the user you want it to run under, you can use everyone.
+
+This is what I run under a fresh install of Plex Requests.Net  
+
+    netsh http add urlacl url=http://+:3579/ user=EVERYONE
+
+[Here](https://msdn.microsoft.com/en-us/library/ms733768.aspx) is some more information about `netsh`.
+
+***
 ### I am having issues allowing Plex Requests.Net through my firewall
 This is because HttpListener is built on top of http.sys which will listen on the port you specified on behalf of your program.
 
