@@ -15,7 +15,7 @@ You can now extract the `.zip` and run PlexRequests.Net !
 
 ***
 
-### I am getting `Access is denied` in the console window when running as non-admin. 
+### How can I run Plex Requests.Net as a non administrator 
 If you want to run Plex Requests.Net as a non administrator, you will need to add a URL reservation for the port Plex Requests.Net is listening on.
 
 You can do this with the following command in an admin cmd window:
