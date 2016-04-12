@@ -71,8 +71,8 @@ This will start the application up on port 8080 but it will not save this port t
 1. In the Application tab select the `...` next to Path.
 1. Navigate to where you unzipped `PlexRequest.exe` and select it.
 1. Notice that the Path is the path to PlexRequest.exe and Start directory should be the directory that PlexRequest.exe resides in.
-1. In the same CMD admin window type "nssm start plexrequest"
 1. Click Install Service
+1. In the same CMD admin window type "nssm start plexrequest"
 1. Type "nssm start plexrequest"
 1. Enjoy!
 
