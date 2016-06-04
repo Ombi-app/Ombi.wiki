@@ -27,7 +27,14 @@ http://www.mono-project.com/docs/getting-started/install/linux/
 
 ```sudo /usr/bin/mono /opt/PlexRequests/Release/PlexRequests.exe```
 
-####Create an upstart script to auto-start PlexRequests with your system (using port 80 in this example)
+
+####The following instructions will be slightly different depending on the version/flavor of linux that you are currently running. The first group is for upstart, the second group is for systemd.
+
+***
+
+#### Upstart Instructions
+
+#####Create an upstart script to auto-start PlexRequests with your system (using port 80 in this example)
 
 ```sudo nano /etc/init/plexrequests.conf```
 
@@ -48,6 +55,35 @@ script
     exec /usr/bin/mono /opt/PlexRequests/Release/PlexRequests.exe 80
 end script
 ```
+
+####Systemd instructions
+
+#####Create a systemd script to auto-start PlexRequests with your system (using port 80 in this example)
+
+```sudo nano /lib/systemd/system/plexrequests.service```
+
+#####Paste in the following
+
+```
+Description=Systemd script to run PlexRequests as a service
+After=network-online.target
+[Service]
+User=root
+Group=root
+Type=simple
+Environment=statedir=/opt/PlexRequests/Release
+ExecStart=/usr/bin/mono ${statedir}/PlexRequests.exe
+KillMode=none
+
+[Install]
+WantedBy=multi-user.target
+```
+
+#####Next, reload the daemon for systemctl.
+
+```sudo systemctl daemon-reload```
+
+***
 
 ####Reboot, then open up your browser to check that it's running!
 
