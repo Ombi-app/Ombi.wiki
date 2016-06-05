@@ -73,7 +73,6 @@ Group=root
 Type=simple
 Environment=statedir=/opt/PlexRequests/Release
 ExecStart=/usr/bin/mono ${statedir}/PlexRequests.exe
-KillMode=none
 
 [Install]
 WantedBy=multi-user.target
