@@ -52,7 +52,7 @@ pre-start script
 end script
 
 script
-    exec /usr/bin/mono /opt/PlexRequests/Release/PlexRequests.exe 80
+    exec /usr/bin/mono /opt/PlexRequests/Release/PlexRequests.exe -p 80
 end script
 ```
 
@@ -72,7 +72,7 @@ User=root
 Group=root
 Type=simple
 Environment=statedir=/opt/PlexRequests/Release
-ExecStart=/usr/bin/mono ${statedir}/PlexRequests.exe
+ExecStart=/usr/bin/mono ${statedir}/PlexRequests.exe -p 80
 
 [Install]
 WantedBy=multi-user.target
