@@ -35,8 +35,8 @@ This is because HttpListener is built on top of http.sys which will listen on th
 
 I haven't found a way to allow only a single program using HttpListener through the Windows Firewall, but you might want to limit your inbound rule to system components only by:
 
- - Entering typing system in the field "This program" in the tab "Program and services"
- - Selecting protocol type TCP in the tab "Protocols and Ports" together with the port you will be listening on
+ - Entering typing **system** in the field "This program" in the tab "Program and services"
+ - Selecting protocol type **TCP** in the tab "Protocols and Ports" together with the port you will be listening on
 
 ***
 
