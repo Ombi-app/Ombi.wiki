@@ -78,8 +78,9 @@ ExecStart=/usr/bin/mono ${statedir}/PlexRequests.exe -p 80
 WantedBy=multi-user.target
 ```
 
-#####Next, reload the daemon for systemctl.
+#####Next, enable the service and then reload the daemon for systemctl.
 
+```sudo systemctl enable plexrequests.service```
 ```sudo systemctl daemon-reload```
 
 ***
