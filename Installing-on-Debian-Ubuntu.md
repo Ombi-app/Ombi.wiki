@@ -81,6 +81,7 @@ WantedBy=multi-user.target
 #####Next, enable the service and then reload the daemon for systemctl.
 
 ```sudo systemctl enable plexrequests.service```
+
 ```sudo systemctl daemon-reload```
 
 ***
