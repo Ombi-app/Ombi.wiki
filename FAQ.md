@@ -84,3 +84,15 @@ This will start the application up on port 8080 but it will not save this port t
 All of these assuming you named the service plexrequest and your cmd session is navigated to where you have nssm installed.
 
 ***
+
+### How do I setup Plex Requests.Net to enable mail notifications, using Office 365 or gmail?
+1: Go to Email Notifications in the Plex Request.Net menu, and make sure "Enabled" and "Enable SMTP authentication" is checked. If you want to activate user email notifications as well, make sure that is checked.
+2: In the SMTP Host name or IP, use smtp.office365.com for O365 or smtp.gmail.com for gmail
+3: In SMTP port use 587 for O365, or 465 for gmail
+4: In Email sender use your o365 or gmail address. Do note that setting up an alias on your o365/gmail mailaccount allows you to use an address other than your main one.
+5: Set email recipient to any email you want to test against.
+6: Fill in your full email address and password in the username and password field.
+
+Submit these settings, and then you can run a test, and check that everything is working.
+
+***
