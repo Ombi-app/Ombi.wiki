@@ -9,7 +9,7 @@
 #!/bin/dash
 if [ "$1" = "" ]
 then
-  echo "Usage: $0 "
+  echo "Usage: $0 <version number>"
   exit
 fi
 wget https://github.com/tidusjar/PlexRequests.Net/releases/download/v$1/PlexRequests.zip
