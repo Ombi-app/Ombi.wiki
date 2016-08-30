@@ -4,7 +4,7 @@
        
     nano ~/update_pr.sh
 
-**Paste in the following code, changing the username (right click if using terminal)**
+**Paste in the following code (right click if using terminal)**
 ```
 #!/bin/dash
 if [ "$1" = "" ]
