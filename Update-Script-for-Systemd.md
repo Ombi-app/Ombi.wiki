@@ -1,0 +1,26 @@
+### Systemd (Ubuntu based distros)
+
+**Create the PlexRequests update script**
+       
+    nano ~/update_pr.sh
+
+**Paste in the following code, changing the username (right click if using terminal)**
+```
+#!/bin/dash
+if [ "$1" = "" ]
+then
+echo "Usage: $0 "
+exit
+fi
+wget https://github.com/tidusjar/PlexRequests.Net/releases/download/v$1/PlexRequests.zip
+sudo systemctl stop plexrequests.service
+sudo unzip -o PlexRequests.zip -d /opt/PlexRequests
+sudo systemctl start plexrequests.service
+rm -f PlexRequests.zip
+```
+
+Press <kbd>Ctrl</kbd>+<kbd>X</kbd> then <kbd>y</kbd> to save (assuming you're using nano).
+
+When an update is provided for PlexRequests simply run
+`./update_pr.sh 1.9.2`
+where 1.9.2 is the new version number.
