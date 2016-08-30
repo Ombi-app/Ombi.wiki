@@ -9,8 +9,8 @@
 #!/bin/dash
 if [ "$1" = "" ]
 then
-echo "Usage: $0 "
-exit
+  echo "Usage: $0 "
+  exit
 fi
 wget https://github.com/tidusjar/PlexRequests.Net/releases/download/v$1/PlexRequests.zip
 sudo systemctl stop plexrequests.service
