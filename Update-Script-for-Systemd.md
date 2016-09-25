@@ -23,4 +23,7 @@ chmod +x ~\update_pr.sh
 ```
 
 When an update is provided for PlexRequests simply run
-`./update_pr.sh`
+
+```
+./update_pr.sh
+```
