@@ -65,8 +65,10 @@ end script
 #####Paste in the following
 
 ```
+[Unit]
 Description=Systemd script to run PlexRequests as a service
 After=network-online.target
+
 [Service]
 User=root
 Group=root
