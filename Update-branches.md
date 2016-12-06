@@ -9,7 +9,7 @@ In this wikipedia page, you can read the differents between the branches and hel
 ***
 ##Stable branch
 
-_The most stable branch we have over here on plexrequest.net. You can expected not a lot of bugs and enjoy you _
+**The most stable branch we have over here on plexrequest.net. You can expected not a lot of bugs and enjoy you**
 
 ##Early access preview branch
 
