@@ -1,16 +1,20 @@
-Since PlexRequests.net V1.10.0 we have introduce 3 new update branch.
+Since PlexRequests.net V1.10.0 we have introduced 3 new update branches.
 
-Reason of this is beceause we hate bugs and don't like to introduce bugs to the stable branch.
+The reason for this is because we hate bugs and do not want to introduce bugs to the stable branch.
 
-Right now, you can choose: Stable, Early access preview and Stable branch.
+Right now, you can choose: Stable, Early access preview and the Development branch.
 
-In this wikipedia page, you can read the differents between the branches and help us out with testing new features and reporting bugs for the early access branch.
+On this wiki page, you can read the difference between the branches. Using the early access preview will help us out with testing new features and reporting bugs for the early access branch.
 
 ***
 ##Stable branch
 
-_The most stable branch we have over here on plexrequest.net. You can expected not a lot of bugs and enjoy you_
+_Throughly tested, minimal bugs._
 
 ##Early access preview branch
 
+_Access to new features, some bugs._
+
 ##Development branch
+
+_Bleeding edge, untested._
