@@ -11,4 +11,5 @@ Welcome to the PlexRequests.Net wiki!
 [Installing on Windows](http://www.htpcguides.com/install-plex-requests-net-windows-system-service/)
 
 [Update branches](https://github.com/tidusjar/PlexRequests.Net/wiki/Update-branches)
+
 [Update Script for Systemd](https://github.com/tidusjar/PlexRequests.Net/wiki/Update-Script-for-Systemd)
