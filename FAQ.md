@@ -96,3 +96,12 @@ All of these assuming you named the service plexrequest and your cmd session is 
 Submit these settings, and then you can run a test, and check that everything is working.
 
 ***
+
+### How to configure Plex Requests to talk to Plex Cloud:
+1. Go to https://plex.tv/users/cpms and at the bottom is your plex url. It will be https://something.ric.plex.services
+2. Copy that URL entirely, including the https:// into the Plex Requests Plex Hostname or IP field
+3. Change the port to 443
+4. Select the SSL checkbox
+5. Select Test Connectivity
+
+***
