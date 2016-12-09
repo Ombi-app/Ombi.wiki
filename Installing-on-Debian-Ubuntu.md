@@ -12,6 +12,8 @@ sudo wget {release zip file url}
 sudo unzip PlexRequests.zip -d /opt/PlexRequests
 ```
 
+>Note you need unzip for the above command `sudo apt-get install zip unzip`
+
 ####Install Mono (must be on v4.x or above for compatibility)
 
 ```sudo apt-get install mono-devel```
