@@ -19,7 +19,7 @@ mv Release/* .
 rm -r Release
 
 # Add rc.d script 
-cat > /usr/local/etc/rc.d << EOF
+cat > /usr/local/etc/rc.d/plexrequests << EOF
 #!/bin/sh
 
 # PROVIDE: plexrequests
