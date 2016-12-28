@@ -19,7 +19,7 @@ Press <kbd>Ctrl</kbd>+<kbd>X</kbd> then <kbd>y</kbd> to save (assuming you're us
 Make it executable
 
 ```
-chmod +x ~\update_pr.sh 
+chmod +x ~/update_pr.sh 
 ```
 
 When an update is provided for PlexRequests simply run
