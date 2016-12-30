@@ -1,4 +1,4 @@
-Since PlexRequests.net V1.10.0 we have introduced 3 new update branches.
+Since Ombi V1.10.0 we have introduced 3 new update branches.
 
 The reason for this is because we hate bugs and do not want to introduce bugs to the stable branch.
 
