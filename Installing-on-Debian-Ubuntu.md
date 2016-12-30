@@ -4,12 +4,12 @@ To configure PlexRequests to run on debian/ubuntu and set it to start up with th
 
 ####Create a location to drop the files (up to you, we'll use /opt/PlexRequests as an example)
 
-```sudo mkdir /opt/PlexRequests```
+```sudo mkdir /opt/Ombi```
 
 ####Download the release zip
 ```
 sudo wget {release zip file url}
-sudo unzip PlexRequests.zip -d /opt/PlexRequests
+sudo unzip Ombi.zip -d /opt/Ombi
 ```
 
 >Note you need unzip for the above command `sudo apt-get install zip unzip`
@@ -30,12 +30,12 @@ sudo apt-get install mono-devel
 if you don't see v4.x or above, uninstall it, and check here for instructions:
 http://www.mono-project.com/docs/getting-started/install/linux/
 
-####Verify Mono properly runs PlexRequests
+####Verify Mono properly runs Ombi
 
-```sudo /usr/bin/mono /opt/PlexRequests/Release/PlexRequests.exe```
+```sudo /usr/bin/mono /opt/Ombi/Release/Ombi.exe```
 
 
-####The following instructions will be slightly different depending on the version/flavor of linux that you are currently running. The first group is for upstart, the second group is for systemd.
+####The following instructions will be slightly different depending on the version/flavor of Linux that you are currently running. The first group is for upstart, the second group is for systemd.
 
 ***
 
@@ -43,7 +43,7 @@ http://www.mono-project.com/docs/getting-started/install/linux/
 
 #####Create an upstart script to auto-start PlexRequests with your system (using port 80 in this example)
 
-```sudo nano /etc/init/plexrequests.conf```
+```sudo nano /etc/init/ombi.conf```
 
 #####Paste in the following:
 
@@ -59,29 +59,29 @@ pre-start script
 end script
 
 script
-    exec /usr/bin/mono /opt/PlexRequests/Release/PlexRequests.exe -p 80
+    exec /usr/bin/mono /opt/Ombi/Release/Ombi.exe -p 80
 end script
 ```
 
 ####Systemd instructions
 
-#####Create a systemd script to auto-start PlexRequests with your system (using port 80 in this example)
+#####Create a systemd script to auto-start Ombi with your system (using port 80 in this example)
 
-```sudo nano /lib/systemd/system/plexrequests.service```
+```sudo nano /lib/systemd/system/ombi.service```
 
 #####Paste in the following
 
 ```
 [Unit]
-Description=Systemd script to run PlexRequests as a service
+Description=Systemd script to run Ombi as a service
 After=network-online.target
 
 [Service]
 User=root
 Group=root
 Type=simple
-Environment=statedir=/opt/PlexRequests/Release
-ExecStart=/usr/bin/mono ${statedir}/PlexRequests.exe -p 80
+Environment=statedir=/opt/Ombi/Release
+ExecStart=/usr/bin/mono ${statedir}/Ombi.exe -p 80
 
 [Install]
 WantedBy=multi-user.target
@@ -91,7 +91,7 @@ WantedBy=multi-user.target
 
 ```sudo systemctl daemon-reload```
 
-```sudo systemctl enable plexrequests.service```
+```sudo systemctl enable ombi.service```
 
 ***
 
