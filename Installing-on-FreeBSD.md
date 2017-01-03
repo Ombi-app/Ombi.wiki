@@ -2,7 +2,7 @@ This script should do the trick. Entirely untested and theoretical.
 
 ```
 #!/bin/sh
-# Installs Ombi to /opt/Ombi and adds rc.d script to starup
+# Installs PlexRequests.Net to /opt/PlexRequests and adds rc.d script to starup
 # Should be run with root privileges
 
 set -e 
@@ -12,33 +12,32 @@ pkg update && pkg upgrade
 pkg install wget mono
 
 # Install 
-# Get the latest URL from https://github.com/tidusjar/Ombi/releases/latest here
-mkdir /opt/Ombi; cd $!
-wget LatestURL/Ombi.zip
-unzip Ombi.zip
+mkdir /opt/PlexRequests; cd $!
+wget https://github.com/tidusjar/PlexRequests.Net/releases/download/v1.9.7/PlexRequests.zip
+unzip PlexRequests.zip
 mv Release/* .
 rm -r Release
 
 # Add rc.d script 
-cat > /usr/local/etc/rc.d/ombi << EOF
+cat > /usr/local/etc/rc.d/plexrequests << EOF
 #!/bin/sh
 
-# PROVIDE: Ombi
+# PROVIDE: plexrequests
 
 . /etc/rc.subr
 
-name=ombi
-rcvar=ombi_enable
+name=plexrequests
+rcvar=plexrequests_enable
 
-command="mono /opt/Ombi/Ombi.exe"
+command="mono /opt/PlexRequests/PlexRequests.exe"
 
 load_rc_config $name
 run_rc_command "$1"
 EOF
 
-# Enable Ombi service
-echo "ombi_enable=\"YES\"" >> /etc/rc.conf
+# Enable plexrequests.net service
+echo "plexrequests_enable=\"YES\"" >> /etc/rc.conf
 
-service ombi start
-service ombi status
+service plexrequests start
+service plexrequests status
 ```
