@@ -14,7 +14,7 @@ sudo systemctl start ombi.service
 rm -f Ombi.zip
 ```
 
-Press <kbd>Ctrl</kbd>+<kbd>X</kbd> then <kbd>Y</kbd> to save (assuming you're using nano).
+Press <kbd>Ctrl</kbd>+<kbd>X</kbd> then <kbd>y</kbd> to save (assuming you're using nano).
 
 Make it executable
 
