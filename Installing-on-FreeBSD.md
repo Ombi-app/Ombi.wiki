@@ -13,7 +13,7 @@ pkg install wget mono
 
 # Install 
 mkdir /opt/PlexRequests; cd $!
-wget https://github.com/tidusjar/PlexRequests.Net/releases/download/v1.9.7/PlexRequests.zip
+wget 
 unzip PlexRequests.zip
 mv Release/* .
 rm -r Release
@@ -36,7 +36,7 @@ run_rc_command "$1"
 EOF
 
 # Enable plexrequests.net service
-echo "plexrequests_enable=\"YES\"" >> /etc/rc.conf
+sysrc plexrequests_enable=YES
 
 service plexrequests start
 service plexrequests status
