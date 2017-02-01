@@ -59,7 +59,7 @@ pre-start script
 end script
 
 script
-    exec /usr/bin/mono /opt/Ombi/Release/Ombi.exe -p 3579
+    exec /usr/bin/mono /opt/Ombi/Release/Ombi.exe
 end script
 ```
 
@@ -80,7 +80,7 @@ After=network-online.target
 User=root
 Group=root
 Type=simple
-ExecStart=/usr/bin/mono /opt/Ombi/Release/Ombi.exe -p 3579
+ExecStart=/usr/bin/mono /opt/Ombi/Release/Ombi.exe
 
 [Install]
 WantedBy=multi-user.target
