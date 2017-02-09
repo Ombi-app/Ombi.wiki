@@ -53,7 +53,7 @@ http://www.mono-project.com/docs/getting-started/install/mac/
 	<key>ProgramArguments</key>
 	<array>
 		<string>/usr/local/bin/mono</string>
-		<string>PlexRequests.exe</string>
+		<string>Ombi.exe</string>
 	</array>
 	<key>RunAtLoad</key>
 	<true/>
@@ -95,7 +95,7 @@ http://www.mono-project.com/docs/getting-started/install/mac/
 	<key>ProgramArguments</key>
 	<array>
 		<string>/usr/local/bin/mono</string>
-		<string>PlexRequests.exe</string>
+		<string>Ombi.exe</string>
 	</array>
 	<key>RunAtLoad</key>
 	<true/>
