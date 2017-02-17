@@ -8,13 +8,14 @@ On this wiki page, you can read the difference between the branches. Using the e
 
 ***
 ##Stable branch
-
+[Latest Build](https://ci.appveyor.com/project/tidusjar/requestplex/branch/master/artifacts)
 _Throughly tested, minimal bugs._
 
 ##Early access preview branch
-
+[Latest Build](https://ci.appveyor.com/project/tidusjar/requestplex/branch/eap/artifacts)
 _Access to new features, some bugs._
 
 ##Development branch
+[Latest Build](https://ci.appveyor.com/project/tidusjar/requestplex/branch/dev/artifacts)
 
 _Bleeding edge, untested._
