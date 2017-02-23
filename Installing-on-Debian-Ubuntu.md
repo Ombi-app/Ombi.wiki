@@ -39,7 +39,7 @@ http://www.mono-project.com/docs/getting-started/install/linux/
 
 ***
 
-#### Upstart Instructions
+#### Upstart Instructions (Ubuntu 14.10 and earlier)
 
 #####Create an upstart script to auto-start Ombi with your system (using port 80 in this example)
 
@@ -63,11 +63,11 @@ script
 end script
 ```
 
-####Systemd instructions
+####Systemd instructions (Debian 8 and later/Ubuntu 15.04 and later)
 
 #####Create a systemd script to auto-start Ombi with your system (using port 80 in this example)
 
-```sudo nano /lib/systemd/system/ombi.service```
+```sudo nano /etc/systemd/system/ombi.service```
 
 #####Paste in the following
 
