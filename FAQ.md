@@ -40,6 +40,43 @@ I haven't found a way to allow only a single program using HttpListener through 
 
 ***
 
+### How do I install Ombi in a FreeNAS/FreeBSD jail environment?
+
+This guide was created assuming you have the knowledge and ability to create a standard jail through the FreeNAS GUI (see [here](http://doc.freenas.org/9.10/jails.html#adding-jails) on how to do this), and also be able to SSH into the newly created jail (see [here](http://doc.freenas.org/9.10/jails.html#accessing-a-jail-using-ssh) on how to do that).
+
+Once you have SSH into the jail...
+ 1. Type `pkg update && pkg upgrade -y` and press `<enter>` (applies updates to installed programs)
+ 2. Type `pkg install wget mono screen unzip nano` and press `<enter>` (installs a few extra programs you need)
+ 3. Type `setenv EDITOR /usr/local/bin/nano` and press `<enter>` (sets nano as default file editor)
+ 4. Type `wget -O /tmp/Ombi.zip https://github.com/tidusjar/Ombi/releases/download/v2.1.0/Ombi.zip` and press `<enter>`
+
+ NOTE: This command will grab version version 2.1.0, so find the latest release [here] (https://github.com/tidusjar/Ombi/releases) and replace the link in the command.
+
+ 5. Type `unzip /tmp/Ombi.zip -d /usr/local/share/` and press `<enter>` (unzips the file we downloaded above)
+ 6. Type `mv /usr/local/share/Release /usr/local/share/ombi/` and press `<enter>` (renames the 'Release' directory to 'ombi')
+ 7. Type `nano /usr/local/bin/ombi` and press `<enter>` (this creates a file called 'ombi' and opens it for editing)
+ 8. Type the code below, exactly how it looks, line for line:
+
+    `#!/bin/sh`
+    `cd /usr/local/share/ombi/`
+    `/usr/local/bin/screen -d -m -S ombi /usr/local/bin/mono /usr/local/share/ombi/Ombi.exe`
+
+ 9. Press `Ctrl + X` then `y <enter>` then `<enter>` (saves the file and quits the nano editor)
+ 10. Type `chmod 775 /usr/local/bin/ombi` and press `<enter>` (changes the permissions on the ombi file)
+ 11. Type `crontab -e` and press `<enter>` (starts the nano editor to edit the crontab file)
+ 12. Type the code below, exactly how it looks, line for line:
+  
+    `SHELL=/bin/sh`
+    `PATH=/etc:/bin:/sbin:/usr/bin:/usr/sbin`
+    `#start ombi`
+    `@reboot /usr/local/bin/ombi`
+
+ 13. Press `Ctrl + X` then `y <enter>` then `<enter>` (saves the file and quits the nano editor)
+ 14. Restart the jail from the FreeNAS GUI.
+ 15. Open a browser and go to your jail's IP address and port number 3579 (eg. 192.168.1.5:3579)
+
+***
+
 ### How can I run this on FreeBSD - Thanks to [derblub](https://www.reddit.com/user/derblub)
 
 1. Create a new standard 64bit jail
