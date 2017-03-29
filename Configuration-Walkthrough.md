@@ -8,6 +8,7 @@ Hit next
 
 We will be going through the setup for Plex Server.
 
+ 
 Enter the username and password you use to log into your Plex account and hit ‘Request Token’
 
 ## Plex Server Info
@@ -32,6 +33,8 @@ Create an administrator account.  This will be different than your Plex user.  U
 Now you should be setup and ready to configure Ombi
 In the top right corner, under the Admin menu, select settings
 
+
+ 
 ## Settings Page
 
 This is the main settings screen
@@ -549,93 +552,110 @@ Once enabled, you can send a test email to the admin email and save your setting
 
 # Ombi:  Mass Email
 
-Mass Email Screenshot
+## Subject
 
- 
-
-Subject
 Enter a subject for the email
-Body
+
+## Body
+
 Enter the email message you want to send to all users
+
 You can also send the email as a test message to the admin email
 
- 
-Ombi:  Logs
+# Ombi:  Logs
+
 If you fill out bug reports on the Github page for Ombi, you will need to gather log information for your ticket
-Logs Screenshot
-
  
+## Log Level
 
-Log Level
 There are several types of logs you can select from here, but we recommend using the default level of ‘Error’ so it will be easier to grab logs for support
-Clear Logs
+
+## Clear Logs
+
 When you have issues, clearing the log and reproducing the error can make it easier to find the right error when submitting a ticket
+
 Or, you may just want to clear out your logs occasionally for the sake of saving space on your drive
-Sorting and Searching
+
+## Sorting and Searching
+
 You can select the number of entries to show and even search for keywords in the logs
  
-Ombi:  Updates
-Updates Screenshot
+# Ombi:  Updates
 
- 
+## Status
 
-Status
 The Status tab shows you the current version, the branch you are running and whether or not there is an update available
+
 If you are ever asked to use the EAP branch for testing, you will need to select Early Access Preview in the Code Branch drop down menu
-Recent Changes
+
+## Recent Changes
+
 The Recent Changes tab shows a history of changes made to the Ombi releases
  
-Ombi:  Scheduled Jobs
-Scheduled Jobs Screenshot
+# Ombi:  Scheduled Jobs
 
- 
+## Job Last Run table
 
-Job Last Run table
 This table shows the last time each job has run and also allows you to run the job manually by hitting the refresh icon to the right
  
-Scheduler Settings
+## Scheduler Settings
+
 The cachers for each program are set to run every 60 minutes
+
 This process searches your programs for files to keep the request system up to date
+
 If an item is set to 0, it is likely you did not setup that program in Ombi and doesn’t need to be change
-User Request Limit (hours)
+
+## User Request Limit (hours)
+
 You can edit the time that the request limit resets for users
-Recently Added Email (CRON)
+
+## Recently Added Email (CRON)
+
 This is a CRON Expression that will determine the frequency and the time that the newsletter is sent
+
 For more information on setting up a CRON Expression, visit this link.
  
-Ombi:  Request Fault Queue
+# Ombi:  Request Fault Queue
+
 When there is an error either adding a request, OR sending a request to a third party client e.g. Sonarr/Radarr/CP then we will put it into this queue and keep trying. So, if the error is that Sonarr is down when we try and send that media to it, it will add it to the queue and keep retrying until Sonarr is back up and we get a successful result. 
-Ombi:  User Management
+
+# Ombi:  User Management
+
 You can get to the user management from either the button on the top of the screen or from the Authentication screen in the Admin Settings area
+
 The first time you enter User Management it will take a few seconds to load your current users
-User Management Screenshot (top section)
 
- 
+## User Management Screenshot (top section)
 
-User, Password and Email address
+# User, Password and Email address
+
 You can manually enter a user to give them access to the Ombi request page
-Permissions
+
+## Permissions
+
 You can custom set permissions when you manually add users in this section
-Add
+
+## Add
+
 Click this button to add the new user manually
-Settings
+
+## Settings
+
 The settings button takes you to the User Management Settings in the Admin Settings area
-User Management Screenshot (bottom section before)
 
- 
+## User Management Screenshot (bottom section before)
 
-Details/Edit
-Details/Edit Screenshot
- 
+# Details/Edit
 
-Modify Permissions
+## Modify Permissions
+
 You can customize the permission of each user here by placing a check in the circle for the access you wish to grant to each user
-Modify Features
+
+## Modify Features
+
 You can customize the features available to each user here by placing a check in the circle for the feature you wish to be available to each user
+
 Once you have selected the permissions and features, you can update the users permissions
  
-User Management Screenshot (bottom section after)
-
- 
-
 Now your user permissions are setup
