@@ -238,191 +238,275 @@ Hit the ‘Submit’ button.
 # Ombi:  CouchPotato
 
 ## Enabled
+
 Select this to enable CouchPotato
-CouchPotato Hostname or IP
+
+## CouchPotato Hostname or IP
+
 Enter the hostname or the IP of CouchPotato here  **If using localhost, type it in**
-Port
+
+## Port
+
 Enter the port for CouchPotato
-CouchPotato API Key
+
+## CouchPotato API Key
+
 This field will get filled in automatically in a few steps
-Username and Password
+
+## Username and Password
+
 Enter your username and password for CouchPotato
-Request API Key
+
+## Request API Key
+
 With your username and password entered, hit this button and your CouchPotato API Key will be added
-SSL
+
+## SSL
+
 Select this if you are running CouchPotato in SSL mode
-CouchPotato Base URL
+
+## CouchPotato Base URL
+
 This is for when the user wants to use some sort of reverse proxy. Once the base URL is entered (ex. base) everything on the website will be the following: http://localhost/base/ including all scripts and assets.
-Quality Profiles
+
+## Quality Profiles
+
 Once you have successfully imported the CouchPotato API Key, click the ‘Get Quality Profiles’ button to import your quality profiles
+
 Next, select which quality profile you want Ombi to assign as the default for new movie requests
+
 Now you can hit the ‘Test Connectivity’ button.  You will get another green status box that says that you have successfully been connected to CouchPotato.
+
 Hit the ‘Submit’ button.
  
-CouchPotato Screenshot (after)
+# Ombi:  Watcher (beta)
 
- 
+## Enabled
 
-
- 
-Ombi:  Watcher (beta)
-Watcher Screenshot 
-
- 
-
-Enabled
 Check this box to enable Watcher
-Watcher Hostname or IP
+
+## Watcher Hostname or IP
+
 Enter the hostname or IP of Watcher  **If using localhost, type it in**
-Port
+
+## Port
+
 Enter the port Watcher is running on
-Watcher API Key
+
+## Watcher API Key
+
 Manually enter the API Key for Watcher
-SSL
+
+## SSL
+
 Select this box if you are running Watcher in SSL mode
-Watcher Base URL
+
+## Watcher Base URL
+
 This is for when the user wants to use some sort of reverse proxy. Once the base URL is entered (ex. base) everything on the website will be the following: http://localhost/base/ including all scripts and assets.
+
 Now you can hit the ‘Test Connectivity’ button.  You will get another green status box that says that you have successfully been connected to Watcher.
+
 Hit the ‘Submit’ button.
-Ombi:  Radarr (beta)
-Radarr Screenshot 
 
- 
+# Ombi:  Radarr (beta)
 
-Enabled
+## Enabled
+
 Check this box to enable Radarr
-Watcher Hostname or IP
+
+## Watcher Hostname or IP
+
 Enter the hostname or IP of Radarr  **If using localhost, type it in**
-Port
+
+## Port
+
 Enter the port Radarr is running on
-Watcher API Key
+
+## Watcher API Key
+
 Manually enter the API Key for Radarr
-SSL
+
+## SSL
+
 Select this box if you are running Radarr in SSL mode
 
-Radarr Base URL
+## Radarr Base URL
+
 This is for when the user wants to use some sort of reverse proxy. Once the base URL is entered (ex. base) everything on the website will be the following: http://localhost/base/ including all scripts and assets.
-Quality Profiles
+
+## Quality Profiles
+
 Hit the ‘Get Quality Profiles’ button and select the default profile for user requests
-Get Root Folders
+
+## Get Root Folders
+
 Use this to import and set the root folders for Radarr
+
 Now you can hit the ‘Test Connectivity’ button.  You will get another green status box that says that you have successfully been connected to Radarr.
+
 Hit the ‘Submit’ button.
 
  
-Ombi:  Sonarr
-Sonarr Screenshot (before)
+# Ombi:  Sonarr
 
- 
+## Enabled
 
-Enabled
 Select this to enable Sonarr
-Sonarr Hostname or IP
+
+## Sonarr Hostname or IP
+
 Enter the hostname or the IP of Sonarr here  **If using localhost, type it in**
-Port
+
+## Port
+
 Enter the port for Sonarr
-Sonarr API Key
+
+## Sonarr API Key
+
 Manually enter your API Key for Sonarr
-SSL
+
+## SSL
+
 Select this if you are running Sonarr in SSL mode
-Sonarr Base URL
+
+## Sonarr Base URL
+
 This is for when the user wants to use some sort of reverse proxy. Once the base URL is entered (ex. base) everything on the website will be the following: http://localhost/base/ including all scripts and assets.
-Quality Profiles
+
+## Quality Profiles
+
 Once you have successfully added the Sonarr API Key, click the ‘Get Quality Profiles’ button to import your quality profiles and set a default quality profile for TV Show requests
-Root Folders
+
+## Root Folders
+
 Click the ‘Get Root Folders’ button and make sure all your folders for TV Shows are available
-Enable Season Folders
+
+## Enable Season Folders
+
 If your TV Shows have individual folders for each season, check this box
+
 Now you can hit the ‘Test Connectivity’ button.  You will get another green status box that says that you have successfully been connected to Sonarr.
+
 Hit the ‘Submit’ button
- 
-Sonarr Screenshot (after)
 
- 
- 
-Ombi:  SickRage
-SickRage Screenshot
+# Ombi:  SickRage
 
- 
+## Enabled
 
-Enabled
 Click this to enable SickRage
-SickRage Hostname or IP
+
+## SickRage Hostname or IP
+
 Enter the hostname or IP for SickRage here  **If using localhost, type it in**
-Port
+## Port
+
 Enter the port for SickRage
-SickRage API
+
+## SickRage API
+
 Manually enter the SickRage API Key here
-SSL
+
+## SSL
+
 Select this if SickRage is running in SSL mode
-SickRage Base URL
+
+## SickRage Base URL
+
 This is for when the user wants to use some sort of reverse proxy. Once the base URL is entered (ex. base) everything on the website will be the following: http://localhost/base/ including all scripts and assets.
-Quality Profiles
+
+## Quality Profiles
+
 Once you have successfully added the SickRage API Key, click the ‘Get Quality Profiles’ button to import your quality profiles and set a default quality profile for movies
+
 Now you can hit the ‘Test Connectivity’ button.  You will get another green status box that says that you have successfully been connected to SickRage.
+
 Hit the ‘Submit’ button
 
- 
-Ombi:  Headphones
-Headphones Screenshot
+# Ombi:  Headphones
 
- 
+## Enabled
 
-Enabled
 Click this to enable Headphones
-SSL
+
+## SSL
+
 Select this if Headphones is running in SSL mode
-Headphones Hostname or IP
+
+## Headphones Hostname or IP
+
 Enter the hostname or IP for Headphones here  **If using localhost, type it in**
-Port
+
+## Port
+
 Enter the port for Headphones
-Headphones API
+
+## Headphones API
+
 Manually enter the SickRage API Key here
-SickRage Base URL
+
+## Headphones Base URL
+
 This is for when the user wants to use some sort of reverse proxy. Once the base URL is entered (ex. base) everything on the website will be the following: http://localhost/base/ including all scripts and assets.
+
 Now you can hit the ‘Test Connectivity’ button.  You will get another green status box that says that you have successfully been connected to Headphones.
+
 Hit the ‘Submit’ button
 
-Ombi:  Notifications
+# Ombi:  Notifications
+
 We are going to go through the setup of mail settings ahead of time because this is requires for the Newsletter and mass Email functions
-Notifications:  Email
+
+## Notifications:  Email
+
 You will need to have access to an SMTP server and know what their settings are to set this up
-Email Screenshot (before)
 
- 
+## Enabled
 
-Enabled
 Click this to enable email notifications
-Enable SMTP Authentication
+
+## Enable SMTP Authentication
+
 Most mail services require you to use SMTP authentication and enabling this will require you to also enter the username and password for your mail account
-SMTP Host name or IP
+
+## SMTP Host name or IP
+
 Enter the hostname or IP address of your email providers SMTP service
-SMTP Port
+
+## SMTP Port
+
 Enter the SMTP port your email provider allows mail to be sent via SSL
 
-Email Sender
+## Email Sender
+
 When someone gets an email from Ombi, this will be who the email says that it is from – it can be a name or an email address
-Email Recipient
+
+## Email Recipient
+
 Enter the email address that your users will reply to and that Ombi uses as the admin email
-Username and Password
+
+## Username and Password
+
 Enter the username and password for your SMTP authentication
+
 You can now test the settings and if you have setup Email notifications correctly, click the ‘Submit’ button
+
 Email Notifications Screenshot (after)
 
- 
+# Notifications:  Pushbullet
 
- 
-Notifications:  Pushbullet
 **Please note. Before setting up Pushbullet Notifications, must have a valid Pushbullet account. (It's Free)
-Pushbullet Screenshot (before)
 
- 
+## Enabled
 
-Enabled
 Click this to enable Pushbullet notifications
+
 Access Token
+
 Enter the access token from your Pushbullet account (Pushbullet instructions below)
+
 Pushbullet Account Steps
+
 1.	Click on settings, click on account and scroll down to Access Tokens. Click on create Access Token. 
  
 2.	Copy the Access Token and paste it into an open notepad file for easy access
@@ -437,34 +521,38 @@ Pushbullet Account Steps
 
 6.	If you are pushing to all devices or only have one device registered, leave the device Identification blank and only enter in your Access Token. If you are wanting to only push to certain devices, enter the Device Identification under "Device Identifier".
 
-Device Identifier
+## Device Identifier
+
 Enter the “Device Identifier” you created from Pushbullet
+
 You can now test the settings and if you have setup Email notifications correctly, click the ‘Submit’ button
+
 Pushbullet Screenshot (after)
  
- 
-Notifications:  Other
+# Notifications:  Other
+
 You also have the option to let Ombi send alerts and updates to several notification services
 If you are using any of these services, the setup here should be straightforward
+
 Just enable the notification you wish to use, enter your API Key and test
+
 Once your test is successful, click the ‘Submit’ button to save the setup
 
+# Ombi:  Newsletter Settings
 
- 
-Ombi:  Newsletter Settings
 Now that we skipped ahead and entered the email settings, we can configure the Newsletter Settings
-Newsletter Screenshot
 
- 
+## Enable Newsletter
 
-Enable Newsletter
 Click this to enable the Newsletter feature **requires email setup in the Notifications area**
-Email addresses to send to
+
+## Email addresses to send to
+
 Use this field to add additional email addresses to send the Newsletter to that are not Ombi users
+
 Once enabled, you can send a test email to the admin email and save your settings
 
- 
-Ombi:  Mass Email
+# Ombi:  Mass Email
 
 Mass Email Screenshot
 
