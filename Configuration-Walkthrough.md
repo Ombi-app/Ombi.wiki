@@ -504,7 +504,8 @@ Enter the access token from your Pushbullet account (Pushbullet instructions bel
 
 Pushbullet Account Steps
 
-1.	Click on settings, click on account and scroll down to Access Tokens. Click on create Access Token. 
+1.	Click on settings, click on account and scroll down to Access Tokens. Click on create Access Token.
+
  
 2.	Copy the Access Token and paste it into an open notepad file for easy access
  
