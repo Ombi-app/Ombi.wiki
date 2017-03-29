@@ -504,17 +504,15 @@ Enter the access token from your Pushbullet account (Pushbullet instructions bel
 
 Pushbullet Account Steps
 
-(Step 1)  Click on settings, click on account and scroll down to Access Tokens. Click on create Access Token. 
- 
+(Step 1)  Click on settings, click on account and scroll down to Access Tokens. Click on create Access Token.
+
 (Step 2)  Copy the Access Token and paste it into an open notepad file for easy access
- 
+
 (Step 3)  If you only have one device registered with Pushbullet or if you want to send push notifications to ALL registered devices, then copy and paste this access token to the access token box in Ombi. Proceed to Step 6
- 
+
 (Step 4)  If you want to send to specific devices only, in our example an iPhone, we need the Pushbullet Identification for that device. (You can go to https://docs.pushbullet.com/ to educate yourself on the Pushbullet API.) Open up a new browser tab and proceed to https://api.pushbullet.com/v2/devices. You will be prompted for a user name and password, enter your Access Token as both the User Name and Password. This is the API function to call for the list of all devices associated with your Pushbullet Account.
- 
- 
+
 (Step 5)  After you enter in your access token as both the username and the password, it will return a list of devices both active and inactive associated with your account. Look for the device that you want to send the Pushbullet Notifications to and grab the string of characters and numbers to the right of the "iden:" tag. (In Photo 6, it is highlighted blue and underlined) You do not need the quotations "" just everything in between. Copy and paste this into an empty notepad and proceed to Step 6.
- 
 
 (Step 6)  If you are pushing to all devices or only have one device registered, leave the device Identification blank and only enter in your Access Token. If you are wanting to only push to certain devices, enter the Device Identification under "Device Identifier".
 
