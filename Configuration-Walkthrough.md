@@ -22,23 +22,23 @@ Select what searching you will allow your users to do when making requests on Om
 ## Default User Settings
 
 Choose if you would like to enable security on your requests page
-Checking the boxes will determine if your page will require a visitor to enter their Plex username and/or password
+Checking the boxes will determine if your page will require a visitor to enter their Plex username and/or password.
 
 ## Create Admin Account
 
 Create an administrator account.  This will be different than your Plex user.  Using a different username and password will help to avoid confusion when wanting to do administrative tasks.
 
- 
-
 ## Admin Screen
 
 Now you should be setup and ready to configure Ombi
 In the top right corner, under the Admin menu, select settings
- 
+
 
  
-Settings Page
+## Settings Page
+
 This is the main settings screen
+
 Please use the information on this screen when filling out bugs on the github page
 Things like your version number, OS and branch need to be entered into your bug tickets
 
@@ -47,12 +47,15 @@ Now we will take you step by step through the configuration, starting with Ombi 
 # Ombi:  Ombi Configuration
 
 ## Port
+
 Default is set to 3579 but you may change it.  Just remember that if you change it the Ombi will need to be restarted and you will need to use the new port in when accessing it via your browser.  You will also need to configure your router to allow this port to the computer you installed Ombi on.  There are many walkthroughs online on how to do port forwarding or open firewall ports for every router brand.
 
 ## Base URL
+
 This is for when the user wants to use some sort of reverse proxy. Once the base URL is entered (ex. base) everything on the website will be the following: http://localhost/base/ including all scripts and assets.
 
 ## API Key
+
 This is currently working but also under development.  This is reserved for advanced users that wish to use the Ombi API to interact with the application.  You will more than likely leave this field blank.
 If you use the API Key, then select which API you would like to use by checking the box next to it.
 
@@ -61,140 +64,180 @@ If you use the API Key, then select which API you would like to use by checking 
 You can enter a link to your paypal donate page, or other payment sites you may use that allow a link for someone to donate to you.
 
 ## Donation Button Message
+
 This will allow you to change the message for your custom donate button.  This will be to the right of the standard donate button for Ombi.
 
 ## Request Limits
+
 Standard is set to 0 which means there are no limits to the number of requests your users can make.  Later, we will discuss the ability to override this function on a per user basis.
 Once you have configured your settings hit submit.
 
- 
 # Ombi:  Customization Settings
+
 ## Application Name
+
 This will change the name that shows up in your top left area of  the page that currently says ‘Ombi’.
 
 ## Theme
+
 You can currently choose from a Dark Theme and the Original Blue theme.
 
 ## Default Language
+
 Select from a variety of languages that Ombi has been translated to.
 
 ## Default Admin Sort Order
+
 Choose the default sort order you would like to see requests displayed in.
 
 ## Default Admin Filter
+
 Choose the default filter you would like applied when viewing the requests.
 
 ## Enable Issues
+
 This is for when the user wants to use some sort of reverse proxy. Once the base URL is entered (ex. base) everything on the website will be the following: http://localhost/base/ including all scripts and assets.
 
 ## Enable Netflix results to be shown in the search
+
 When searching for movies / tv shows if this is enabled we will also call the Netflix Roulette API to check if this is available on Netflix. If so it will show a "Available on Netflix" iconOnce you have changed the settings to your preference, hit the ‘Submit’ button.
 
 # Ombi:  Landing Page
+
 This will allow you to have your users come to a landing page you can add messages to and gives them the status of your server.
 
 ## Enable
+
 Enable or disable the landing page
 
 ## Show before the login
+
 When landing page is enabled, this will determine if the user sees the page before they login, or after they login.
 
 ## Enable a notice
+
 You can create a custom notice to show users on the landing page.
 
 ## Enable a time limit for the notices
+
 Set a schedule for the notice to run.  I set my first one to stay active for 7 days.  
 
 # Ombi:  Authentication
+
 ## Enable User Authentication
+
 This setting was set during the wizard, but you can also change the setting here
 Require users to login with their passwords
 This setting was set during the wizard, but you can also change the setting here
 
 ## User Management
+
 This button takes you to the same user management page that you can get to using the ‘User Management’ button on the top of the page
 
 ## Denied users
+
 Enter a comma separated list of users you want to deny access to your request page.
  
 # Ombi:  User Management Settings
+
 The settings her are personal preference, so you can set them how you want your page to function
 User Management Screenshot
 
- 
+## Permissions
 
-Permissions
 Choose the setting that corresponds with how you want your page to function.  I personally do not share music, so I do not use the music settings, for example
 Also, these settings will only be applied to new users that you invite to your Plex server.  Current users you will be able to change in the User Management.
-Features
-Again, this will be for new users.  But these settings will determine if the new users receives the Newsletter, or will receive notifications when the items they have requested become available.
-Ombi:  Plex
-Plex Screenshot (before)
 
- 
-Enable
+## Features
+
+Again, this will be for new users.  But these settings will determine if the new users receives the Newsletter, or will receive notifications when the items they have requested become available.
+
+# Ombi:  Plex
+
+## Enable
+
 If you will be using Ombi with Plex, check this box
-Plex Hostname or IP
+
+## Plex Hostname or IP
+
 Put either the hostname or the IP of the computer Plex is running on.  If you installed Ombi on the same server, it will have the IP in it already
-Port
+
+## Port
+
 This will use the default port that Plex uses.  If you have changed Plex to run on a different port, put that in here
-SSL
+
+## SSL
+
 If your Plex server is running in SSL mode, check this box.
-Use Advanced Search
+
+## Use Advanced Search
+
 Searches your entire Plex library, so searches can take a long time if your library is large.
-Enable Episode Searching
+
+## Enable Episode Searching
+
 Again, this will make searching take a long time, and will cause a load on your server if your library is large.  This feature will search all episodes to be sure a user does not request a duplicate episode of a TV show.
-Plex Base URL
+
+## Plex Base URL
+
 This is for when the user wants to use some sort of reverse proxy. Once the base URL is entered (ex. base) everything on the website will be the following: http://localhost/base/ including all scripts and assets.
-Plex Authentication Token
+
+## Plex Authentication Token
+
 This field will be filled in automatically in a few steps.
-Machine Identifier
+
+## Machine Identifier
+
 This field will be filled in automatically in a few steps.
-Username and Password
-Enter you Username and Password for your Plex account and hit the ‘Request Token’ button.
-You will get a green status box that lets you know the authentication to Plex was a success and will populate the Plex Authentication Token and Machine Identifier fields.  
+
+## Username and Password
+
+Enter your Username and Password for your Plex account and hit the ‘Request Token’ button.
+You will get a green status box that lets you know the authentication to Plex was a success and will populate the Plex 
+
+## Authentication Token and Machine Identifier fields.  
+
 Now you can hit the ‘Test Connectivity’ button.  You will get another green status box that says that you have successfully been connected to Plex.
 Hit the ‘Submit’ button.
  
-Plex Screenshot (after)
+# Ombi:  Emby
 
- 
-
-
- 
-Ombi:  Emby
 These directions will be as close as I can get since I do not run Emby.
-Emby Screenshot (before)
 
- 
-Enable
+## Enable
+
 If you will be using Ombi with Emby, check this box
-Plex Hostname or IP
+
+## Emby Hostname or IP
+
 Put either the hostname or the IP of the computer Emby is running on.  
-Port
+
+## Port
+
 This will use the default port that Emby uses.  If you have changed Emby to run on a different port, put that in here
-SSL
+
+## SSL
+
 If your Emby server is running in SSL mode, check this box.
-Enable Episode Searching
+
+## Enable Episode Searching
+
 Again, this will make searching take a long time, and will cause a load on your server if your library is large.  This feature will search all episodes to be sure a user does not request a duplicate episode of a TV show.
-Emby Base URL
+
+## Emby Base URL
+
 This is for when the user wants to use some sort of reverse proxy. Once the base URL is entered (ex. base) everything on the website will be the following: http://localhost/base/ including all scripts and assets.
-Emby API Key
+
+## Emby API Key
+
 Put your Emby API key here. 
+
 Now you can hit the ‘Test Connectivity’ button.  You will get another green status box that says that you have successfully been connected to Emby.
 Hit the ‘Submit’ button.
-Emby Screenshot (after)
 
- 
+# Ombi:  CouchPotato
 
-
-
- 
-Ombi:  CouchPotato
-CouchPotato Screnshot (before)
-
- 
-Enabled
+## Enabled
 Select this to enable CouchPotato
 CouchPotato Hostname or IP
 Enter the hostname or the IP of CouchPotato here  **If using localhost, type it in**
