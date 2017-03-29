@@ -642,8 +642,6 @@ Click this button to add the new user manually
 
 The settings button takes you to the User Management Settings in the Admin Settings area
 
-## User Management Screenshot (bottom section before)
-
 # Details/Edit
 
 ## Modify Permissions
