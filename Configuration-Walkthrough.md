@@ -626,9 +626,7 @@ You can get to the user management from either the button on the top of the scre
 
 The first time you enter User Management it will take a few seconds to load your current users
 
-## User Management Screenshot (top section)
-
-# User, Password and Email address
+## User, Password and Email address
 
 You can manually enter a user to give them access to the Ombi request page
 
@@ -657,5 +655,5 @@ You can customize the permission of each user here by placing a check in the cir
 You can customize the features available to each user here by placing a check in the circle for the feature you wish to be available to each user
 
 Once you have selected the permissions and features, you can update the users permissions
- 
+
 Now your user permissions are setup
