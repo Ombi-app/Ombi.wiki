@@ -51,84 +51,73 @@ Default is set to 3579 but you may change it.  Just remember that if you change 
 
 ## Base URL
 This is for when the user wants to use some sort of reverse proxy. Once the base URL is entered (ex. base) everything on the website will be the following: http://localhost/base/ including all scripts and assets.
-API Key
+
+## API Key
 This is currently working but also under development.  This is reserved for advanced users that wish to use the Ombi API to interact with the application.  You will more than likely leave this field blank.
 If you use the API Key, then select which API you would like to use by checking the box next to it.
-Custom Donation URL
+
+## Custom Donation URL
+
 You can enter a link to your paypal donate page, or other payment sites you may use that allow a link for someone to donate to you.
-Donation Button Message
+
+## Donation Button Message
 This will allow you to change the message for your custom donate button.  This will be to the right of the standard donate button for Ombi.
-Request Limits
+
+## Request Limits
 Standard is set to 0 which means there are no limits to the number of requests your users can make.  Later, we will discuss the ability to override this function on a per user basis.
 Once you have configured your settings hit submit.
- 
-Ombi Configuration Shreenshot (after)
-
- 
 
  
-Ombi:  Customization Settings
-Customization Settings Screenshot (before)
-
-  
-Application Name
+# Ombi:  Customization Settings
+## Application Name
 This will change the name that shows up in your top left area of  the page that currently says ‘Ombi’.
-Theme
+
+## Theme
 You can currently choose from a Dark Theme and the Original Blue theme.
-Default Language
+
+## Default Language
 Select from a variety of languages that Ombi has been translated to.
-Default Admin Sort Order
+
+## Default Admin Sort Order
 Choose the default sort order you would like to see requests displayed in.
-Default Admin Filter
+
+## Default Admin Filter
 Choose the default filter you would like applied when viewing the requests.
-Enable Issues
+
+## Enable Issues
 This is for when the user wants to use some sort of reverse proxy. Once the base URL is entered (ex. base) everything on the website will be the following: http://localhost/base/ including all scripts and assets.
-Enable Netflix results to be shown in the search
+
+## Enable Netflix results to be shown in the search
 When searching for movies / tv shows if this is enabled we will also call the Netflix Roulette API to check if this is available on Netflix. If so it will show a "Available on Netflix" iconOnce you have changed the settings to your preference, hit the ‘Submit’ button.
-Customization Settings Screenshot (after)
 
- 
-
-
-
-
-Ombi:  Landing Page
+# Ombi:  Landing Page
 This will allow you to have your users come to a landing page you can add messages to and gives them the status of your server.
-Landing Page Screenshot (before)
 
- 
-
-Enable
+## Enable
 Enable or disable the landing page
-Show before the login
+
+## Show before the login
 When landing page is enabled, this will determine if the user sees the page before they login, or after they login.
-Enable a notice
+
+## Enable a notice
 You can create a custom notice to show users on the landing page.
-Enable a time limit for the notices
+
+## Enable a time limit for the notices
 Set a schedule for the notice to run.  I set my first one to stay active for 7 days.  
- 
-Landing Page Screenshot (after)
 
- 
-
-
-
-
- 
-Ombi:  Authentication
-Authentication Screenshot
-
- 
-Enable User Authentication
+# Ombi:  Authentication
+## Enable User Authentication
 This setting was set during the wizard, but you can also change the setting here
 Require users to login with their passwords
 This setting was set during the wizard, but you can also change the setting here
-User Management
+
+## User Management
 This button takes you to the same user management page that you can get to using the ‘User Management’ button on the top of the page
-Denied users
+
+## Denied users
 Enter a comma separated list of users you want to deny access to your request page.
  
-Ombi:  User Management Settings
+# Ombi:  User Management Settings
 The settings her are personal preference, so you can set them how you want your page to function
 User Management Screenshot
 
