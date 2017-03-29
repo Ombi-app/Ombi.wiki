@@ -11,30 +11,29 @@ We will be going through the setup for Plex Server.
  
 Enter the username and password you use to log into your Plex account and hit ‘Request Token’
 
-##Plex Server Info
+## Plex Server Info
 
 Verify your Plex info is correct and choose SSL if you are running Plex in SSL then hit ‘Next’
  
-##Default search settings
-
+## Default search settings
 
 Select what searching you will allow your users to do when making requests on Ombi
 
-##Default User Settings
-
+## Default User Settings
 
 Choose if you would like to enable security on your requests page
 Checking the boxes will determine if your page will require a visitor to enter their Plex username and/or password
- 
 
-Create Admin Account
+## Create Admin Account
+
 Create an administrator account.  This will be different than your Plex user.  Using a different username and password will help to avoid confusion when wanting to do administrative tasks.
 
  
 
-Admin Screen
+## Admin Screen
+
 Now you should be setup and ready to configure Ombi
-In the top right corner, under the Admin menu, select settngs
+In the top right corner, under the Admin menu, select settings
  
 
  
@@ -43,17 +42,14 @@ This is the main settings screen
 Please use the information on this screen when filling out bugs on the github page
 Things like your version number, OS and branch need to be entered into your bug tickets
 
- 
+Now we will take you step by step through the configuration, starting with Ombi Configuration
 
-Now we will take you step by step through the configuration, starting with Ombi Configuration.
- 
-Ombi:  Ombi Configuration
-Ombi Configuration Screenshot (before)
+# Ombi:  Ombi Configuration
 
- 
-Port
+## Port
 Default is set to 3579 but you may change it.  Just remember that if you change it the Ombi will need to be restarted and you will need to use the new port in when accessing it via your browser.  You will also need to configure your router to allow this port to the computer you installed Ombi on.  There are many walkthroughs online on how to do port forwarding or open firewall ports for every router brand.
-Base URL
+
+## Base URL
 This is for when the user wants to use some sort of reverse proxy. Once the base URL is entered (ex. base) everything on the website will be the following: http://localhost/base/ including all scripts and assets.
 API Key
 This is currently working but also under development.  This is reserved for advanced users that wish to use the Ombi API to interact with the application.  You will more than likely leave this field blank.
