@@ -8,7 +8,6 @@ Hit next
 
 We will be going through the setup for Plex Server.
 
- 
 Enter the username and password you use to log into your Plex account and hit ‘Request Token’
 
 ## Plex Server Info
@@ -33,8 +32,6 @@ Create an administrator account.  This will be different than your Plex user.  U
 Now you should be setup and ready to configure Ombi
 In the top right corner, under the Admin menu, select settings
 
-
- 
 ## Settings Page
 
 This is the main settings screen
