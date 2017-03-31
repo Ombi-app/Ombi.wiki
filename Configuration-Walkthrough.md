@@ -607,6 +607,8 @@ Once your test is successful, click the ‘Submit’ button to save the setup
 
 # Ombi:  Newsletter Settings
 
+![](http://www.ombi.io/img/wiki/image040.png)
+
 Now that we skipped ahead and entered the email settings, we can configure the Newsletter Settings
 
 ## Enable Newsletter
@@ -621,6 +623,8 @@ Once enabled, you can send a test email to the admin email and save your setting
 
 # Ombi:  Mass Email
 
+![](http://www.ombi.io/img/wiki/image041.png)
+
 ## Subject
 
 Enter a subject for the email
@@ -632,6 +636,8 @@ Enter the email message you want to send to all users
 You can also send the email as a test message to the admin email
 
 # Ombi:  Logs
+
+![](http://www.ombi.io/img/wiki/image042.png)
 
 If you fill out bug reports on the Github page for Ombi, you will need to gather log information for your ticket
  
@@ -651,6 +657,8 @@ You can select the number of entries to show and even search for keywords in the
  
 # Ombi:  Updates
 
+![](http://www.ombi.io/img/wiki/image043.png)
+
 ## Status
 
 The Status tab shows you the current version, the branch you are running and whether or not there is an update available
@@ -662,6 +670,8 @@ If you are ever asked to use the EAP branch for testing, you will need to select
 The Recent Changes tab shows a history of changes made to the Ombi releases
  
 # Ombi:  Scheduled Jobs
+
+![](http://www.ombi.io/img/wiki/image044.png)
 
 ## Job Last Run table
 
@@ -695,6 +705,8 @@ You can get to the user management from either the button on the top of the scre
 
 The first time you enter User Management it will take a few seconds to load your current users
 
+![](http://www.ombi.io/img/wiki/image045.png)
+
 ## User, Password and Email address
 
 You can manually enter a user to give them access to the Ombi request page
@@ -711,7 +723,11 @@ Click this button to add the new user manually
 
 The settings button takes you to the User Management Settings in the Admin Settings area
 
+![](http://www.ombi.io/img/wiki/image046.png)
+
 # Details/Edit
+
+![](http://www.ombi.io/img/wiki/image047.png)
 
 ## Modify Permissions
 
@@ -722,5 +738,7 @@ You can customize the permission of each user here by placing a check in the cir
 You can customize the features available to each user here by placing a check in the circle for the feature you wish to be available to each user
 
 Once you have selected the permissions and features, you can update the users permissions
+
+![](http://www.ombi.io/img/wiki/image048.png)
 
 Now your user permissions are setup
