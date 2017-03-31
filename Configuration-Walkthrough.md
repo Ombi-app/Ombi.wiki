@@ -727,8 +727,6 @@ The settings button takes you to the User Management Settings in the Admin Setti
 
 # Details/Edit
 
-![](http://www.ombi.io/img/wiki/image047.png)
-
 ## Modify Permissions
 
 You can customize the permission of each user here by placing a check in the circle for the access you wish to grant to each user
@@ -737,8 +735,10 @@ You can customize the permission of each user here by placing a check in the cir
 
 You can customize the features available to each user here by placing a check in the circle for the feature you wish to be available to each user
 
+![](http://www.ombi.io/img/wiki/image047.png)
+
 Once you have selected the permissions and features, you can update the users permissions
 
-![](http://www.ombi.io/img/wiki/image048.png)
-
 Now your user permissions are setup
+
+![](http://www.ombi.io/img/wiki/image048.png)
