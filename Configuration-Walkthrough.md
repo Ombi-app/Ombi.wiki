@@ -2,20 +2,32 @@
 ## URL
 In the address bar, you need to access Ombi at localhost:3579 and you will be redirected to the wizard.
 
+![](http://www.ombi.io/img/wiki/image002.png)
+
 Hit next
 
+![](http://www.ombi.io/img/wiki/image003.png)
+
 ## Installation Type
+
+![](http://www.ombi.io/img/wiki/image004.png)
 
 We will be going through the setup for Plex Server.
 
  
 Enter the username and password you use to log into your Plex account and hit ‘Request Token’
 
+![](http://www.ombi.io/img/wiki/image005.png)
+
 ## Plex Server Info
 
 Verify your Plex info is correct and choose SSL if you are running Plex in SSL then hit ‘Next’
- 
+
+![](http://www.ombi.io/img/wiki/image006.png)
+
 ## Default search settings
+
+![](http://www.ombi.io/img/wiki/image007.png)
 
 Select what searching you will allow your users to do when making requests on Ombi
 
@@ -24,20 +36,26 @@ Select what searching you will allow your users to do when making requests on Om
 Choose if you would like to enable security on your requests page
 Checking the boxes will determine if your page will require a visitor to enter their Plex username and/or password.
 
+![](http://www.ombi.io/img/wiki/image008.png)
+
 ## Create Admin Account
 
 Create an administrator account.  This will be different than your Plex user.  Using a different username and password will help to avoid confusion when wanting to do administrative tasks.
+
+![](http://www.ombi.io/img/wiki/image009.png)
 
 ## Admin Screen
 
 Now you should be setup and ready to configure Ombi
 In the top right corner, under the Admin menu, select settings
 
-
+![](http://www.ombi.io/img/wiki/image010.png)
  
 ## Settings Page
 
 This is the main settings screen
+
+![](http://www.ombi.io/img/wiki/image011.png)
 
 Please use the information on this screen when filling out bugs on the github page
 Things like your version number, OS and branch need to be entered into your bug tickets
