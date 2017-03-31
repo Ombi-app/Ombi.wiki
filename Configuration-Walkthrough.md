@@ -156,6 +156,8 @@ Set a schedule for the notice to run.  I set my first one to stay active for 7 d
 
 ## Enable User Authentication
 
+![](http://www.ombi.io/img/wiki/image018.png)
+
 This setting was set during the wizard, but you can also change the setting here
 Require users to login with their passwords
 This setting was set during the wizard, but you can also change the setting here
@@ -170,6 +172,8 @@ Enter a comma separated list of users you want to deny access to your request pa
  
 # Ombi:  User Management Settings
 
+![](http://www.ombi.io/img/wiki/image019.png)
+
 The settings her are personal preference, so you can set them how you want your page to function
 User Management Screenshot
 
@@ -183,6 +187,8 @@ Also, these settings will only be applied to new users that you invite to your P
 Again, this will be for new users.  But these settings will determine if the new users receives the Newsletter, or will receive notifications when the items they have requested become available.
 
 # Ombi:  Plex
+
+![](http://www.ombi.io/img/wiki/image020.png)
 
 ## Enable
 
@@ -229,10 +235,14 @@ You will get a green status box that lets you know the authentication to Plex wa
 
 Now you can hit the ‘Test Connectivity’ button.  You will get another green status box that says that you have successfully been connected to Plex.
 Hit the ‘Submit’ button.
+
+![](http://www.ombi.io/img/wiki/image021.png)
  
 # Ombi:  Emby
 
 These directions will be as close as I can get since I do not run Emby.
+
+![](http://www.ombi.io/img/wiki/image022.png)
 
 ## Enable
 
@@ -265,7 +275,11 @@ Put your Emby API key here.
 Now you can hit the ‘Test Connectivity’ button.  You will get another green status box that says that you have successfully been connected to Emby.
 Hit the ‘Submit’ button.
 
+![](http://www.ombi.io/img/wiki/image023.png)
+
 # Ombi:  CouchPotato
+
+![](http://www.ombi.io/img/wiki/image024.png)
 
 ## Enabled
 
@@ -308,8 +322,12 @@ Next, select which quality profile you want Ombi to assign as the default for ne
 Now you can hit the ‘Test Connectivity’ button.  You will get another green status box that says that you have successfully been connected to CouchPotato.
 
 Hit the ‘Submit’ button.
+
+![](http://www.ombi.io/img/wiki/image025.png)
  
 # Ombi:  Watcher (beta)
+
+![](http://www.ombi.io/img/wiki/image026.png)
 
 ## Enabled
 
@@ -340,6 +358,8 @@ Now you can hit the ‘Test Connectivity’ button.  You will get another green 
 Hit the ‘Submit’ button.
 
 # Ombi:  Radarr (beta)
+
+![](http://www.ombi.io/img/wiki/image027.png)
 
 ## Enabled
 
@@ -377,8 +397,9 @@ Now you can hit the ‘Test Connectivity’ button.  You will get another green 
 
 Hit the ‘Submit’ button.
 
- 
 # Ombi:  Sonarr
+
+![](http://www.ombi.io/img/wiki/image028.png)
 
 ## Enabled
 
@@ -420,7 +441,11 @@ Now you can hit the ‘Test Connectivity’ button.  You will get another green 
 
 Hit the ‘Submit’ button
 
+![](http://www.ombi.io/img/wiki/image029.png)
+
 # Ombi:  SickRage
+
+![](http://www.ombi.io/img/wiki/image030.png)
 
 ## Enabled
 
@@ -455,6 +480,8 @@ Hit the ‘Submit’ button
 
 # Ombi:  Headphones
 
+![](http://www.ombi.io/img/wiki/image031.png)
+
 ## Enabled
 
 Click this to enable Headphones
@@ -484,6 +511,8 @@ Now you can hit the ‘Test Connectivity’ button.  You will get another green 
 Hit the ‘Submit’ button
 
 # Ombi:  Notifications
+
+![](http://www.ombi.io/img/wiki/image032.png)
 
 We are going to go through the setup of mail settings ahead of time because this is requires for the Newsletter and mass Email functions
 
@@ -521,9 +550,11 @@ Enter the username and password for your SMTP authentication
 
 You can now test the settings and if you have setup Email notifications correctly, click the ‘Submit’ button
 
-Email Notifications Screenshot (after)
+![](http://www.ombi.io/img/wiki/image033.png)
 
 # Notifications:  Pushbullet
+
+![](http://www.ombi.io/img/wiki/image034.png)
 
 **Please note. Before setting up Pushbullet Notifications, must have a valid Pushbullet account. (It's Free)
 
@@ -539,13 +570,21 @@ Pushbullet Account Steps
 
 1.    Click on settings, click on account and scroll down to Access Tokens. Click on create Access Token.
 
+![](http://www.ombi.io/img/wiki/image035.png)
+
 2.    Copy the Access Token and paste it into an open notepad file for easy access
+
+![](http://www.ombi.io/img/wiki/image036.png)
 
 3.    If you only have one device registered with Pushbullet or if you want to send push notifications to ALL registered devices, then copy and paste this access token to the access token box in Ombi. Proceed to Step 6
 
 4.    If you want to send to specific devices only, in our example an iPhone, we need the Pushbullet Identification for that device. (You can go to https://docs.pushbullet.com/ to educate yourself on the Pushbullet API.) Open up a new browser tab and proceed to https://api.pushbullet.com/v2/devices. You will be prompted for a user name and password, enter your Access Token as both the User Name and Password. This is the API function to call for the list of all devices associated with your Pushbullet Account.
 
+![](http://www.ombi.io/img/wiki/image037.png)
+
 5.    After you enter in your access token as both the username and the password, it will return a list of devices both active and inactive associated with your account. Look for the device that you want to send the Pushbullet Notifications to and grab the string of characters and numbers to the right of the "iden:" tag. (In Photo 6, it is highlighted blue and underlined) You do not need the quotations "" just everything in between. Copy and paste this into an empty notepad and proceed to Step 6.
+
+![](http://www.ombi.io/img/wiki/image038.png)
 
 6.    If you are pushing to all devices or only have one device registered, leave the device Identification blank and only enter in your Access Token. If you are wanting to only push to certain devices, enter the Device Identification under "Device Identifier".
 
@@ -555,7 +594,7 @@ Enter the “Device Identifier” you created from Pushbullet
 
 You can now test the settings and if you have setup Email notifications correctly, click the ‘Submit’ button
 
-Pushbullet Screenshot (after)
+![](http://www.ombi.io/img/wiki/image039.png)
  
 # Notifications:  Other
 
