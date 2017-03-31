@@ -64,6 +64,8 @@ Now we will take you step by step through the configuration, starting with Ombi 
 
 # Ombi:  Ombi Configuration
 
+![](http://www.ombi.io/img/wiki/image012.png)
+
 ## Port
 
 Default is set to 3579 but you may change it.  Just remember that if you change it the Ombi will need to be restarted and you will need to use the new port in when accessing it via your browser.  You will also need to configure your router to allow this port to the computer you installed Ombi on.  There are many walkthroughs online on how to do port forwarding or open firewall ports for every router brand.
@@ -90,7 +92,11 @@ This will allow you to change the message for your custom donate button.  This w
 Standard is set to 0 which means there are no limits to the number of requests your users can make.  Later, we will discuss the ability to override this function on a per user basis.
 Once you have configured your settings hit submit.
 
+![](http://www.ombi.io/img/wiki/image013.png)
+
 # Ombi:  Customization Settings
+
+![](http://www.ombi.io/img/wiki/image014.png)
 
 ## Application Name
 
@@ -120,7 +126,11 @@ This is for when the user wants to use some sort of reverse proxy. Once the base
 
 When searching for movies / tv shows if this is enabled we will also call the Netflix Roulette API to check if this is available on Netflix. If so it will show a "Available on Netflix" iconOnce you have changed the settings to your preference, hit the ‘Submit’ button.
 
+![](http://www.ombi.io/img/wiki/image015.png)
+
 # Ombi:  Landing Page
+
+![](http://www.ombi.io/img/wiki/image016.png)
 
 This will allow you to have your users come to a landing page you can add messages to and gives them the status of your server.
 
@@ -138,7 +148,9 @@ You can create a custom notice to show users on the landing page.
 
 ## Enable a time limit for the notices
 
-Set a schedule for the notice to run.  I set my first one to stay active for 7 days.  
+Set a schedule for the notice to run.  I set my first one to stay active for 7 days.
+
+![](http://www.ombi.io/img/wiki/image017.png)
 
 # Ombi:  Authentication
 
