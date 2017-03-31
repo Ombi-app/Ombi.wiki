@@ -6,7 +6,7 @@ Testet on Linux debian 8.7 with Ombi.
   <VirtualHost *:80>
       #enable connections and load websocket content
   
-      RewriteEngine on`
+      RewriteEngine on
       ReWriteCond %{SERVER_PORT} !^443$
       RewriteRule ^/websocket wss://%{HTTP_HOST}/websocket [NC,R,L]
       RewriteRule ^/sockjs/(.*)/websocket wss://%{HTTP_HOST}/sockjs//websocket [NC,R,L]
@@ -23,11 +23,11 @@ Testet on Linux debian 8.7 with Ombi.
 	  
       ServerName yourHostname
       ServerAlias *yourHostname
-      ## SSL Engine Switch:
-      # Enable/Disable SSL for this virtual host.
+      ##SSL Engine Switch:
+      #Enable/Disable SSL for this virtual host.
       SSLEngine on
 
-      ## Proxy to port 3579
+      ##Proxy to port 3579
       #Replace xxx.xxx.xxx.xxx with your servers IP adress or hostname
       #Replace yourCertname with your servers SSL certificate name
       SSLProxyEngine On
