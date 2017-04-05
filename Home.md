@@ -1,6 +1,7 @@
 Welcome to the Ombi wiki!
 
 [FAQ](https://github.com/tidusjar/Ombi/wiki/FAQ)
+[Configuration Walkthrough](https://github.com/tidusjar/Ombi/wiki/Configuration-Walkthrough)
 
 [Installing on Debian/Ubuntu](https://github.com/tidusjar/Ombi/wiki/Installing-on-Debian-Ubuntu)
 
