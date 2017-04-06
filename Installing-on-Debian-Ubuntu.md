@@ -45,7 +45,7 @@ http://www.mono-project.com/docs/getting-started/install/linux/
 
 ```sudo nano /etc/init/ombi.conf```
 
-#####Paste in the following:
+##### Paste in the following:
 
 ```
 start on runlevel [2345]
