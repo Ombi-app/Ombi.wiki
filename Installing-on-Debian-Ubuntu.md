@@ -1,12 +1,13 @@
-#Debian/Ubuntu
+# Debian/Ubuntu
 
 To configure Ombi to run on debian/ubuntu and set it to start up with the system, do the following (via terminal):
 
-####Create a location to drop the files (up to you, we'll use /opt/Ombi as an example)
+#### Create a location to drop the files (up to you, we'll use /opt/Ombi as an example)
 
 ```sudo mkdir /opt/Ombi```
 
-####Download the release zip
+#### Download the release zip
+
 ```
 sudo wget {release zip file url}
 sudo unzip Ombi.zip -d /opt/Ombi
@@ -14,7 +15,7 @@ sudo unzip Ombi.zip -d /opt/Ombi
 
 >Note you need unzip for the above command `sudo apt-get install zip unzip`
 
-####Install Mono (must be on v4.x or above for compatibility)
+#### Install Mono (must be on v4.x or above for compatibility)
 
 ```
 sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys 3FA7E0328081BFF6A14DA29AA6A19B38D3D831EF
@@ -23,25 +24,24 @@ sudo apt-get update
 sudo apt-get install mono-devel
 ```
 
-####Check your Mono version
+#### Check your Mono version
 
 ```sudo mono --version```
 
 if you don't see v4.x or above, uninstall it, and check here for instructions:
 http://www.mono-project.com/docs/getting-started/install/linux/
 
-####Verify Mono properly runs Ombi
+#### Verify Mono properly runs Ombi
 
 ```sudo /usr/bin/mono /opt/Ombi/Release/Ombi.exe```
 
-
-####The following instructions will be slightly different depending on the version/flavor of linux that you are currently running. The first group is for upstart, the second group is for systemd.
+#### The following instructions will be slightly different depending on the version/flavor of linux that you are currently running. The first group is for upstart, the second group is for systemd.
 
 ***
 
 #### Upstart Instructions (Ubuntu 14.10 and earlier)
 
-#####Create an upstart script to auto-start Ombi with your system (using port 80 in this example)
+##### Create an upstart script to auto-start Ombi with your system (using port 80 in this example)
 
 ```sudo nano /etc/init/ombi.conf```
 
@@ -63,13 +63,13 @@ script
 end script
 ```
 
-####Systemd instructions (Debian 8 and later/Ubuntu 15.04 and later)
+#### Systemd instructions (Debian 8 and later/Ubuntu 15.04 and later)
 
-#####Create a systemd script to auto-start Ombi with your system (using port 80 in this example)
+##### Create a systemd script to auto-start Ombi with your system (using port 80 in this example)
 
 ```sudo nano /etc/systemd/system/ombi.service```
 
-#####Paste in the following
+##### Paste in the following
 
 ```
 [Unit]
@@ -86,7 +86,7 @@ ExecStart=/usr/bin/mono /opt/Ombi/Release/Ombi.exe
 WantedBy=multi-user.target
 ```
 
-#####Next, reload the daemon and enable the service:
+##### Next, reload the daemon and enable the service:
 
 ```sudo systemctl daemon-reload```
 
@@ -94,7 +94,7 @@ WantedBy=multi-user.target
 
 ***
 
-####Reboot, then open up your browser to check that it's running!
+#### Reboot, then open up your browser to check that it's running!
 
 ```
 sudo shutdown -r 00
