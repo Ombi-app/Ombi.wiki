@@ -10,7 +10,7 @@ Welcome to the Ombi wiki!
 
 [Installing on FreeBSD](https://github.com/tidusjar/Ombi/wiki/Installing-on-FreeBSD)
 
-[Installing on Windows](http://www.htpcguides.com/install-plex-requests-net-windows-system-service/)
+[Installing on Windows](https://forums.ombi.io/viewtopic.php?f=6&t=4)
 
 [Windows Firewall Workaround](https://www.reddit.com/r/PleX/comments/51lju9/plexrequestsnet_setup/d7fogom/)
 
