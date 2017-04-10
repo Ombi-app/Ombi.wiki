@@ -2,7 +2,7 @@
 
 **Create the Ombi update script**
        
-    nano ~/update_pr.sh
+    nano ~/update_ombi.sh
 
 **Paste in the following code (right click if using terminal)**
 ```
