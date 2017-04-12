@@ -30,3 +30,6 @@ To log in you need to call the endpoint `/token/` with the following body in a `
 ```
 
 The above `access_token` can be used to authenticate all other requests.
+
+## Endpoints ##
+* [Request](https://github.com/tidusjar/Ombi/wiki/API---Requests)
