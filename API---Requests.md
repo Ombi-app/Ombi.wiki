@@ -111,7 +111,7 @@
 ##### Endpoint: `/search` #####
 ##### Summary `Searches all requests` ##### 
 ##### Parameters: `searchTerm(string)` ######
-##### Example: `http://localhost:52038/api/v1/request/search/007` ######
+##### Example: `http://localhost:52038/api/v1/request/search/Boss` ######
 ##### Returns Json ######
 ```
 [
