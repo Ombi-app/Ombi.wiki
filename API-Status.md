@@ -1,17 +1,8 @@
 ## ## 
 **Endpoint: "/status/"**
 
-## GET ##
-
-##### Summary #####
-Http 200 OK
-
-##### Parameters ######
-
-*None*
-
-##### Returns Http Status ######
-
-```
-200
-```
+## Get Status ##
+##### HTTP Method: `GET` ####
+##### Summary `Checks the application is up and responding` #####
+##### Parameters `none` ######
+##### Returns: `200 (OK)` ######
