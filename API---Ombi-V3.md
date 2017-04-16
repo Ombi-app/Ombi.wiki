@@ -33,3 +33,4 @@ The above `access_token` can be used to authenticate all other requests.
 
 ## Endpoints ##
 * [Request](https://github.com/tidusjar/Ombi/wiki/API---Requests)
+* [Status}(https://github.com/tidusjar/Ombi/wiki/API-Status)
