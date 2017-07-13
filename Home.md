@@ -6,7 +6,7 @@ Welcome to the Ombi wiki!
 
 [Installing on Debian/Ubuntu](https://github.com/tidusjar/Ombi/wiki/Installing-on-Debian-Ubuntu)
 
-[Installing on Mac OS X](https://github.com/tidusjar/Ombi/wiki/Installing-on-Mac-OS-X)
+[Installing on macOS](https://github.com/tidusjar/Ombi/wiki/Installing-on-macOS)
 
 [Installing on FreeBSD](https://github.com/tidusjar/Ombi/wiki/Installing-on-FreeBSD)
 
