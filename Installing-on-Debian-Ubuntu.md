@@ -94,6 +94,9 @@ User=root
 Group=root
 Type=simple
 ExecStart=/usr/bin/mono /opt/Ombi/Release/Ombi.exe
+TimeoutStopSec=30
+Restart=always
+RestartSec=5
 
 [Install]
 WantedBy=multi-user.target
