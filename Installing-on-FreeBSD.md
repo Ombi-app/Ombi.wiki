@@ -68,7 +68,7 @@ load_rc_config ${name}
 
 procname="/usr/local/bin/mono"
 command="/usr/sbin/daemon"
-command_args="${procname} /usr/local/bin/ombi/Ombi.exe"
+command_args="-f ${procname} /usr/local/bin/ombi/Ombi.exe"
 
 run_rc_command "$1"
 ```
