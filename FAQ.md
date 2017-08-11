@@ -128,7 +128,7 @@ All of these assuming you named the service ombi and your cmd session is navigat
 1. In SMTP port use 587 for O365, or 465 for gmail
 1. In Email sender use your o365 or gmail address. Do note that setting up an alias on your o365/gmail mailaccount allows you to use an address other than your main one.
 1. Set email recipient to any email you want to test against.
-1. Fill in your full email address and password in the username and password field. Note: If you're using 2FA on your Google account you'll first need to [generate an app password.](https://support.google.com/accounts/answer/185833?hl=en)
+1. Fill in your full email address and password in the username and password field. Note: If you're using 2FA on your Google account you'll first need to [generate an app password.](https://support.google.com/accounts/answer/185833?hl=en) and use this in place of your normal password.
 
 Submit these settings, and then you can run a test, and check that everything is working.
 
