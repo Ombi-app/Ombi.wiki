@@ -158,8 +158,8 @@ Set a schedule for the notice to run.  I set my first one to stay active for 7 d
 
 ![](http://www.ombi.io/img/wiki/image018.png)
 
-Require users to login with their passwords
-This setting was set during the wizard, but you can also change the setting here
+Require users to login with their passwords.
+This setting was set during the wizard, but you can also change the setting here.
 
 ## User Management
 
