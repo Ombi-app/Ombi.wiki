@@ -364,7 +364,7 @@ Hit the ‘Submit’ button.
 
 Check this box to enable Radarr
 
-## Watcher Hostname or IP
+## Radarr Hostname or IP
 
 Enter the hostname or IP of Radarr  **If using localhost, type it in**
 
