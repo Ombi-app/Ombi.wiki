@@ -545,7 +545,7 @@ Enter the email address that your users will reply to and that Ombi uses as the 
 
 ## Username and Password
 
-Enter the username and password for your SMTP authentication. Note: If you're using 2FA on your Google account you'll first need to [generate an app password.](https://support.google.com/accounts/answer/185833?hl=en)
+Enter the username and password for your SMTP authentication. Note: If you're using 2FA on your Google account you'll first need to [generate an app password.](https://support.google.com/accounts/answer/185833?hl=en) and use this in place of your normal password.
 
 You can now test the settings and if you have setup Email notifications correctly, click the ‘Submit’ button
 
