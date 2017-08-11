@@ -173,7 +173,7 @@ Enter a comma separated list of users you want to deny access to your request pa
 
 ![](http://www.ombi.io/img/wiki/image019.png)
 
-The settings her are personal preference, so you can set them how you want your page to function
+The settings here are personal preference, so you can set them how you want your page to function.
 User Management Screenshot
 
 ## Permissions
