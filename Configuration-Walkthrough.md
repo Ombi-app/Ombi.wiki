@@ -692,7 +692,7 @@ You can edit the time that the request limit resets for users
 
 This is a CRON Expression that will determine the frequency and the time that the newsletter is sent
 
-For more information on setting up a CRON Expression, visit this link.
+For more information on setting up a CRON Expression, [visit this link.](http://www.cronmaker.com).
  
 # Ombi:  Request Fault Queue
 
