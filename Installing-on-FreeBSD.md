@@ -55,6 +55,9 @@ Edit the file and insert the contents below
 #                       you want it to be. It uses 'ombi' group by
 #                       default. Do not sets it as empty or it will run
 #                       as wheel.
+# ombi_data_dir:	Directory where ombi configuration
+#			data is stored.
+#			Default: /usr/local/bin/ombi
 
 . /etc/rc.subr
 
@@ -65,10 +68,19 @@ load_rc_config ${name}
 : ${ombi_enable:=NO}
 : ${ombi_user:=ombi}
 : ${ombi_group:=ombi}
+: ${ombi_data_dir:="/usr/local/bin/ombi"}
 
 procname="/usr/local/bin/mono"
 command="/usr/sbin/daemon"
 command_args="-f ${procname} /usr/local/bin/ombi/Ombi.exe"
+
+start_precmd=ombi_precmd
+ombi_precmd() {
+    if [ ! -d ${ombi_data_dir} ]; 
+    then install -d -o ${ombi_user} -g ${ombi_group} ${ombi_data_dir}
+    fi
+    export XDG_CONFIG_HOME=${ombi_data_dir}
+}
 
 run_rc_command "$1"
 ```
