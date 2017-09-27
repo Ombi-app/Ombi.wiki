@@ -2,7 +2,7 @@ Welcome to the Ombi wiki!
 
 ## V3
 
-API Information
+[Api Information](https://github.com/tidusjar/Ombi/wiki/Api-Information)
 
 Installation
 
