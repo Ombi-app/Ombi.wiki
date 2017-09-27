@@ -4,6 +4,8 @@ Welcome to the Ombi wiki!
 
 [Api Information](https://github.com/tidusjar/Ombi/wiki/Api-Information)
 
+[Settings](https://github.com/tidusjar/Ombi/wiki/Settings)
+
 Installation
 
 ## V2 (Deprecated) 
