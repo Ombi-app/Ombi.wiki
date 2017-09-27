@@ -6,7 +6,7 @@ Welcome to the Ombi wiki!
 
 Installation
 
-## V2
+## V2 (Deprecated) 
 
 [FAQ](https://github.com/tidusjar/Ombi/wiki/FAQ)
 
