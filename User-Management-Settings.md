@@ -9,4 +9,5 @@ It will also look at the existing users that have been imported and update any d
 This is an autocomplete filed where you can type in the users username and select users that you DO NOT want to be imported if the above option is enabled.
 
 ## Default Roles
-Choose the default roles that the imported users will take when the import job runs
+Choose the default roles that the imported users will take when the import job runs.
+You can view what the different roles mean [Here]()
