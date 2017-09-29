@@ -5,7 +5,7 @@ This will change most references to the word `Ombi` to a new name, this includes
 This is for any external links we send out (this link should be the externally accessible URL), usually in the form of an email.
 e.g. Password reset email - we use the Application URL to take them to a page where they can reset their password. 
 
-### Format:
+#### Format:
 `http://ombi.io/`
 
 ## Application Logo
