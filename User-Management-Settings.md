@@ -10,4 +10,4 @@ This is an autocomplete filed where you can type in the users username and selec
 
 ## Default Roles
 Choose the default roles that the imported users will take when the import job runs.
-You can view what the different roles mean [Here]()
+You can view what the different roles mean [Here](https://github.com/tidusjar/Ombi/wiki/User-Roles-Explained)
