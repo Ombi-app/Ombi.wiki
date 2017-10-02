@@ -70,6 +70,7 @@ load_rc_config ${name}
 : ${ombi_group:=ombi}
 : ${ombi_data_dir:="/usr/local/bin/ombi"}
 
+pidfile="${ombi_data_dir}/ombi.pid"
 procname="/usr/local/bin/mono"
 command="/usr/sbin/daemon"
 command_args="-f ${procname} /usr/local/bin/ombi/Ombi.exe"
