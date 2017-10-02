@@ -6,7 +6,7 @@ Welcome to the Ombi wiki!
 
 [Settings](https://github.com/tidusjar/Ombi/wiki/Settings)
 
-Installation
+[Installation](https://github.com/tidusjar/Ombi/wiki/Installation)
 
 ## V2 (Deprecated) 
 
