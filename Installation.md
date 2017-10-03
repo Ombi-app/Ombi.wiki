@@ -24,6 +24,33 @@ Seeing this error?
 
 Run `apt-get install libcurl4-openssl-dev`
 
+#### Run as systemd service (Ubuntu 15.04+)
+
+* `sudo nano /etc/systemd/system/ombi.service`
+* Paste the following:
+> Warning: you should create your own user/group to run Ombi. Using root is not ideal
+```
+[Unit]
+Description=Systemd script to run Ombi as a service
+After=network-online.target
+
+[Service]
+User=root
+Group=root
+WorkingDirectory=/opt/Ombi/
+ExecStart=/opt/Ombi/Ombi
+TimeoutStopSec=30
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
+```
+* `CTRL+X`
+* `sudo systemctl reload-dameon`
+* `sudo systemctl start ombi`
+* to ensure service is running: `sudo systemctl status ombi`
+
 ### MacOS
 
 * Download the latest `osx.zip`
