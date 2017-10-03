@@ -12,7 +12,7 @@
 * Extract to a directory e.g. `/opt/Ombi`
 * Set working directory as `/opt/Ombi`
 * Make the Ombi file an executable: `chmod +x Ombi`
-* Run Ombi `.\Ombi`  
+* Run Ombi `./Ombi`  
 
 Note: If you get the following:
 > libunwind.so.8: cannot open shared object file You may need to install libwind8.   
