@@ -4,3 +4,4 @@
     * [Customization Settings](https://github.com/tidusjar/Ombi/wiki/Customization-Settings)
     * [Landing Page Settings](https://github.com/tidusjar/Ombi/wiki/Landing-Page-Settings)
     * [User Management Settings](https://github.com/tidusjar/Ombi/wiki/User-Management-Settings)
+    * [Notification Settings](https://github.com/tidusjar/Ombi/wiki/Notification-Settings"
