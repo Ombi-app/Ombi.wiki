@@ -8,6 +8,8 @@ Welcome to the Ombi wiki!
 
 [Installation](https://github.com/tidusjar/Ombi/wiki/Installation)
 
+[Startup Parameters](https://github.com/tidusjar/Ombi/wiki/Startup-Parameters)
+
 *** 
 ## V2 (Deprecated) 
 
