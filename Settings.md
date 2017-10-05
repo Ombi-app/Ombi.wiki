@@ -6,3 +6,7 @@
     * [User Management Settings](https://github.com/tidusjar/Ombi/wiki/User-Management-Settings)
 * [Notification Settings](https://github.com/tidusjar/Ombi/wiki/Notification-Settings)
     * [Email Notifications](https://github.com/tidusjar/Ombi/wiki/Email-Notification-Settings)
+    * [Pushbullet Notifications](https://github.com/tidusjar/Ombi/wiki/Pushbullet-Notification-Settings)
+    * [Pushover Notifications](https://github.com/tidusjar/Ombi/wiki/Pushover-Notification-Settings)
+    * [Slack Notifications](https://github.com/tidusjar/Ombi/wiki/Slack-Notification-Settings)
+    * [Discord Notifications](https://github.com/tidusjar/Ombi/wiki/Discord-Notification-Settings)
