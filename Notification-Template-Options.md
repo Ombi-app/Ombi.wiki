@@ -1,0 +1,20 @@
+In all of the notification templates you are able to pass in data the Ombi will populate when sending out the notification message.
+
+Below are all the supported variables.
+
+| Variable       | Description |
+| ------------- |-------------| 
+| {RequestedUser}     |  The User who requested the content |
+| {RequestedDate}      | The Date the media was requested       | 
+| {Title} | The title of the request e.g. Lion King       |
+| {Overview} |    Overview of the requested item    |
+| {Year} |  The release year of the request     |
+| {EpisodesList} |    A comma seperated list of Episodes requested    |
+| {SeasonsList} |    A comma seperated list of seasons requested   |
+| {PosterImage} |   The requested poster image link    |
+| {ApplicationName} |    The Application Name from the Customization Settings   |
+| {ApplicationUrl} |   The Application URL from the Customization Settings    |
+| {LongDate} |  15 June 2017      |
+| {ShortDate} |  15/06/2017      |
+| {LongTime} |    16:02:34    |
+| {ShortTime} |    16:02    |
