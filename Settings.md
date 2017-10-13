@@ -11,5 +11,5 @@
     * [Pushover Notifications](https://github.com/tidusjar/Ombi/wiki/Pushover-Notification-Settings)
     * [Slack Notifications](https://github.com/tidusjar/Ombi/wiki/Slack-Notification-Settings)
     * [Discord Notifications](https://github.com/tidusjar/Ombi/wiki/Discord-Notification-Settings)
-* Tv
+* TV
     * [DogNzb Settings](https://github.com/tidusjar/Ombi/wiki/DogNzb-Settings)
