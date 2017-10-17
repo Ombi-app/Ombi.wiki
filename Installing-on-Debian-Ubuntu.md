@@ -115,3 +115,12 @@ WantedBy=multi-user.target
 ```
 sudo shutdown -r 00
 ```
+
+
+# PM2
+
+You can also use [https://github.com/Unitech/pm2](PM2) to mange your services, follow instructions to install and use this command to start up 
+
+`pm2 start Ombi`
+
+
