@@ -2,6 +2,8 @@ Welcome to the Ombi wiki!
 
 ## V3
 
+[Request Workflow](https://github.com/tidusjar/Ombi/wiki/Request-Workflow)
+
 [Api Information](https://github.com/tidusjar/Ombi/wiki/Api-Information)
 
 [Settings](https://github.com/tidusjar/Ombi/wiki/Settings)
