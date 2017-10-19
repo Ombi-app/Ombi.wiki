@@ -47,7 +47,7 @@ RestartSec=5
 WantedBy=multi-user.target
 ```
 * `CTRL+X`
-* `sudo systemctl reload-dameon`
+* `sudo systemctl dameon-reload`
 * `sudo systemctl start ombi`
 * to ensure service is running: `sudo systemctl status ombi`
 
