@@ -37,7 +37,7 @@ systemctl stop ombi.service
 echo "Ombi stopped...installing update..."
 unzip-strip $file $installdir
 echo "Update installed...starting Ombi"
-sudo systemctl start ombi.service
+systemctl start ombi.service
 echo "Ombi started...cleaning up..."
 rm -f $file
 echo "Update complete"
@@ -52,7 +52,7 @@ Make it executable
 chmod +x ~/update_ombi.sh 
 ```
 
-When an update is provided for Ombi simply run
+When an update is available for Ombi simply run
 
 ```
 sudo ./update_ombi.sh
