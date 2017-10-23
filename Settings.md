@@ -13,3 +13,5 @@
     * [Discord Notifications](https://github.com/tidusjar/Ombi/wiki/Discord-Notification-Settings)
 * TV
     * [DogNzb Settings](https://github.com/tidusjar/Ombi/wiki/DogNzb-Settings)
+* System
+    * [Update](https://github.com/tidusjar/Ombi/wiki/Update-Settings)
