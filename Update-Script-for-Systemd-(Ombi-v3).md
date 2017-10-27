@@ -1,3 +1,8 @@
+>## Development of this script has moved to [Unimatrix0/update_ombi](https://github.com/Unimatrix0/update_ombi). 
+> Stable updates will be imported here occasionally, please see the script repo for the most updated version.  
+  
+
+
 ### Systemd (Ubuntu based distros)
 
 **Create the Ombi update script**
