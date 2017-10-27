@@ -10,5 +10,5 @@ The path to your script, we will automatically pass it the following arguments i
 YourScript {UpdateDownloadUrl} {CurrentOmbiProcessId} {CurrentInstallLocation} {ProcessName} {Ombi Host Argument} {Ombi StoragePath Argument}
 ```
 
-The `{UpdateDownloadUrl}` is the Download that will contain either the .zip or .tar.gz file.
+The `{UpdateDownloadUrl}` is the Download that will contain either the .zip or .tar.gz file.  
 `{Ombi Host Argument}` and `{Ombi StoragePath Argument}` are the args that you may have passed into Ombi e.g. `Ombi Host Argument` could be `http://*:3579`
