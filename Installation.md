@@ -8,7 +8,7 @@
 
 ### Linux systems
 
-* Download the latest `linux.zip`
+* Download the latest `linux.tar.gz`
 * Extract to a directory e.g. `/opt/Ombi`
 * Set working directory as `/opt/Ombi`
 * Make the Ombi file an executable: `chmod +x Ombi`
