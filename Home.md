@@ -16,6 +16,8 @@ Welcome to the Ombi wiki!
 
 [Update Script for Systemd](https://github.com/tidusjar/Ombi/wiki/Update-Script-for-Systemd-(Ombi-v3))
 
+[Common Errors](https://github.com/tidusjar/Ombi/wiki/Common-Errors)
+
 *** 
 ## V2 (Deprecated) 
 
