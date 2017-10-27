@@ -14,16 +14,6 @@
 * Make the Ombi file an executable: `chmod +x Ombi`
 * Run Ombi `./Ombi`  
 
-Note: If you get the following:
-> libunwind.so.8: cannot open shared object file You may need to install libwind8.   
-
-Run `apt install libunwind8`
-
-Seeing this error?    
-> System.TypeInitializationException: The type initializer for 'System.Net.Http.CurlHandler' threw an exception.
-
-Run `apt install libcurl4-openssl-dev`
-
 #### Run as systemd service (Ubuntu 15.04+)
 
 * `sudo nano /etc/systemd/system/ombi.service`
