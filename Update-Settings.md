@@ -11,3 +11,4 @@ YourScript {UpdateDownloadUrl} {CurrentOmbiProcessId} {CurrentInstallLocation} {
 ```
 
 The `{UpdateDownloadUrl}` is the Download that will contain either the .zip or .tar.gz file.
+`{Ombi Host Argument}` and `{Ombi StoragePath Argument}` are the args that you may have passed into Ombi e.g. `Ombi Host Argument` could be `http://*:3579`
