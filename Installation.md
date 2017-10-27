@@ -41,7 +41,7 @@ RestartSec=5
 WantedBy=multi-user.target
 ```
 * Press <kbd>Ctrl</kbd>+<kbd>X</kbd> then <kbd>y</kbd> to save (assuming you're using nano).
-* `sudo systemctl dameon-reload`
+* `sudo systemctl daemon-reload`
 * `sudo systemctl start ombi`
 * to ensure service is running: `sudo systemctl status ombi`
 
