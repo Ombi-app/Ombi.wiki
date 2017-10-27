@@ -12,6 +12,7 @@ Welcome to the Ombi wiki!
 
 [Startup Parameters](https://github.com/tidusjar/Ombi/wiki/Startup-Parameters)
 
+[Translations](https://github.com/tidusjar/Ombi/wiki/Translations)
 
 [Update Script for Systemd](https://github.com/tidusjar/Ombi/wiki/Update-Script-for-Systemd-(Ombi-v3))
 
