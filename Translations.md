@@ -22,3 +22,4 @@ Example:
 The top level property will determine what page this translation is on, in the case above it is the Login page.
 The children properties then is the content on those pages e.g. `SignInButton`, this is the button on the Login page that you press to Login.
 
+Please note that `en.json` is the master, so if translations are missing from `de.json` for example then it will fallback to `en.json`.
