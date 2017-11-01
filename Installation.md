@@ -8,11 +8,13 @@
 
 ### Linux systems
 
-* Download the latest `linux.tar.gz`
-* Extract to a directory e.g. `/opt/Ombi`
-* Set working directory as `/opt/Ombi`
-* Make the Ombi file an executable: `chmod +x Ombi`
-* Run Ombi `./Ombi`  
+* `mkdir /opt/ombi`
+* cd into that directory `cd /opt/ombi`
+* Download the latest `linux.tar.gz` @ 
+  https://ci.appveyor.com/project/tidusjar/requestplex/branch/DotNetCore/artifacts
+* With the newly downloaded linux.tar.gz file in /opt/ombi run `tar xzf linux.tar.gz`
+* In the /opt/ombi directory make the Ombi file an executable: `chmod +x Ombi`
+* In the /opt/ombi directory run Ombi `./Ombi`  
 
 #### Run as systemd service (Ubuntu 15.04+)
 
