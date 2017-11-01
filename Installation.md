@@ -16,7 +16,8 @@
 * In the /opt/ombi directory make the Ombi file an executable: `chmod +x Ombi`
 * In the /opt/ombi directory run Ombi `./Ombi`  
 
-> If you decide to run Ombi as a different user, other than root, in accordance with the below warning; you need > to chown the Ombi folder to the user you change the systemd service to.
+> If you decide to run Ombi as a different user, other than root, in accordance with the below warning; you need     
+> to chown the Ombi folder to the user you change the systemd service to.
 > `sudo chown -R ombi:nogroup /opt/ombi`
 
 #### Run as systemd service (Ubuntu 15.04+)
