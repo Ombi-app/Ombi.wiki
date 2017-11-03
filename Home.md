@@ -18,7 +18,7 @@ Welcome to the Ombi wiki!
 
 [Common Errors](https://github.com/tidusjar/Ombi/wiki/Common-Errors)
 
-[NGINX Reverse Proxy examples (Linux)] (https://github.com/tidusjar/Ombi/wiki/Nginx-Reverse-Proxy-example-(Linux))
+[NGINX Reverse Proxy examples (Linux)](https://github.com/tidusjar/Ombi/wiki/Nginx-Reverse-Proxy-example-(Linux))
 
 *** 
 ## V2 (Deprecated) 
