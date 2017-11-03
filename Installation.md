@@ -8,17 +8,17 @@
 
 ### Linux systems
 
-* `mkdir /opt/ombi`
-* cd into that directory `cd /opt/ombi`
+* `mkdir /opt/Ombi`
+* cd into that directory `cd /opt/Ombi`
 * Download the latest `linux.tar.gz` @ 
   https://ci.appveyor.com/project/tidusjar/requestplex/branch/DotNetCore/artifacts
-* With the newly downloaded linux.tar.gz file in /opt/ombi run `tar xzf linux.tar.gz`
+* With the newly downloaded linux.tar.gz file in /opt/Ombi run `tar xzf linux.tar.gz`
 * In the /opt/ombi directory make the Ombi file an executable: `chmod +x Ombi`
 * In the /opt/ombi directory run Ombi `./Ombi`  
 
 > If you decide to run Ombi as a different user, other than root, in accordance with the below warning;
 > you need to chown the Ombi folder to the user you change the systemd service to.
-> `sudo chown -R ombi:nogroup /opt/ombi`
+> `sudo chown -R ombi:nogroup /opt/Ombi`
 
 #### Run as systemd service (Ubuntu 15.04+)
 
