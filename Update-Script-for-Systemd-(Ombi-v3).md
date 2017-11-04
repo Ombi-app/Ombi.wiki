@@ -1,7 +1,8 @@
 >## Development of this script has moved to [Unimatrix0/update_ombi](https://github.com/Unimatrix0/update_ombi). 
 > Stable updates will be imported here occasionally, please see the script repo for the most updated version.  
   
-### Systemd (Ubuntu based distros)
+# update_ombi
+Ombi (tidusjar/Ombi) update script for Systemd (Ubuntu based distros)
 
 **Create the Ombi update script**
        
@@ -227,7 +228,7 @@ rm -rf "$tempdir"/* "$tempdir"
 > * User: **ombi**
 > * Group: **nogroup**
 >
-> The script also logs to /var/log/ombiupdater.log by default. Make sure that the user running the script has write access to this file.
+> The script also logs to /var/log/ombiupdater.log by default. Make sure that the user running the script has write access to this file.  
 > You can override these defaults by setting the variables in the **Default variables** section at the top.
 
 Edit the script file to set variables as needed.
@@ -247,7 +248,7 @@ sudo ./update_ombi.sh
 ```
 
 If you do not plan to run the script as a user with full sudo privileges, you can restrict access for the user with the following:  
-Edit the sudoers file to give restricted access to the scrupt user
+Edit the sudoers file to give restricted access to the script user
 ```
 sudo visudo
 ```
