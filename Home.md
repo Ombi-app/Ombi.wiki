@@ -1,4 +1,4 @@
-Welcome to the Ombi wiki!
+Welcome to the Ombi wiki! Please note the wiki is maintained by TidusJar and the community.
 
 ## V3
 
