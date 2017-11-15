@@ -12,31 +12,76 @@ Ombi (tidusjar/Ombi) update script for Systemd (Ubuntu based distros)
 ```
 #!/bin/bash
 
-## Ensure this is set to the name ##
-##  of your Ombi systemd service  ##
+####################################
+##   update_ombi systemd script   ##
+## GitHub: Unimatrix0/update_ombi ##
+####################################
+
+####################################
+##  Override default settings by  ##
+##  creating update_ombi.conf in  ##
+##  the same directory that the   ##
+##  script is running in and set  ##
+##  the required variables there  ##
+####################################
+
+##   The systemd unit for Ombi    ##
 ombiservicename="ombi"
 
-##   Default variables   ##
-## Change only if needed ##
+##    The update_ombi log file    ##
 logfile="/var/log/ombiupdater.log"
+
+####################################
+##  The remaining variables only  ##
+##  need to be set or overridden  ##
+##  if the script is unable to    ##
+##  parse the ombi.service file   ##
+##  for the correct settings      ##
+####################################
+## !! This should never happen !! ##
+####################################
+
+##  The service file's full path  ##
 ombiservicefile="/etc/systemd/system/$ombiservicename.service"
+
+##     Ombi install directory     ##
 defaultinstalldir="/opt/Ombi"
+
+##   User and Group Ombi runs as  ##
 defaultuser="ombi"
 defaultgroup="nogroup"
+defaulturl="http://127.0.0.1:5000"
+
+##       Level of verbosity       ##
+##        By default, none        ##
+
 declare -i verbosity=-1
 
+############################################
 ## Do not modify anything below this line ##
 ##   unless you know what you are doing   ##
+############################################
+
+name="update_ombi"
+version="1.0.14"
+SECONDS=0
 
 while [ $# -gt 0 ]; do
   case "$1" in
     --verbosity|-v=*)
-      verbosity="${1#*=}"
+      if [[ ${1#*=} =~ ^-?[0-8]$ ]]; then
+          verbosity="${1#*=}"
+      else
+	      printf "****************************\n"
+          printf "* Error: Invalid verbosity.*\n"
+          printf "****************************\n"
+          exit 1
+	  fi
       ;;
     *)
-      printf "***************************\n"
-      printf "* Error: Invalid argument.*\n"
-      printf "***************************\n"
+      printf "****************************\n"
+      printf "* Error: Invalid argument. *\n"
+      printf "****************************\n"
       exit 1
   esac
   shift
@@ -48,11 +93,11 @@ function .log () {
     shift
     if [[ $verbosity =~ ^-?[0-8]$ ]]; then
             if [ $verbosity -ge $LEVEL ]; then
-            echo "[${LOG_LEVELS[$LEVEL]}]" "$@"
+            echo "[$(date '+%H:%M:%S')] [${LOG_LEVELS[$LEVEL]}]" "$@"
         fi
     fi
 	if [ $verbosity -eq 8 ] || [ $LEVEL -ne 8 ]; then
-        echo "[${LOG_LEVELS[$LEVEL]}]" "$@" >> $logfile
+        echo "[$(date '+%Y-%m-%d %H:%M:%S %Z' -u)] [${LOG_LEVELS[$LEVEL]}]" "$@" >> $logfile
     fi
 }
 
@@ -68,7 +113,22 @@ unzip-strip() (
     fi && rm -rf "$temp"/* "$temp"
 )
 
-.log 6 "Verboity level: [${LOG_LEVELS[$verbosity]}]"
+# Import any custom config to override the defaults, if necessary
+configfile="$(dirname $0)/update_ombi.conf"
+if [ -e $configfile ]; then
+    source $configfile > /dev/null 2>&1
+    .log 6 "Script config file found...parsing..."
+    if [ $? -ne 0 ] ; then
+        .log 3 "Unable to use config file...using defaults..."
+    else
+        .log 6 "Parsed config file"
+    fi
+else
+    .log 6 "No config file found...using defaults..."
+fi
+
+.log 6 "$name v$version"
+.log 6 "Verbosity level: [${LOG_LEVELS[$verbosity]}]"
 scriptuser=$(whoami)
 .log 7 "Update script running as: $scriptuser"
 if [ -e $ombiservicefile ]; then
@@ -77,7 +137,8 @@ if [ -e $ombiservicefile ]; then
     installdir=$(grep -Po '(?<=WorkingDirectory=)(\S|(?<=\\)\s)+' <<< "$ombiservice")
     user=$(grep -Po '(?<=User=)(\w+)' <<< "$ombiservice")
     group=$(grep -Po '(?<=Group=)(\w+)' <<< "$ombiservice")
-    .log 6 "Parsing complete: InstallDir: $installdir, User: $user, Group: $group"
+    url=$(grep -Po '(?<=\-\-host )(.+)$' <<< "$ombiservice")
+    .log 6 "Parsing complete: InstallDir: $installdir, User: $user, Group: $group, URL: $url"
 fi
 
 if [ -z ${installdir+x} ]; then
@@ -92,6 +153,11 @@ if [ -z ${group+x} ]; then
     .log 5 "Group not parsed...setting to default: $defaultgroup"
     group="$defaultgroup"
 fi
+if [ -z ${url+x} ]; then
+    .log 5 "URL not parsed...setting to default: $defaulturl"
+    url="$defaulturl"
+fi
+
 
 .log 6 "Downloading Ombi update..."
 declare -i i=1
@@ -135,7 +201,7 @@ do
 done
 tempdir=$(mktemp -d)
 file="$tempdir/ombi_$version.tar.gz"
-wget --quiet -O $file "https://ci.appveyor.com/api/buildjobs/$jobId/artifacts/linux.tar.gz"
+wget --quiet --show-progress -O $file "https://ci.appveyor.com/api/buildjobs/$jobId/artifacts/linux.tar.gz"
 .log 6 "Version $version downloaded...checking file size..."
 if [ $(wc -c < $file) != $size ]; then
     .log 3 "Downloaded file size does not match expected file size...bailing!"
@@ -148,7 +214,7 @@ if [ "`systemctl is-active $ombiservicename`" == "active" ]; then
     running=1
     .log 6 "Ombi is active...attempting to stop..."
     declare -i i=1
-    j=5
+    declare -i j=5
     while [ $i -le $j ]
     do
         if [ $scriptuser = "root" ]; then
@@ -185,7 +251,7 @@ chown -R $user:$group $installdir
 if [ $running -eq 1 ]; then
     .log 6 "Ownership set...starting Ombi..."
     declare -i i=1
-    j=5
+    declare -i j=5
     while [ $i -le $j ]
     do
         if [ $scriptuser = "root" ]; then
@@ -204,7 +270,27 @@ if [ $running -eq 1 ]; then
             i+=1
             continue
         elif [ "`systemctl is-active $ombiservicename`" == "active" ]; then
-            .log 6 "Ombi started...cleaning up..."
+            .log 6 "Ombi started...waiting for confirmation..."
+            declare -i k=1
+            declare -i l=5
+            while [ $k -le $l ]
+            do
+                sleep 5
+                curl -sIL $url > /dev/null 2>&1
+                if [ $? -ne 0 ]; then
+                    if [ $k -lt $l ]; then
+                        .log 4 "Ombi startup not confirmed...waiting 5 seconds...[attempt $k of $l]"
+                    else
+                        .log 2 "Ombi startup not confirmed...[attempt $k of $l]...bailing!"
+                        exit 4
+                    fi
+                    k+=1
+                    continue
+                else
+                    .log 6 "Ombi startup confirmed...cleaning up..."
+                    break
+                fi
+            done
             break
         else
             .log 1 "Unknown error...bailing!"
@@ -217,7 +303,24 @@ fi
 
 .log 6 "Cleaning up..."
 rm -rf "$tempdir"/* "$tempdir"
-.log 6 "Update complete"
+declare -i elapsedtime=$SECONDS
+if  [ $elapsedtime -ge 60 ]; then
+    minutes=$(($elapsedtime / 60))
+fi
+seconds=$(($elapsedtime % 60))
+if [ $minutes -ge 2 ]; then
+    duration="$minutes minutes"
+elif [ $minutes -eq 1 ]; then
+    duration="$minutes minute"
+fi
+if [ $seconds -ge 2 ]; then
+    duration+=" $seconds seconds"
+elif [ $seconds -eq 1 ]; then
+    duration+=" $seconds second"
+fi
+durationmsg="Update complete...elapsed time $duration..."
+durationmsg="${durationmsg//  / }"
+.log 6 "$durationmsg"
 ```
 > ### Note:  
 > This script assumes your systemd service is named **ombi**. If this is not the case, set the ***ombiservicename*** variable at the top of the script.  
@@ -227,6 +330,7 @@ rm -rf "$tempdir"/* "$tempdir"
 > * Installation Dir: **/opt/Ombi**
 > * User: **ombi**
 > * Group: **nogroup**
+> * URL: **http://127.0.0.1:5000**
 >
 > The script also logs to /var/log/ombiupdater.log by default. Make sure that the user running the script has write access to this file.  
 > You can override these defaults by setting the variables in the **Default variables** section at the top.
