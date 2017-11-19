@@ -50,7 +50,8 @@ defaultinstalldir="/opt/Ombi"
 ##   User and Group Ombi runs as  ##
 defaultuser="ombi"
 defaultgroup="nogroup"
-defaulturl="http://127.0.0.1:5000"
+defaultip="127.0.0.1"
+defaultport="5000"
 
 ##       Level of verbosity       ##
 ##        By default, none        ##
@@ -63,7 +64,7 @@ declare -i verbosity=-1
 ############################################
 
 name="update_ombi"
-version="1.0.14"
+version="1.1.02"
 SECONDS=0
 
 while [ $# -gt 0 ]; do
@@ -72,7 +73,7 @@ while [ $# -gt 0 ]; do
       if [[ ${1#*=} =~ ^-?[0-8]$ ]]; then
           verbosity="${1#*=}"
       else
-	      printf "****************************\n"
+          printf "****************************\n"
           printf "* Error: Invalid verbosity.*\n"
           printf "****************************\n"
           exit 1
@@ -92,11 +93,11 @@ function .log () {
     local LEVEL=${1}
     shift
     if [[ $verbosity =~ ^-?[0-8]$ ]]; then
-            if [ $verbosity -ge $LEVEL ]; then
+        if [ $verbosity -ge $LEVEL ]; then
             echo "[$(date '+%H:%M:%S')] [${LOG_LEVELS[$LEVEL]}]" "$@"
         fi
     fi
-	if [ $verbosity -eq 8 ] || [ $LEVEL -ne 8 ]; then
+    if [ $verbosity -eq 8 ] || [ $LEVEL -ne 8 ]; then
         echo "[$(date '+%Y-%m-%d %H:%M:%S %Z' -u)] [${LOG_LEVELS[$LEVEL]}]" "$@" >> $logfile
     fi
 }
@@ -133,31 +134,54 @@ scriptuser=$(whoami)
 .log 7 "Update script running as: $scriptuser"
 if [ -e $ombiservicefile ]; then
     .log 6 "Ombi service file for systemd found...parsing..."
+    parseresults="Parsing complete: "
     ombiservice=$(<$ombiservicefile)
     installdir=$(grep -Po '(?<=WorkingDirectory=)(\S|(?<=\\)\s)+' <<< "$ombiservice")
+    if [ -n "${installdir}" ]; then
+        parseresults+="InstallDir: $installdir, "
+    fi
     user=$(grep -Po '(?<=User=)(\w+)' <<< "$ombiservice")
+    if [ -n "${user}" ]; then
+        parseresults+="User: $user, "
+    fi
     group=$(grep -Po '(?<=Group=)(\w+)' <<< "$ombiservice")
-    url=$(grep -Po '(?<=\-\-host )(.+)$' <<< "$ombiservice")
-    .log 6 "Parsing complete: InstallDir: $installdir, User: $user, Group: $group, URL: $url"
+    if [ -n "${group}" ]; then
+         parseresults+="Group: $group, "
+    fi
+    url=$(grep -Po '(?<=\-\-host )(http://.+)$' <<< "$ombiservice")
+    ip=$(grep -Po '(?<=http://)((\d{1,3}\.){3}\d{1,3})(?=:)' <<< "$url")
+    if [ -n "${ip}" ]; then
+        parseresults+="IP: $ip, "
+    fi
+    port=$(grep -Po '(?<=:)(\d+)$' <<< "$url")
+     if [ -n "${port}" ]; then
+        parseresults+="Port: $port "
+    fi
+    parseresults="${parseresults//  / }"
+    parseresults="${parseresults/%, /}"
+    .log 6 "$parseresults"
 fi
 
-if [ -z ${installdir+x} ]; then
+if [ -z "${installdir}" ]; then
     .log 5 "InstallDir not parsed...setting to default: $defaultinstalldir"
     installdir="$defaultinstalldir"
 fi
-if [ -z ${user+x} ]; then
+if [ -z "${user}" ]; then
     .log 5 "User not parsed...setting to default: $defaultuser"
     user="$defaultuser"
 fi
-if [ -z ${group+x} ]; then
+if [ -z "${group}" ]; then
     .log 5 "Group not parsed...setting to default: $defaultgroup"
     group="$defaultgroup"
 fi
-if [ -z ${url+x} ]; then
-    .log 5 "URL not parsed...setting to default: $defaulturl"
-    url="$defaulturl"
+if [ -z "${ip}" ]; then
+    .log 5 "IP not parsed or set as \"*\"...setting to default: $defaultip"
+    ip="$defaultip"
 fi
-
+if [ -z "${port}" ]; then
+    .log 5 "Port not parsed...setting to default: $defaultport"
+    port="$defaultport"
+fi
 
 .log 6 "Downloading Ombi update..."
 declare -i i=1
@@ -166,7 +190,7 @@ while [ $i -le $j ]
 do
     .log 6 "Checking for latest version"
     json=$(curl -sL https://ombiservice.azurewebsites.net/api/update/DotNetCore)
-	.log 8 "json: $json"
+    .log 8 "json: $json"
     latestversion=$(grep -Po '(?<="updateVersionString":")([^"]+)' <<<  "$json")
     .log 7 "latestversion: $latestversion"
     json=$(curl -sL https://ci.appveyor.com/api/projects/tidusjar/requestplex/build/$latestversion)
@@ -175,10 +199,10 @@ do
     .log 7 "jobId: $jobId"
     version=$(grep -Po '(?<="version":")([^"]+)' <<<  "$json")
     .log 7 "version: $version"
-	if [ $latestversion != $version ]; then
-		.log 2 "Build version does not match expected version"
-		exit 1
-	fi
+    if [ $latestversion != $version ]; then
+        .log 2 "Build version does not match expected version"
+        exit 1
+    fi
     .log 6 "Latest version: $version...determining expected file size..."
     size=$(curl -sL https://ci.appveyor.com/api/buildjobs/$jobId/artifacts | grep -Po '(?<="linux.tar.gz","type":"File","size":)(\d+)')
     .log 7 "size: $size"
@@ -276,7 +300,7 @@ if [ $running -eq 1 ]; then
             while [ $k -le $l ]
             do
                 sleep 5
-                curl -sIL $url > /dev/null 2>&1
+                curl -sIL $ip:$port > /dev/null 2>&1
                 if [ $? -ne 0 ]; then
                     if [ $k -lt $l ]; then
                         .log 4 "Ombi startup not confirmed...waiting 5 seconds...[attempt $k of $l]"
@@ -304,6 +328,8 @@ fi
 .log 6 "Cleaning up..."
 rm -rf "$tempdir"/* "$tempdir"
 declare -i elapsedtime=$SECONDS
+declare -i minutes=0
+declare -i seconds=0
 if  [ $elapsedtime -ge 60 ]; then
     minutes=$(($elapsedtime / 60))
 fi
