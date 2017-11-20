@@ -178,6 +178,6 @@ esac
 * Download the latest `osx.zip`
 * Extract to a directory
 * Set working directory to where you extracted
-* Run Ombi `.\Ombi`
+* Run Ombi `./Ombi`
 
 **Default port is 5000**
