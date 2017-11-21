@@ -15,3 +15,4 @@
     * [DogNzb Settings](https://github.com/tidusjar/Ombi/wiki/DogNzb-Settings)
 * System
     * [Update](https://github.com/tidusjar/Ombi/wiki/Update-Settings)
+    * [Jobs](https://github.com/tidusjar/Ombi/wiki/Jobs-Settings)
