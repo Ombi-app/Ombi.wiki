@@ -8,5 +8,11 @@ e.g. Password reset email - we use the Application URL to take them to a page wh
 #### Format:
 `http://ombi.io/`
 
-## Application Logo
+## Custom Logo
 This is used for the Login Page, Landing Page and also any notifications that we send a logo e.g. Email Notifications
+
+## Custom CSS  
+You are able to provide your own CSS file, please note it requires a MIME type of `text/css` or the browser will not load it as a stylesheet.
+
+## Preset Themes  
+This is new to Ombi, These are themes provided by [layer#Cake](https://github.com/leram84/layer.Cake)
