@@ -1,0 +1,1 @@
+How do you remove completely the app, config files, startup scripts and databases created when installing Ombi?
