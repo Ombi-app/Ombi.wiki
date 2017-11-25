@@ -6,6 +6,7 @@ Below are all the supported variables.
 | ------------- |-------------| 
 | {RequestedUser}     |  The User who requested the content |
 | {RequestedDate}      | The Date the media was requested       | 
+| {Type} | The type of the request e.g. Movie, TvShow       |
 | {Title} | The title of the request e.g. Lion King       |
 | {Overview} |    Overview of the requested item    |
 | {Year} |  The release year of the request     |
