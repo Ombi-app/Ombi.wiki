@@ -1,4 +1,4 @@
-# Ombi:  Setup Wizard
+# Ombi (v2):  Setup Wizard
 ## URL
 In the address bar, you need to access Ombi at localhost:3579 and you will be redirected to the wizard.
 
