@@ -8,4 +8,5 @@ https://gyazo.com/a4b7f191084fbc1bb140d20dd84e6b7a
 ![](https://i.gyazo.com/242e87b58087f299f7c99abf916d7fd6.png)
 
 2. Add <@{RequestedUser}> to wherever you want to mention them in your notification template.
+
 ![](https://i.gyazo.com/b62d6afd02ec3271bbd1c395a3624b7d.png)
