@@ -5,7 +5,7 @@ Follow this guide:
 https://support.discordapp.com/hc/en-us/articles/228383668-Intro-to-Webhooks
 
 **Setting up mentions:**
-1. Set the users Alias to the persons discord user id. This can be found by right clicking their name and selecting "copy ID".
+1. Set the users Alias to the persons discord user id. This can be found by right clicking their name and selecting "Copy ID".
 
 ![](http://i65.tinypic.com/346q009.gif)
 
