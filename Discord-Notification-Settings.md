@@ -4,6 +4,7 @@ Setting up initially:
 
 Setting up mentions:
 1. Set the users Alias to the persons discord user id. This can be found by right clicking their name and selection copy ID.
+
 https://gyazo.com/a4b7f191084fbc1bb140d20dd84e6b7a
 ![](https://i.gyazo.com/242e87b58087f299f7c99abf916d7fd6.png)
 
