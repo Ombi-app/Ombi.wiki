@@ -14,6 +14,7 @@
   https://ci.appveyor.com/project/tidusjar/requestplex/branch/DotNetCore/artifacts
 * With the newly downloaded linux.tar.gz file in /opt/Ombi run `tar xzf linux.tar.gz`
 * In the /opt/ombi directory make the Ombi file an executable: `chmod +x Ombi`
+* Install `libunwind8` if it isn't already installed: `sudo apt-get install libunwind8`
 * In the /opt/ombi directory run Ombi `./Ombi`
 
 > If you decide to run Ombi as a different user, other than root, in accordance with the below warning;
