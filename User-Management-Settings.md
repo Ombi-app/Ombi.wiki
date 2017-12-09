@@ -12,5 +12,9 @@ This is an autocomplete filed where you can type in the users username and selec
 Choose the default roles that the imported users will take when the import job runs.
 You can view what the different roles mean [Here](https://github.com/tidusjar/Ombi/wiki/User-Roles-Explained)
 
+## Default Request Limit
+These are the default request limits for the users, it runs on a rolling 7 days. If the user reaches their request limit they will no longer be able to request. If you do not want your user to have a request limit, set it to 0.
+
+
 ## Run Importer button
 This will run the Emby/Plex user import jobs now.
