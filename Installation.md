@@ -18,7 +18,7 @@
 * In the /opt/ombi directory run Ombi `./Ombi`
 * Verify correct Locale settings as this can prevent Ombi from talking to Plex in some LXC container installs:
 ``` env | grep LANG ``` should return ```LANG=en_US.UTF-8```
-``` env | grep LC_ALL``` should return ```LC_ALL=en_US.UTF-8```. You can also try the ```locale``` command. In some systems setting LC_ALL is all that is necessary. If you need to update your locale, you can do so as follows:
+``` env | grep LC_ALL``` should return ```LC_ALL=en_US.UTF-8```. You can also try the ```locale``` command. In some systems, setting LC_ALL is all that is necessary. If you need to update your locale, you can do so as follows:
 ```
 $ sudo locale-gen "en_US.UTF-8"
 Generating locales...
