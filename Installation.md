@@ -16,7 +16,20 @@
 * In the /opt/ombi directory make the Ombi file an executable: `chmod +x Ombi`
 * Install `libunwind8` if it isn't already installed: `sudo apt-get install libunwind8`
 * In the /opt/ombi directory run Ombi `./Ombi`
+* Verify correct Locale settings as this can prevent Ombi from talking to Plex in some LXC container installs:
+``` env | grep LANG ``` should return ```LANG=en_US.UTF-8```
+``` env | grep LC_ALL``` should return ```LC_ALL=en_US.UTF-8```. You can also try the ```locale``` command. In some systems setting LC_ALL is all that is necessary. If you need to update your locale, you can do so as follows:
+```
+$ sudo locale-gen "en_US.UTF-8"
+Generating locales...
+  en_US.UTF-8... done
+Generation complete.
 
+$ sudo dpkg-reconfigure locales
+Generating locales...
+  en_US.UTF-8... up-to-date
+Generation complete.
+```
 > If you decide to run Ombi as a different user, other than root, in accordance with the below warning;
 > you need to chown the Ombi folder to the user you change the systemd service to.
 > `sudo chown -R ombi:nogroup /opt/Ombi`
