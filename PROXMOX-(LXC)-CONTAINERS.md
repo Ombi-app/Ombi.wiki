@@ -1,5 +1,4 @@
-`set LC_ALL=en_US.UTF-8` and reboot reboot
-
+`set LC_ALL=en_US.UTF-8` and reboot
 ***
 
 [#1783](https://github.com/tidusjar/Ombi/issues/1783)
