@@ -10,7 +10,10 @@
         proxy_redirect http://127.0.0.1:5000 https://$host;
     }
 
-The below is required after version 3.0.2517
+The below is required after version 3.0.2517.
+This basically rewrites the requests to `/dist/1.js` to `/ombi/dist/1.js` where the number `1` could be any number
+
+
     if ($http_referer ~* /ombi/) {
         rewrite ^/dist/([0-9\d*]).js /ombi/dist/$1.js last;
     }
