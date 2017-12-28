@@ -9,6 +9,8 @@
         proxy_read_timeout  90;
         proxy_redirect http://127.0.0.1:5000 https://$host;
     }
-   if ($http_referer ~* /ombi/) {
+
+The below is required after version 3.0.2517
+    if ($http_referer ~* /ombi/) {
         rewrite ^/dist/([0-9\d*]).js /ombi/dist/$1.js last;
     }
