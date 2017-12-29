@@ -13,9 +13,9 @@
 * Download the latest `linux.tar.gz` @
   https://ci.appveyor.com/project/tidusjar/requestplex/branch/DotNetCore/artifacts
 * With the newly downloaded linux.tar.gz file in /opt/Ombi run `tar xzf linux.tar.gz`
-* In the /opt/ombi directory make the Ombi file an executable: `chmod +x Ombi`
+* In the /opt/Ombi directory make the Ombi file an executable: `chmod +x Ombi`
 * Install `libunwind8` if it isn't already installed: `sudo apt-get install libunwind8`
-* In the /opt/ombi directory run Ombi `./Ombi`
+* In the /opt/Ombi directory run Ombi `./Ombi`
 * Verify correct Locale settings as this can prevent Ombi from talking to Plex in some LXC container installs:
 ``` env | grep LANG ``` should return ```LANG=en_US.UTF-8```
 ``` env | grep LC_ALL``` should return ```LC_ALL=en_US.UTF-8```. You can also try the ```locale``` command. In some systems, setting LC_ALL is all that is necessary. If you need to update your locale, you can do so as follows:
