@@ -22,6 +22,6 @@ This basically rewrites the requests to `/dist/1.js` to `/ombi/dist/1.js` where 
         proxy_set_header Host $host;
         proxy_cache_bypass $http_upgrade;
     }
-        if ($http_referer ~* /ombi/) {
-                rewrite ^/dist/([0-9\d*]).js /ombi/dist/$1.js last;
-        }
+    if ($http_referer ~* /ombi/) {
+            rewrite ^/dist/([0-9\d*]).js /ombi/dist/$1.js last;
+    }
