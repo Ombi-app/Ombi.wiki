@@ -18,7 +18,7 @@ Welcome to the Ombi wiki! Please note the wiki is maintained by TidusJar and the
 
 [Common Errors](https://github.com/tidusjar/Ombi/wiki/Common-Errors)
 
-[NGINX Reverse Proxy examples (Linux)](https://github.com/tidusjar/Ombi/wiki/Nginx-Reverse-Proxy-examples-(Linux))
+[NGINX and Apache Reverse Proxy examples (Linux)]https://github.com/tidusjar/Ombi/wiki/Nginx-and-Apache-Reverse-Proxy-examples-(Linux))
 
 [Customize Login and Landing Page Backgrounds](https://github.com/tidusjar/Ombi/wiki/Customize-the-Landing-and-Login-background)
 
