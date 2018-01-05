@@ -18,18 +18,23 @@
 The url rewrite is required after version 3.0.2517.
 This basically rewrites the requests to `/dist/1.js` to `/ombi/dist/1.js` where the number `1` could be any number
 
-If you're using nginx & it's not working you must do this with the rewrite.
+If you're using nginx with a custom baseurl & the rewrite is not working you must do this with the rewrite.
 
 Before:
 
 `if ($http_referer ~* /ombi/) {`
         `rewrite ^/dist/([0-9\d*]).js /ombi/dist/.js last;`
 `}`
+
 After:
 
 `if ($http_referer ~* /YOURBASEURL/) {`
         `rewrite ^/dist/([0-9\d*]).js /YOURBASEURL/dist/.js last;`
 `}`
+
+
+
+***
 
 
 **Apache:**
