@@ -22,15 +22,15 @@ If you're using nginx with a custom base url & the rewrite is not working you mu
 
 Before:
 
-`if ($http_referer ~* /ombi/) {`
-        `rewrite ^/dist/([0-9\d*]).js /ombi/dist/.js last;`
-`}`
+     if ($http_referer ~* /ombi/) {
+          rewrite ^/dist/([0-9\d*]).js /ombi/dist/.js last;
+     }
 
 After:
 
-`if ($http_referer ~* /YOURBASEURL/) {`
-        `rewrite ^/dist/([0-9\d*]).js /YOURBASEURL/dist/.js last;`
-`}`
+     if ($http_referer ~* /YOURBASEURL/) {
+          rewrite ^/dist/([0-9\d*]).js /YOURBASEURL/dist/.js last;
+     }
 
 
 
