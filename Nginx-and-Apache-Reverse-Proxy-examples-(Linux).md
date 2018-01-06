@@ -1,11 +1,5 @@
-> Note: These examples assume you are using **_/ombi_** as your **Base URL**.  
-> If your **Base URL** differs, replace all instances of **_/ombi_** with **_/YourBaseURL_**.
-
 **Nginx:**
 
-    location /ombi {
-        return 301 $scheme://$host/ombi/;
-    }
     location /ombi/ {
         proxy_pass http://127.0.0.1:5000;
         proxy_set_header Host $host;
@@ -18,11 +12,27 @@
         proxy_redirect http://127.0.0.1:5000 https://$host;
     }
     if ($http_referer ~* /ombi/) {
-            rewrite ^/dist/(.*) $scheme://$host/ombi/dist/$1 permanent;
+            rewrite ^/dist/([0-9\d*]).js /ombi/dist/$1.js last;
     }
 
-> Note: The url rewrite is required after version 3.0.2517.  
-> This rewrites all requests to `/dist/*` to `/ombi/dist/*`
+The url rewrite is required after version 3.0.2517.
+This basically rewrites the requests to `/dist/1.js` to `/ombi/dist/1.js` where the number `1` could be any number
+
+If you're using nginx with a custom base url & the rewrite is not working you must do this with the rewrite.
+
+Before:
+
+     if ($http_referer ~* /ombi/) {
+          rewrite ^/dist/([0-9\d*]).js /ombi/dist/.js last;
+     }
+
+After:
+
+     if ($http_referer ~* /YOURBASEURL/) {
+          rewrite ^/dist/([0-9\d*]).js /YOURBASEURL/dist/.js last;
+     }
+
+
 
 ***
 
