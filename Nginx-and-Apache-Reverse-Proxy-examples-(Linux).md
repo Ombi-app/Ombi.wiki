@@ -47,4 +47,5 @@ After:
         RewriteEngine on 
         RewriteRule ^/ombi$ https://mywebsite.com/ombi/ [R=301,L] 
         RewriteCond %{HTTP_REFERER} "https://mywebsite.com/ombi/" 
-        RewriteCond %{REQUEST_URI} !^/ombi RewriteRule ^(.*)$ /ombi [R=301,L]
+        RewriteCond %{REQUEST_URI} !^/ombi 
+        RewriteRule ^(.*)$ /ombi [R=301,L]
