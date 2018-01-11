@@ -15,6 +15,13 @@ You can view what the different roles mean [Here](https://github.com/tidusjar/Om
 ## Default Request Limit
 These are the default request limits for the users, it runs on a rolling 7 days. If the user reaches their request limit they will no longer be able to request. If you do not want your user to have a request limit, set it to 0.
 
+When we state a rolling 7 days, this is how it works:
+
+* Request Limit is set to 10
+* Day 1 - Request 3 things
+* Day 6 - Request 7 things
+* Day 7 - Cannot Request
+* Day 8 - We now have 3 available requests
 
 ## Run Importer button
 This will run the Emby/Plex user import jobs now.
