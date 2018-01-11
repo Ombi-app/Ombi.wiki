@@ -21,7 +21,7 @@ When we state a rolling 7 days, this is how it works:
 * Day 1 - Request 3 things
 * Day 6 - Request 7 things
 * Day 7 - Cannot Request
-* Day 8 - We now have 3 available requests
+* Day 8 - We can now request 3 more times
 
 ## Run Importer button
 This will run the Emby/Plex user import jobs now.
