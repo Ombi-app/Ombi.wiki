@@ -2,6 +2,30 @@
 
 To configure Ombi to run on a Mac and set it to start up with the system, do the following (via terminal):
 
+### v3
+
+#### Create a location to drop the files (up to you, we'll use /opt/Ombi as an example)
+
+```
+sudo install -o $(id -u) -g $(id -g) -d /opt/Ombi
+```
+
+#### Download the release tar.gz
+
+```
+wget {release tar.gz file url}
+tar xzf osx.tar.gz -C /opt/Ombi
+```
+
+#### Run Ombi
+
+```
+cd /opt/Ombi
+./Ombi
+```
+
+### v2
+
 #### Create a location to drop the files (up to you, we'll use /opt/Ombi as an example)
 
 ```
