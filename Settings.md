@@ -3,7 +3,7 @@
 * Configuration
     * [Customization Settings](https://github.com/tidusjar/Ombi/wiki/Customization-Settings)
     * [Landing Page Settings](https://github.com/tidusjar/Ombi/wiki/Landing-Page-Settings)
-    * [User Management Settings](https://github.com/tidusjar/Ombi/wiki/User-Management-Settings)
+    * [User Importer Settings](https://github.com/tidusjar/Ombi/wiki/User-Importer-Settings)
 * Notification Settings
     * [Notification Template Variables](https://github.com/tidusjar/Ombi/wiki/Notification-Template-Variables)
     * [Email Notifications](https://github.com/tidusjar/Ombi/wiki/Email-Notification-Settings)
