@@ -89,7 +89,7 @@ WantedBy=multi-user.target
 ################################################################################
 # Update these variables to reflect your system
 ################################################################################
-DAEMON_PWD="/opt/ombi"
+DAEMON_PWD="/opt/Ombi"
 DAEMON_USER="root"
 DAEMON_NAME="ombi"
 DAEMON_LOG="/var/log/${DAEMON_NAME}.log"
@@ -183,8 +183,9 @@ status)  do_status;  exit $? ;;
 esac
 ```
 * Press <kbd>Ctrl</kbd>+<kbd>X</kbd> then <kbd>y</kbd> to save (assuming you're using nano).
-* `sudo update-rc.d ombi defaults`
-* `sudo service ombi start`
+* `sudo chmod +x /etc/init.d/ombi` (this makes the above script executable)
+* `sudo update-rc.d ombi defaults` (this tells the system when to start the service based on run-level)
+* `sudo service ombi start` (this starts the service)
 * to ensure service is running: `sudo service ombi status`
 
 ### MacOS
