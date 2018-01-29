@@ -50,26 +50,26 @@ Once you have SSH into the jail...
  3. Type `setenv EDITOR /usr/local/bin/nano` and press `<enter>` (sets nano as default file editor)
  4. Type `wget -O /tmp/Ombi.zip https://github.com/tidusjar/Ombi/releases/download/v2.1.0/Ombi.zip` and press `<enter>`
 
- NOTE: This command will grab version version 2.1.0, so find the latest release [here] (https://github.com/tidusjar/Ombi/releases) and replace the link in the command.
+ NOTE: This command will grab version version 2.1.0, so find the latest release [here]https://github.com/tidusjar/Ombi/releases) and replace the link in the command.
 
  5. Type `unzip /tmp/Ombi.zip -d /usr/local/share/` and press `<enter>` (unzips the file we downloaded above)
  6. Type `mv /usr/local/share/Release /usr/local/share/ombi/` and press `<enter>` (renames the 'Release' directory to 'ombi')
  7. Type `nano /usr/local/bin/ombi` and press `<enter>` (this creates a file called 'ombi' and opens it for editing)
  8. Type the code below, exactly how it looks, line for line:
-
-    `#!/bin/sh`
-    `cd /usr/local/share/ombi/`
-    `/usr/local/bin/screen -d -m -S ombi /usr/local/bin/mono /usr/local/share/ombi/Ombi.exe`
+  
+    #!/bin/sh
+    cd /usr/local/share/ombi/
+    /usr/local/bin/screen -d -m -S ombi /usr/local/bin/mono /usr/local/share/ombi/Ombi.exe
 
  9. Press `Ctrl + X` then `y <enter>` then `<enter>` (saves the file and quits the nano editor)
  10. Type `chmod 775 /usr/local/bin/ombi` and press `<enter>` (changes the permissions on the ombi file)
  11. Type `crontab -e` and press `<enter>` (starts the nano editor to edit the crontab file)
  12. Type the code below, exactly how it looks, line for line:
   
-    `SHELL=/bin/sh`
-    `PATH=/etc:/bin:/sbin:/usr/bin:/usr/sbin`
-    `#start ombi`
-    `@reboot /usr/local/bin/ombi`
+    SHELL=/bin/sh
+    PATH=/etc:/bin:/sbin:/usr/bin:/usr/sbin
+    #start ombi
+    @reboot /usr/local/bin/ombi
 
  13. Press `Ctrl + X` then `y <enter>` then `<enter>` (saves the file and quits the nano editor)
  14. Restart the jail from the FreeNAS GUI.
