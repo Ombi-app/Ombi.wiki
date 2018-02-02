@@ -63,6 +63,7 @@ WantedBy=multi-user.target
 * Press <kbd>Ctrl</kbd>+<kbd>X</kbd> then <kbd>y</kbd> to save (assuming you're using nano).
 * `sudo systemctl daemon-reload`
 * `sudo systemctl start ombi`
+* to enable Ombi to run on startup: `sudo systemctl enable ombi.service`
 * to ensure service is running: `sudo systemctl status ombi`
 
 #### Run as upstart service (Ubuntu Pre-15.04)
