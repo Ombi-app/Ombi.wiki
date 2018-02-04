@@ -41,7 +41,7 @@
         RewriteRule ^(.*)$ /ombi [R=301,L]
 
 
-**IIS**
+**IIS** (Note: IIS Reverse proxy is NOT working for V3, however, the example below DOES work for V2)
 
 ```
 <?xml version="1.0" encoding="UTF-8"?>
