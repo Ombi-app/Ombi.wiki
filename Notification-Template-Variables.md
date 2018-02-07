@@ -15,7 +15,16 @@ Below are all the supported variables.
 | {PosterImage} |   The requested poster image link    |
 | {ApplicationName} |    The Application Name from the Customization Settings   |
 | {ApplicationUrl} |   The Application URL from the Customization Settings    |
+| {IssueDescription} | * The description of the issue provided by the user |
+| {IssueCategory} | * The issue catagory that was assigned to the issue |
+| {IssueSubject} | * The subject of the issue that was provided by the user |
+| {NewIssueComment} | ** The new comment text on the issue |
 | {LongDate} |  15 June 2017      |
 | {ShortDate} |  15/06/2017      |
 | {LongTime} |    16:02:34    |
 | {ShortTime} |    16:02    |
+
+Notes:
+
+`*` This is for Issues only  
+`**`This is only for an issue comment notification, it will be empty for everything else
