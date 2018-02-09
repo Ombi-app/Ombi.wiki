@@ -18,6 +18,7 @@ Below are all the supported variables.
 | {IssueDescription} | * The description of the issue provided by the user |
 | {IssueCategory} | * The issue catagory that was assigned to the issue |
 | {IssueSubject} | * The subject of the issue that was provided by the user |
+| {IssueUser} | * The user that originally reported the issue |
 | {NewIssueComment} | ** The new comment text on the issue |
 | {LongDate} |  15 June 2017      |
 | {ShortDate} |  15/06/2017      |
