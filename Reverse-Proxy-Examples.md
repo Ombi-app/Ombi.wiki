@@ -38,7 +38,7 @@
         RewriteRule ^/ombi$ https://mywebsite.com/ombi/ [R=301,L] 
         RewriteCond %{HTTP_REFERER} "https://mywebsite.com/ombi/" 
         RewriteCond %{REQUEST_URI} !^/ombi 
-        RewriteRule ^(.*)$ /ombi [R=301,L]
+        RewriteRule ^(.*)$ /ombi$1 [R=301,L]
 
 
 **IIS** (Note: IIS Reverse proxy is NOT working for V3, however, the example below DOES work for V2)
