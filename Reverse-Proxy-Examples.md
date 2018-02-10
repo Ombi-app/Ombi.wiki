@@ -85,3 +85,14 @@
     </system.webServer>
 </configuration>
 ```
+
+**Caddy:**
+
+    rewrite {
+        r ^/dist
+        to /ombi/{uri}
+    }
+   
+    proxy /ombi 127.0.0.1:5000 {
+        transparent
+    }
