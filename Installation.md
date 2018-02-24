@@ -196,4 +196,4 @@ esac
 * Set working directory to where you extracted
 * Run Ombi `./Ombi`
 
-**Default port is 5000**
+**Default port is 3579**
