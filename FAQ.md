@@ -142,3 +142,9 @@ Submit these settings, and then you can run a test, and check that everything is
 5. Select Test Connectivity
 
 ***
+
+### Notifications for requests not being received
+1. Check and test if you have configured the notification(s) as per instructions in [[Discord Notification Settings |https://github.com/tidusjar/Ombi/wiki/Discord-Notification-Settings]] and [[Email Notification Settings|https://github.com/tidusjar/Ombi/wiki/Email-Notification-Settings]]
+2. If testing the notification(s) work fine then make sure that the user requesting is not an auto approve or admin user
+
+***
