@@ -7,7 +7,7 @@ You can use your own update script here, please note that this will have to mana
 The path to your script, we will automatically pass it the following arguments in the following order:
 
 ```
-YourScript {UpdateDownloadUrl} --applicationPath {CurrentInstallLocation} --processname {ProcessName} --startupArgs {Ombi Host Argument} {Ombi StoragePath Argument}
+YourScript {UpdateDownloadUrl} --applicationPath {CurrentInstallLocation} --processname {ProcessName} --host {Ombi Host Argument} --storage {Ombi StoragePath Argument}
 ```
 
 This means the variables will be:  
@@ -18,4 +18,4 @@ This means the variables will be:
 {Ombi StoragePath Argument}: $8  
 
 The `{UpdateDownloadUrl}` is the Download that will contain either the .zip or .tar.gz file.  
-`{Ombi Host Argument}` and `{Ombi StoragePath Argument}` are the args that you may have passed into Ombi e.g. `Ombi Host Argument` could be `http://*:3579`
+`{Ombi Host Argument}` and `{Ombi StoragePath Argument}` are the args that you may have passed into Ombi e.g. `Ombi Host Argument` could be `http://*:3579` (They are optional)
