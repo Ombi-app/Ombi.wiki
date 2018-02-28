@@ -10,6 +10,12 @@ The path to your script, we will automatically pass it the following arguments i
 YourScript {UpdateDownloadUrl} --applicationPath {CurrentInstallLocation} --processname {ProcessName} --host {Ombi Host Argument} --storage {Ombi StoragePath Argument}
 ```
 
+e.g.
+
+```
+Update.sh https://ci.appveyor.com/api/buildjobs/vxergo4kdyoaw929/artifacts/linux.tar.gz --applicationPath /opt/ombi --processname ombi --host http://*:3579 
+```
+
 This means the variables will be:  
 {UpdateDownloadUrl}: $1  
 {CurrentInstallLocation}: $3  
