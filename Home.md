@@ -2,13 +2,17 @@ Welcome to the Ombi wiki! Please note the wiki is maintained by TidusJar and the
 
 ## V3
 
-[Request Workflow](https://github.com/tidusjar/Ombi/wiki/Request-Workflow)
-
-[Api Information](https://github.com/tidusjar/Ombi/wiki/Api-Information)
-
-[Settings](https://github.com/tidusjar/Ombi/wiki/Settings)
+[FAQ](https://github.com/tidusjar/Ombi/wiki/FAQ)
 
 [Installation](https://github.com/tidusjar/Ombi/wiki/Installation)
+
+[Common Errors](https://github.com/tidusjar/Ombi/wiki/Common-Errors)
+
+[Request Workflow](https://github.com/tidusjar/Ombi/wiki/Request-Workflow)
+
+[API Information](https://github.com/tidusjar/Ombi/wiki/Api-Information)
+
+[Settings](https://github.com/tidusjar/Ombi/wiki/Settings)
 
 [Startup Parameters](https://github.com/tidusjar/Ombi/wiki/Startup-Parameters)
 
@@ -16,10 +20,8 @@ Welcome to the Ombi wiki! Please note the wiki is maintained by TidusJar and the
 
 [Update Script for Systemd](https://github.com/tidusjar/Ombi/wiki/Update-Script-for-Systemd-(Ombi-v3))
 
-[Common Errors](https://github.com/tidusjar/Ombi/wiki/Common-Errors)
-
 [Reverse Proxy examples](https://github.com/tidusjar/Ombi/wiki/Reverse-Proxy-Examples)
 
 [Customize Login and Landing Page Backgrounds](https://github.com/tidusjar/Ombi/wiki/Customize-the-Landing-and-Login-background)
 
-[PROXMOX-(LXC)-CONTAINERS](https://github.com/tidusjar/Ombi/wiki/PROXMOX-(LXC)-CONTAINERS)
+[Proxmox-(LXC)-Containers](https://github.com/tidusjar/Ombi/wiki/PROXMOX-(LXC)-CONTAINERS)
