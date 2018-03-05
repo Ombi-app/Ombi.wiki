@@ -1,1 +1,0 @@
-[Installation Guide](http://www.htpcguides.com/install-plex-requests-net-windows-system-service/)
