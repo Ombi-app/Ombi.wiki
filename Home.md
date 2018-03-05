@@ -23,5 +23,3 @@ Welcome to the Ombi wiki! Please note the wiki is maintained by TidusJar and the
 [Reverse Proxy examples](https://github.com/tidusjar/Ombi/wiki/Reverse-Proxy-Examples)
 
 [Customize Login and Landing Page Backgrounds](https://github.com/tidusjar/Ombi/wiki/Customize-the-Landing-and-Login-background)
-
-[Proxmox-(LXC)-Containers](https://github.com/tidusjar/Ombi/wiki/PROXMOX-(LXC)-CONTAINERS)
