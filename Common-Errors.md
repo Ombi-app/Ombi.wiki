@@ -7,3 +7,11 @@ Run `apt install libunwind8`
 > System.TypeInitializationException: The type initializer for 'System.Net.Http.CurlHandler' threw an exception.
 
 Run `apt install libcurl4-openssl-dev`
+
+
+### Proxmox LCX Containers
+`set LC_ALL=en_US.UTF-8` and reboot
+
+[#1783](https://github.com/tidusjar/Ombi/issues/1783)
+
+Taken from https://github.com/tidusjar/Ombi/issues/1783#issuecomment-351498238
