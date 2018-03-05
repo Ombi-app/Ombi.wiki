@@ -1,3 +1,5 @@
+[Prerequisites](https://github.com/tidusjar/Ombi/wiki/Prerequisites)
+
 ### Windows
 
 * Download the latest `windows.zip`
