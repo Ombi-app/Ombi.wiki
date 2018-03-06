@@ -42,13 +42,15 @@
 
 
 If you are using Ombi directly on a subdomain, you do NOT need to specify a base URL in the Ombi settings.
+
 This config is enough in that case:
+```
         <VirtualHost *:80>
                 ServerName request.domain.io
                 ProxyPass / http://127.0.0.1:5000/
                 ProxyPassReverse / http://127.0.0.1:5000/
         </Virtualhost>
-
+```
 
 **IIS** (Note: IIS Reverse proxy is NOT working for V3, however, the example below DOES work for V2)
 
