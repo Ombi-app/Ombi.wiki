@@ -2,7 +2,8 @@
 
 ### Windows
 
-* Download the latest `windows.zip`
+* Download the latest `windows.zip`  @ https://github.com/tidusjar/Ombi/releases/latest for stable and use 
+  https://ci.appveyor.com/project/tidusjar/requestplex/branch/DotNetCore/artifacts for any other branches
 * Right click > Properties > Unblock
 * Extract the zip
 * Run Ombi.exe
@@ -12,8 +13,8 @@
 
 * `mkdir /opt/Ombi`
 * cd into that directory `cd /opt/Ombi`
-* Download the latest `linux.tar.gz` @
-  https://ci.appveyor.com/project/tidusjar/requestplex/branch/DotNetCore/artifacts
+* Download the latest `linux.tar.gz` @ https://github.com/tidusjar/Ombi/releases/latest for stable and use 
+  https://ci.appveyor.com/project/tidusjar/requestplex/branch/DotNetCore/artifacts for any other branches
 * With the newly downloaded linux.tar.gz file in /opt/Ombi run `tar xzf linux.tar.gz`
 * In the /opt/Ombi directory make the Ombi file an executable: `chmod +x Ombi`
 * Install `libunwind8` if it isn't already installed: `sudo apt-get install libunwind8`
