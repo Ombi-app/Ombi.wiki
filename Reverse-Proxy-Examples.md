@@ -1,5 +1,6 @@
-> Note: These examples assume you are using **_/ombi_** as your **Base URL**.    	
-> If your **Base URL** differs, replace all instances of **_/ombi_** with **_/YourBaseURL_**.		
+> Note: These examples assume you are using **_/ombi_** as your **Base URL**.  
+> If your **Base URL** differs, replace all instances of **_/ombi_** with **_/YourBaseURL_**.  
+> If you're using a **subdomain** (ombi.example.com), replace all instances of **_/ombi_** with **_/_**.
 
 **Nginx:**
 
@@ -17,15 +18,8 @@
         proxy_read_timeout  90;
         proxy_redirect http://127.0.0.1:5000 https://$host;
     }
-    if ($http_referer ~* /ombi/) {
-            rewrite ^/dist/(.*) $scheme://$host/ombi/dist/$1 permanent;
-    }
-
-> The url rewrite is required after version 3.0.2517.
-> This rewrites all requests to `/dist/*` to `/ombi/dist/*`
 
 ***
-
 
 **Apache:**
 
@@ -34,23 +28,8 @@
         ProxyPass "http://127.0.0.1:5000/ombi" connectiontimeout=5 timeout=30 keepalive=on 
         ProxyPassReverse "http://127.0.0.1:5000/ombi" 
         </Location>
-        RewriteEngine on 
-        RewriteRule ^/ombi$ https://mywebsite.com/ombi/ [R=301,L] 
-        RewriteCond %{HTTP_REFERER} "https://mywebsite.com/ombi/" 
-        RewriteCond %{REQUEST_URI} !^/ombi 
-        RewriteRule ^(.*)$ /ombi$1 [R=301,L]
 
-
-If you are using Ombi directly on a subdomain, you do NOT need to specify a base URL in the Ombi settings.
-
-This config is enough in that case:
-```
-        <VirtualHost *:80>
-                ServerName request.domain.io
-                ProxyPass / http://127.0.0.1:5000/
-                ProxyPassReverse / http://127.0.0.1:5000/
-        </Virtualhost>
-```
+***
 
 **IIS** (Note: IIS Reverse proxy is NOT working for V3, however, the example below DOES work for V2)
 
@@ -97,12 +76,9 @@ This config is enough in that case:
 </configuration>
 ```
 
-**Caddy:**
+***
 
-    rewrite {
-        r ^/dist
-        to /ombi/{uri}
-    }
+**Caddy:**
    
     proxy /ombi 127.0.0.1:5000 {
         transparent
