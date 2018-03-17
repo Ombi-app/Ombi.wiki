@@ -17,6 +17,7 @@
   https://ci.appveyor.com/project/tidusjar/requestplex/branch/DotNetCore/artifacts for any other branches
 * With the newly downloaded linux.tar.gz file in /opt/Ombi run `tar xzf linux.tar.gz`
 * In the /opt/Ombi directory make the Ombi file an executable: `chmod +x Ombi`
+* Install `libicu-dev` if it isn't already installed: `sudo apt-get install libicu-dev`
 * Install `libunwind8` if it isn't already installed: `sudo apt-get install libunwind8`
 * Install 'libcurl4-openssl-dev' if it isn't already installed: `sudo apt-get install libcurl4-openssl-dev`
 * In the /opt/Ombi directory run Ombi `./Ombi`
