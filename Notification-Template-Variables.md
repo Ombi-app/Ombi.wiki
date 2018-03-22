@@ -29,3 +29,17 @@ Notes:
 
 `*` This is for Issues only  
 `**`This is only for an issue comment notification, it will be empty for everything else
+
+## Newsletter
+
+Since there is no realy request associated with a newsletter, these are the allowed variables:
+
+| Variable       | Description |
+| ------------- |-------------| 
+| {UserName}     |  The User who the email is being sent to |
+| {ApplicationName} |    The Application Name from the Customization Settings   |
+| {ApplicationUrl} |   The Application URL from the Customization Settings    |
+| {LongDate} |  15 June 2017      |
+| {ShortDate} |  15/06/2017      |
+| {LongTime} |    16:02:34    |
+| {ShortTime} |    16:02    |
