@@ -14,5 +14,8 @@ This is used for the Login Page, Landing Page and also any notifications that we
 ## Custom CSS  
 You are able to provide your own CSS file, please note it requires a MIME type of `text/css` or the browser will not load it as a stylesheet.
 
+## Custom Donation
+We have the ability to set a custom donation url and message, this will be displayed to all users unlike the ombi donation message.
+
 ## Preset Themes  
 This is new to Ombi, These are themes provided by [layer#Cake](https://github.com/leram84/layer.Cake)
