@@ -6,6 +6,7 @@
     * [User Importer Settings](https://github.com/tidusjar/Ombi/wiki/User-Importer-Settings)
 * Notification Settings
     * [Notification Template Variables](https://github.com/tidusjar/Ombi/wiki/Notification-Template-Variables)
+    * [Newsletter](https://github.com/tidusjar/Ombi/wiki/Newsletter-Settings)
     * [Email Notifications](https://github.com/tidusjar/Ombi/wiki/Email-Notification-Settings)
     * [Pushbullet Notifications](https://github.com/tidusjar/Ombi/wiki/Pushbullet-Notification-Settings)
     * [Pushover Notifications](https://github.com/tidusjar/Ombi/wiki/Pushover-Notification-Settings)
