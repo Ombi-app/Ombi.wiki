@@ -4,7 +4,8 @@ Below are all the supported variables.
 
 | Variable       | Description |
 | ------------- |-------------| 
-| {RequestedUser}     |  The User who requested the content |
+| {UserName}     |  The username of the user |
+| {Alias}     |  The Alias of the user (if no alias then it falls back to UserName) |
 | {RequestedDate}      | The Date the media was requested       | 
 | {Type} | The type of the request e.g. Movie, TvShow       |
 | {Title} | The title of the request e.g. Lion King       |
@@ -18,7 +19,6 @@ Below are all the supported variables.
 | {IssueDescription} | * The description of the issue provided by the user |
 | {IssueCategory} | * The issue catagory that was assigned to the issue |
 | {IssueSubject} | * The subject of the issue that was provided by the user |
-| {IssueUser} | * The user that originally reported the issue |
 | {NewIssueComment} | ** The new comment text on the issue |
 | {LongDate} |  15 June 2017      |
 | {ShortDate} |  15/06/2017      |
@@ -32,11 +32,12 @@ Notes:
 
 ## Newsletter
 
-Since there is no realy request associated with a newsletter, these are the allowed variables:
+Since there is no realy request associated with a newsletter it's slightly different, these are the allowed variables:
 
 | Variable       | Description |
 | ------------- |-------------| 
 | {UserName}     |  The User who the email is being sent to |
+| {Alias}     |  The User who the email is being sent to |
 | {ApplicationName} |    The Application Name from the Customization Settings   |
 | {ApplicationUrl} |   The Application URL from the Customization Settings    |
 | {LongDate} |  15 June 2017      |
