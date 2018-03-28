@@ -2,7 +2,7 @@ The newsletter will send out an email to all users with the `Recieves Newsletter
 
 
 ## Update Database (PLEASE READ)
-This is very important. If you do not update the database then the first run of the newsletter will go through **EVERY** movie and show/episodes in your Plex/Emby library and compose an email. This can be **very** time consuming if you have large libraries. I would always reccomend updating the database before enabling the newsletter.
+This is very important. If you do not update the database then the first run of the newsletter will go through **EVERY** movie and show/episodes in your Plex/Emby library and compose an email. This can be **very** time consuming if you have large libraries. I would always recommend updating the database before enabling the newsletter.
 
 
 ## Test
