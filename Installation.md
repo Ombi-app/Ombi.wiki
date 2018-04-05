@@ -3,8 +3,8 @@
 
 # Windows
 
-1. Download the latest `windows.zip`  @ https://github.com/tidusjar/Ombi/releases/latest for stable and use 
-  https://ci.appveyor.com/project/tidusjar/requestplex/branch/DotNetCore/artifacts for any other branches
+1. Download the latest `windows.zip`  @ https://github.com/tidusjar/Ombi/releases/latest for stable or use 
+  https://ci.appveyor.com/project/tidusjar/requestplex/branch/develop/artifacts for develop.
 1. Right click > Properties > Unblock
 1. Extract the zip
 1. Run Ombi.exe
@@ -59,7 +59,7 @@
 1. `mkdir /opt/Ombi`
 1. cd into that directory `cd /opt/Ombi`
 1. Download the latest `linux.tar.gz` @ https://github.com/tidusjar/Ombi/releases/latest for stable and use 
-  https://ci.appveyor.com/project/tidusjar/requestplex/branch/DotNetCore/artifacts for any other branches
+  https://ci.appveyor.com/project/tidusjar/requestplex/branch/develop/artifacts for develop.
 1. With the newly downloaded linux.tar.gz file in /opt/Ombi run `tar xzf linux.tar.gz`
 1. In the /opt/Ombi directory make the Ombi file an executable: `chmod +x Ombi`
 1. Install `libicu-dev` if it isn't already installed: `sudo apt-get install libicu-dev`
