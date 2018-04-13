@@ -4,3 +4,6 @@ Default = "http://*:5000"
 
 ## --storage
 > Storage path, where we save the logs and database
+
+## --baseurl
+> The base URL for reverse proxy scenarios
