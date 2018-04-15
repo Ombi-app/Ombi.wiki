@@ -9,6 +9,12 @@
 1. Extract the zip
 1. Run Ombi.exe
 
+**To Install as a Service**
+1. Download, Unblock, and Extract to your user folder: NSSM - the Non-Sucking Service Manager from https://nssm.cc/
+1. Open cmd.exe as Administrator (right-click, select Run as Administrator)
+1. Navigate to where you extracted NSSM: cd C:\Users\xxx\nssm\win64 (or win32)
+1. Run: nssm install Ombi - follow the instructions
+
 
 # Linux systems
 
