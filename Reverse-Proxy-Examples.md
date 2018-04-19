@@ -80,6 +80,8 @@
 
 **Caddy:**
    
-    proxy /ombi 127.0.0.1:5000 {
-        transparent
+  rewrite /ombi /ombi/
+	
+  proxy /ombi 127.0.0.1:5000 {
+	transparent
     }
