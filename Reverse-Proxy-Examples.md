@@ -79,9 +79,11 @@
 ***
 
 **Caddy:**
-   
-  rewrite /ombi /ombi/
+
+```   
+rewrite /ombi /ombi/
 	
-  proxy /ombi 127.0.0.1:5000 {
-	transparent
-    }
+proxy /ombi 127.0.0.1:5000 {
+  transparent
+  }
+```
