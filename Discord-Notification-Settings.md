@@ -17,3 +17,8 @@ https://support.discordapp.com/hc/en-us/articles/228383668-Intro-to-Webhooks
 
 Extra tip: 
 You can disable posting of everyone to make it a bot only channel, and the webhook can still post.
+
+Note:
+This will populate area's of ombi with the 'Alias' instead of {RequestedUser} elsewhere in Ombi.
+Such as the requests page;
+![](https://i.imgur.com/cSEXxoZ.png)
