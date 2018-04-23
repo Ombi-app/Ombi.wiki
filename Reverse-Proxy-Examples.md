@@ -31,7 +31,12 @@
 
 ***
 
-**IIS** (Note: IIS Reverse proxy is NOT working for V3, however, the example below DOES work for V2)
+**IIS** 
+- _(Below rules DO WORK with OMBI v3 - Edited 22 APR 18 by @seanvree)_
+
+- _NOTE1:  Below rules assume you have a "virtual directoy" named "OMBI" under your default website in IIS.  That VD should target a physical directory that resides at c:\inetpub\wwwroot\ombi .  Within this directory you would place the below rules in a web.config file. There should be no other files in this directory. (This is/should NOT be your OMBI install directory)_
+
+- _NOTE2:  Change "yourdomain.com"_
 
 ```
 <?xml version="1.0" encoding="UTF-8"?>
