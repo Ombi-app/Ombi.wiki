@@ -15,6 +15,8 @@
 1. Navigate to where you extracted NSSM: cd C:\Users\xxx\nssm\win64 (or win32)
 1. Run: nssm install Ombi - follow the instructions
 
+Alternatively, you can copy nssm.exe to your %WINDIR%\system32 (C:\Windows\System32) folder; This will allow NSSM to be run without changing directories.
+
 
 # Linux systems
 
