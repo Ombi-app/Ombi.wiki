@@ -31,11 +31,11 @@ Alternatively, you can copy nssm.exe to your %WINDIR%\system32 (C:\Windows\Syste
 1. Add the apt repository to the apt sources list:
    * _If you would like stable releases execute:_  
    ```
-   echo "deb [arch=amd64] http://repo.ombi.turd.me/stable/ jessie main"  | sudo tee  /etc/apt/sources.list.d/ombi.list > /dev/null
+   echo "deb http://repo.ombi.turd.me/stable/ jessie main"  | sudo tee  /etc/apt/sources.list.d/ombi.list > /dev/null
    ```  
    * _If you would like development releases execute this instead:_  
    ```
-   echo "deb [arch=amd64] http://repo.ombi.turd.me/develop/ jessie main" | sudo tee  /etc/apt/sources.list.d/ombi.list > /dev/null
+   echo "deb http://repo.ombi.turd.me/develop/ jessie main" | sudo tee  /etc/apt/sources.list.d/ombi.list > /dev/null
    ```
 
 1. Ombi uses a signed repository. This means packages get validated before installation. So, to safely download and install Ombi packages the Ombi key needs to be installed:  
