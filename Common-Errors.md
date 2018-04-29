@@ -28,6 +28,6 @@ Taken from https://github.com/tidusjar/Ombi/issues/1783#issuecomment-351498238
 
 `change: deb http://repo.ombi.turd.me/stable/ jessie main`
 
-    `to: deb [arch=amd64] http://repo.ombi.turd.me/stable/ jessie main`
+      to: deb [arch=amd64] http://repo.ombi.turd.me/stable/ jessie main
 
 ***
