@@ -26,9 +26,8 @@ Taken from https://github.com/tidusjar/Ombi/issues/1783#issuecomment-351498238
 
 `sudo nano /etc/apt/sources.list.d/ombi.list`
 
+`change: deb http://repo.ombi.turd.me/stable/ jessie main`
 
-change: deb http://repo.ombi.turd.me/stable/ jessie main
-
-    to: deb [arch=amd64] http://repo.ombi.turd.me/stable/ jessie main
+    `to: deb [arch=amd64] http://repo.ombi.turd.me/stable/ jessie main`
 
 ***
