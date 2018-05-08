@@ -4,6 +4,8 @@ Welcome to the Ombi wiki! Please note the wiki is maintained by TidusJar and the
 
 [FAQ](https://github.com/tidusjar/Ombi/wiki/FAQ)
 
+[App Setup](https://github.com/tidusjar/Ombi/wiki/App-Setup)
+
 [Installation](https://github.com/tidusjar/Ombi/wiki/Installation)
 
 [Common Errors](https://github.com/tidusjar/Ombi/wiki/Common-Errors)
