@@ -42,7 +42,9 @@ Submit these settings, and then you can run a test, and check that everything is
 ### Ombi does not default to English or my preferred language
 This is mostly an issue with Chrome.
 Ombi sets whatever is the first language your browser presents, you can run the command `navigator.languages` in the Chrome console to see the list.
-To get Ombi to display the language you want, just make that language appears as the first entry in the above command.
-You can do this by going to the language settings in Chrome then clicking the 3 ellipsis by the language you want to set as default and clicking move to the top. Please set Chrome to use this as display language as well. 
+
+To get Ombi to display the language you want, make that language appear as the first entry in the above command.
+
+You can do this by going to the language settings in Chrome `(chrome://settings/languages)` > click the down arrow next to Language > click the 3 ellipsis by the language you want to set as default > click move to the top. Please set Chrome to use this as display language as well. 
 
 ***
