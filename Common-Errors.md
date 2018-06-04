@@ -14,7 +14,7 @@ Run `apt install libcurl4-openssl-dev`
 ***
 
 ### Proxmox LXC Containers
-`set LC_ALL=en_US.UTF-8` and reboot
+`set LC_ALL=en_US.UTF-8`
 
 or
 
@@ -23,6 +23,8 @@ or
 or 
 
 `sudo dpkg-reconfigure locales`
+
+ and reboot
 
 [#1783](https://github.com/tidusjar/Ombi/issues/1783)
 
