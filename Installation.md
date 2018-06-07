@@ -29,7 +29,7 @@ Alternatively, you can copy nssm.exe to your %WINDIR%\system32 (C:\Windows\Syste
 >  * Yes, I used a funny domain.
 
 1. Add the apt repository to the apt sources list:
-   * _If you would like stable releases execute:_  
+   * _If you would like stable releases execute (as root):_  
    ```
    echo "deb [arch=amd64,armhf] http://repo.ombi.turd.me/stable/ jessie main" > /etc/apt/sources.list.d/ombi.list
    ```  
@@ -38,7 +38,7 @@ Alternatively, you can copy nssm.exe to your %WINDIR%\system32 (C:\Windows\Syste
    echo "deb [arch=amd64,armhf] http://repo.ombi.turd.me/develop/ jessie main" > /etc/apt/sources.list.d/ombi.list
    ```
 
-1. Ombi uses a signed repository. This means packages get validated before installation. So, to safely download and install Ombi packages the Ombi key needs to be installed:  
+1. This repo is signed. This means packages get validated before installation. So, to safely download and install Ombi packages the Ombi key needs to be installed:  
    ```
    wget -qO - https://repo.ombi.turd.me/pubkey.txt | sudo apt-key add -
    ```
@@ -60,7 +60,7 @@ Alternatively, you can copy nssm.exe to your %WINDIR%\system32 (C:\Windows\Syste
    ```
    * Or you _only_ want to upgrade Ombi:
    ```
-   sudo apt update && sudo apt upgrade ombi
+   sudo apt update && sudo apt install ombi
    ```
 
  * If you ever want to switch branches, you can edit `/etc/apt/sources.list.d/ombi.list`. Replace stable with develop, or the other way around.
