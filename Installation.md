@@ -72,9 +72,9 @@ Alternatively, you can copy nssm.exe to your %WINDIR%\system32 (C:\Windows\Syste
   https://ci.appveyor.com/project/tidusjar/requestplex/branch/develop/artifacts for develop.
 1. With the newly downloaded linux.tar.gz file in /opt/Ombi run `tar xzf linux.tar.gz`
 1. In the /opt/Ombi directory make the Ombi file an executable: `chmod +x Ombi`
-1. Install `libicu-dev` if it isn't already installed: `sudo apt-get install libicu-dev`
-1. Install `libunwind8` if it isn't already installed: `sudo apt-get install libunwind8`
-1. Install 'libcurl4-openssl-dev' if it isn't already installed: `sudo apt-get install libcurl4-openssl-dev`
+1. Install `libicu-dev` if it isn't already installed: `sudo apt install libicu-dev`
+1. Install `libunwind8` if it isn't already installed: `sudo apt install libunwind8`
+1. Install 'libcurl4-openssl-dev' if it isn't already installed: `sudo apt install libcurl4-openssl-dev`
 1. In the /opt/Ombi directory run Ombi `./Ombi`
 1. Verify correct Locale settings as this can prevent Ombi from talking to Plex in some LXC container installs:
 ``` env | grep LANG ``` should return ```LANG=en_US.UTF-8```
