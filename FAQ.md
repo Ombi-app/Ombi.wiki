@@ -2,6 +2,16 @@ Here are some frequently asked questions!
 If you feel like there should be something added please edit this page!
 
 ***
+### When searching for a TV Show, it appears and then disappears straight away!
+
+This is due to our TV Provider TV Maze not having the metadata we need to process that TV Show. We require TV Maze to supply us with a TVDBId for that show.
+You can easily check this by calling the TV Maze API: http://api.tvmaze.com/search/shows?q=Dexter
+
+You can see under the `externals` object there should be a `theTvDb` property. If that is `null` then Ombi cannot process that show.
+
+You can request the `theTvDb` id to be added [here](https://www.tvmaze.com/threads/2677/edit-requests)
+
+***
 
 ### Ombi is not picking up TV shows and episodes as available
 So the main reason for this is that we require TVDB information and your TV library in Plex probably doesn't have this metadata information.
