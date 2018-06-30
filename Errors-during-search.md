@@ -4,7 +4,7 @@ If you search for a TV show and get this error:
 
 ![sorry](https://i.imgur.com/v4NbRjL.jpg)
 
-_This most commonly is caused by incorrect spelling. 😃_
+_This most commonly is caused by incorrect spelling._ 😃
 
 This could also be caused by there not being enough metadata available such as `thetvdbid` and/or episiode information.
 
