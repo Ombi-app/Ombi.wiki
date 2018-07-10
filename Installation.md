@@ -19,6 +19,8 @@
 
 Alternatively, you can copy nssm.exe to your %WINDIR%\system32 (C:\Windows\System32) folder; This will allow NSSM to be run without changing directories.
 
+**Run with Windows Task Scheduler**
+https://github.com/tidusjar/Ombi/wiki/Running-Ombi-as-a-Scheduled-Task-(Windows)
 
 # Linux systems
 
