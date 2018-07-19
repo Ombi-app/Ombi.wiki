@@ -28,7 +28,7 @@ Allows automatic updating on windows:
 # Linux systems
 
 ### Apt repo (The easy way, only Debian based distros)
->  * This repo is maintained by [@louis-lau](https://github.com/louis-lau). Go bug him on discord if you have problems specifically with the repo.
+>  * **This repo is maintained by [@louis-lau](https://github.com/louis-lau).** Go bug him on discord if you have problems specifically with the repo. Don't open an issue here.
 >  * Note that as of now only systemd is supported, not upstart. That means Debian jessie and up, and Ubuntu 15.04 and up.
 >  * Builds should be in the repo within 15 minutes after releasing on GitHub (stable) or AppVeyor (develop).
 >  * Yes, I used a funny domain.
