@@ -6,7 +6,7 @@
 1. Download the latest `windows.zip`  @ https://github.com/tidusjar/Ombi/releases/latest for stable or use 
   https://ci.appveyor.com/project/tidusjar/requestplex/branch/develop/artifacts for develop.
 1. Right click > Properties > Unblock
-1. Extract the zip
+1. Extract the zip to your user's home directory. It cannot be placed in the "Program Files" or "ProgramData" folders as the Ombi database will be locked.
 1. Run Ombi.exe
 
 **To Install as a Service**
