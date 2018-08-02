@@ -32,7 +32,7 @@ Notes:
 
 ## Newsletter
 
-Since there is no realy request associated with a newsletter it's slightly different, these are the allowed variables:
+Since there is no real request associated with a newsletter it's slightly different, these are the allowed variables:
 
 | Variable       | Description |
 | ------------- |-------------| 
