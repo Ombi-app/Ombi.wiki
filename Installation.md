@@ -34,7 +34,7 @@ Allows automatic updating on windows:
 >  * Yes, I used a funny domain.
 
 1. Add the apt repository to the apt sources list:
-   * _If you would like stable releases execute (as root):_  
+   * _If you would like stable releases execute:_  
    ```
    echo "deb [arch=amd64,armhf] http://repo.ombi.turd.me/stable/ jessie main" | sudo tee "/etc/apt/sources.list.d/ombi.list"
    ```  
