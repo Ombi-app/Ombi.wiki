@@ -2,7 +2,7 @@ Here are some frequently asked questions!
 If you feel like there should be something added please edit this page!
 
 ***
-### When searching for a TV Show, it appears and then disappears straight away!
+### When searching for a TV Show, it appears and then disappears straight away! Or doesn't appear at all!
 
 This is due to our TV Provider TV Maze not having the metadata we need to process that TV Show. We require TV Maze to supply us with a TVDBId for that show.
 You can easily check this by calling the TV Maze API: http://api.tvmaze.com/search/shows?q=Dexter
