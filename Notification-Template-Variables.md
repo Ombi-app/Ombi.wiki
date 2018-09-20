@@ -6,6 +6,7 @@ Below are all the supported variables.
 | ------------- |-------------| 
 | {UserName}     |  The username of the user |
 | {Alias}     |  The Alias of the user (if no alias then it falls back to UserName) |
+| {UserPreference}     |  The value of the preference set on the User Management page for that notification agent |
 | {RequestedDate}      | The Date the media was requested       | 
 | {Type} | The type of the request e.g. Movie, TvShow       |
 | {Title} | The title of the request e.g. Lion King       |
