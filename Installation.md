@@ -34,7 +34,7 @@ Be sure to adjust directories to your Ombi install location
 
 **Run with Windows Task Scheduler**
 
-~~Allows automatic updating on windows:~~ updater currently borked.
+~~Allows automatic updating on windows:~~ updater currently broken.
 
 [Running Ombi as a Scheduled Task](https://github.com/tidusjar/Ombi/wiki/Running-Ombi-as-a-Scheduled-Task-(Windows))
 
