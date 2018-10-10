@@ -9,7 +9,7 @@
 1. Extract the zip to your preferred directory. **DO NOT** place in the "Program Files" or "ProgramData" folders as the Ombi database will be locked.
 1. Run Ombi.exe
 
-**To Install as a Service**
+### To Install as a Service
 
 1. Download the latest `windows.zip`  @ https://github.com/tidusjar/Ombi/releases/latest for stable or use 
   https://ci.appveyor.com/project/tidusjar/requestplex/branch/develop/artifacts for develop.
@@ -17,14 +17,14 @@
 1. Extract the zip to your preferred directory. **DO NOT** place in the "Program Files" or "ProgramData" folders as the Ombi database will be locked.
 1. Use [NSSM](https://nssm.cc/) to manage Ombi. Extract either the 32-/64-bit version to *C:\Windows\system32*. Open command prompt as an Administrator and type *nssm install Ombi*. Use one of the following settings depending on whether you want to keep or change the default port.
 
-### Standard Setup
+**Standard Setup**
 Be sure to adjust directories to your Ombi install location
 
 **Path:** `C:\Tools\Ombi\Ombi.exe`  
 **Start directory:** `C:\Tools\Ombi`  
 ![Ombi NSSM with Port](https://imgur.com/rR6ACCf.jpg)  
 
-### Standard Setup with different port number
+**Standard Setup with different port number**
 Be sure to adjust directories to your Ombi install location
 
 **Path:** 'C:\Tools\Ombi\Ombi.exe'  
