@@ -4,6 +4,7 @@
     * [Customization Settings](https://github.com/tidusjar/Ombi/wiki/Customization-Settings)
     * [Landing Page Settings](https://github.com/tidusjar/Ombi/wiki/Landing-Page-Settings)
     * [User Importer Settings](https://github.com/tidusjar/Ombi/wiki/User-Importer-Settings)
+    * [Vote Settings](https://github.com/tidusjar/Ombi/wiki/Vote-Settings)
 * Notification Settings
     * [Notification Template Variables](https://github.com/tidusjar/Ombi/wiki/Notification-Template-Variables)
     * [Newsletter](https://github.com/tidusjar/Ombi/wiki/Newsletter-Settings)
