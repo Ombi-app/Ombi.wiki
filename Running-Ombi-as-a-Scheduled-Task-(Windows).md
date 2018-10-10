@@ -27,21 +27,3 @@ Let's git started.  ⬅ See what I did there?
 **_Note: The next time you restart your PC, Task Scheduler will run ombi for you._**
 
 [How to WITH PICTURES!](https://imgur.com/a/oXEWW8z)
-
-# Alternate Setup
-You can also use [NSSM](https://nssm.cc/) to manage Ombi. Extract either the 32-/64-bit version to *C:\Windows\system32*. Open command prompt as an Administrator and type *nssm install Ombi*. Use one of the following settings depending on whether you want to keep or change the default port.
-
-## Standard Setup
-Be sure to adjust directories to your Ombi install location
-
-**Path:** C:\Tools\Ombi\Ombi.exe  
-**Start directory:** C:\Tools\Ombi  
-![Ombi NSSM with Port](https://imgur.com/rR6ACCf.jpg)  
-
-## Standard Setup with different port number
-Be sure to adjust directories to your Ombi install location
-
-**Path:** C:\Tools\Ombi\Ombi.exe  
-**Start directory:** C:\Tools\Ombi 
-** Arguments:** --host "http://*:PORTNUMBER"  
-![Ombi NSSM with Port](https://imgur.com/yaMTtSO.jpg)  
