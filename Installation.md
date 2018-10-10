@@ -11,15 +11,8 @@
 
 **To Install as a Service**
 1. Download, Unblock, and Extract to your user folder: NSSM - the Non-Sucking Service Manager from https://nssm.cc/
-1. Open cmd.exe as Administrator (right-click, select Run as Administrator)
-1. Navigate to where you extracted NSSM: cd C:\Users\xxx\nssm\win64 (or win32)
-1. Run: nssm install Ombi - follow the instructions
 
-![nssm install gui](https://i.imgur.com/vStemzF.png)
-
-Alternatively, you can copy nssm.exe to your %WINDIR%\system32 (C:\Windows\System32) folder; This will allow NSSM to be run without changing directories.
-# Alternate Setup
-You can also use [NSSM](https://nssm.cc/) to manage Ombi. Extract either the 32-/64-bit version to *C:\Windows\system32*. Open command prompt as an Administrator and type *nssm install Ombi*. Use one of the following settings depending on whether you want to keep or change the default port.
+You can use [NSSM](https://nssm.cc/) to manage Ombi. Extract either the 32-/64-bit version to *C:\Windows\system32*. Open command prompt as an Administrator and type *nssm install Ombi*. Use one of the following settings depending on whether you want to keep or change the default port.
 
 ## Standard Setup
 Be sure to adjust directories to your Ombi install location
@@ -33,7 +26,7 @@ Be sure to adjust directories to your Ombi install location
 
 **Path:** C:\Tools\Ombi\Ombi.exe  
 **Start directory:** C:\Tools\Ombi 
-** Arguments:** --host "http://*:PORTNUMBER"  
+**Arguments:** --host "http://*:PORTNUMBER"  
 ![Ombi NSSM with Port](https://imgur.com/yaMTtSO.jpg)
 
 **Run with Windows Task Scheduler**
