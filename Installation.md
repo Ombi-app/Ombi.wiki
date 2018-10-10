@@ -18,6 +18,23 @@
 ![nssm install gui](https://i.imgur.com/vStemzF.png)
 
 Alternatively, you can copy nssm.exe to your %WINDIR%\system32 (C:\Windows\System32) folder; This will allow NSSM to be run without changing directories.
+# Alternate Setup
+You can also use [NSSM](https://nssm.cc/) to manage Ombi. Extract either the 32-/64-bit version to *C:\Windows\system32*. Open command prompt as an Administrator and type *nssm install Ombi*. Use one of the following settings depending on whether you want to keep or change the default port.
+
+## Standard Setup
+Be sure to adjust directories to your Ombi install location
+
+**Path:** C:\Tools\Ombi\Ombi.exe  
+**Start directory:** C:\Tools\Ombi  
+![Ombi NSSM with Port](https://imgur.com/rR6ACCf.jpg)  
+
+## Standard Setup with different port number
+Be sure to adjust directories to your Ombi install location
+
+**Path:** C:\Tools\Ombi\Ombi.exe  
+**Start directory:** C:\Tools\Ombi 
+** Arguments:** --host "http://*:PORTNUMBER"  
+![Ombi NSSM with Port](https://imgur.com/yaMTtSO.jpg)
 
 **Run with Windows Task Scheduler**
 
