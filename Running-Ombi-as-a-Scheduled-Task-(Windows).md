@@ -43,5 +43,5 @@ Be sure to adjust directories to your Ombi install location
 
 **Path:** C:\Tools\Ombi\Ombi.exe  
 **Start directory:** C:\Tools\Ombi 
-** Arguments:** --host "http://*:<PORTNUMBER>"  
+** Arguments:** --host "http://*:PORTNUMBER"  
 ![Ombi NSSM with Port](https://imgur.com/yaMTtSO.jpg)  
