@@ -13,7 +13,7 @@ https://support.discordapp.com/hc/en-us/articles/228383668-Intro-to-Webhooks
 
 2. Add `<@!{UserPreference}>` to wherever you want to mention them in your notification template.
 
-![](https://i.imgur.com/giIpbg9.png)
+![](http://i66.tinypic.com/amv40l.png)
 
 Extra tip: 
 You can disable posting of everyone to make it a bot only channel, and the webhook can still post.
