@@ -5,13 +5,13 @@ Follow this guide:
 https://support.discordapp.com/hc/en-us/articles/228383668-Intro-to-Webhooks
 
 **Setting up mentions:**
-1. Set the users Alias to the persons discord user ID. This can be found by right clicking their name and selecting "Copy ID". (Option is only visible while in Developer Mode - Can be enabled under Settings > Appearance.)
+1. Set the users 'Notification Preferences' to the persons discord user ID. This can be found by right clicking their name and selecting "Copy ID". (Option is only visible while in Developer Mode - Can be enabled under Settings > Appearance.)
 
 ![](http://i65.tinypic.com/346q009.gif)
 
 ![](https://i.imgur.com/0F9QcB4.png)
 
-2. Add <@{UserPreference}> to wherever you want to mention them in your notification template.
+2. Add `<@!{UserPreference}>` to wherever you want to mention them in your notification template.
 
 ![](https://i.imgur.com/giIpbg9.png)
 
