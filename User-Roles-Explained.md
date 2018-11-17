@@ -14,3 +14,11 @@ Here is an explanation of what the roles mean and what permissions they give
     > Auto approves all Tv Show, Season and Episode requests for this user
 * Disabled
     > If a user has this role they can no longer log in.
+* Receives Newsletter
+    > User will receive your Newsletter.
+* Request Music
+    > User can request music.
+* Auto Approve Music
+    > Users music requests will be automatically approved and sent to Lidarr.
+* Manage Own Requests
+    > 
