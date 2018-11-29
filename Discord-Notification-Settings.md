@@ -15,5 +15,7 @@ https://support.discordapp.com/hc/en-us/articles/228383668-Intro-to-Webhooks
 
 ![](http://i66.tinypic.com/amv40l.png)
 
+Refer to [Notification Template Variables](https://github.com/tidusjar/Ombi/wiki/Notification-Template-Variables) for information on formatting your notifications.
+
 Extra tip: 
 You can disable posting of everyone to make it a bot only channel, and the webhook can still post.
