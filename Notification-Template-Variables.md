@@ -21,6 +21,7 @@ Below are all the supported variables.
 | {IssueCategory} | * The issue catagory that was assigned to the issue |
 | {IssueSubject} | * The subject of the issue that was provided by the user |
 | {NewIssueComment} | ** The new comment text on the issue |
+| {DenyReason} | *** This is the reason text when we deny a request |
 | {LongDate} |  15 June 2017      |
 | {ShortDate} |  15/06/2017      |
 | {LongTime} |    16:02:34    |
@@ -30,6 +31,7 @@ Notes:
 
 `*` This is for Issues only  
 `**`This is only for an issue comment notification, it will be empty for everything else
+`***` this is only for requests that have been denied
 
 ## Newsletter
 
