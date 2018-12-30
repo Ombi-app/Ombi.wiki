@@ -58,3 +58,17 @@ To get Ombi to display the language you want, make that language appear as the f
 You can do this by going to the language settings in Chrome `(chrome://settings/languages)` > click the down arrow next to Language > click the 3 ellipsis by the language you want to set as default > click move to the top. Please set Chrome to use this as display language as well. 
 
 ***
+### What are the DB's for?
+
+There are 3 databases that Ombi uses.
+
+## Ombi.db
+This database is the main ombi database, it contains Ombi specific information e.g. Users, Requests, Issues
+
+## OmbiExternal.db
+This database contains the information we take from external providers e.g. Plex Server Content, Radarr Content, Sonarr Content
+
+## OmbiSettings.db
+This database contains all of the settings that you have applied to Ombi e.g. Notification Preferences, SMTP Settings, Sonarr Settings, Plex Settings
+
+***
