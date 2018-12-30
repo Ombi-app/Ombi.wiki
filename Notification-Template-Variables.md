@@ -11,14 +11,18 @@ Below are all the supported variables.
 | {Type} | The type of the request e.g. Movie, TvShow       |
 | {Title} | The title of the request e.g. Lion King       |
 | {Overview} |    Overview of the requested item    |
+| {ApprovedDate} |    The date the request was approved    |
+| {RejectedDate} |    The date the request was rejected|
+| {IssueDate} |  *  The date the issue was raised|
+| {AvailableDate} |  *  The date the request was made available|
 | {Year} |  The release year of the request     |
-| {EpisodesList} |    A comma seperated list of Episodes requested    |
-| {SeasonsList} |    A comma seperated list of seasons requested   |
+| {EpisodesList} |    A comma separated list of Episodes requested    |
+| {SeasonsList} |    A comma separated list of seasons requested   |
 | {PosterImage} |   The requested poster image link    |
 | {ApplicationName} |    The Application Name from the Customization Settings   |
 | {ApplicationUrl} |   The Application URL from the Customization Settings    |
 | {IssueDescription} | * The description of the issue provided by the user |
-| {IssueCategory} | * The issue catagory that was assigned to the issue |
+| {IssueCategory} | * The issue category that was assigned to the issue |
 | {IssueSubject} | * The subject of the issue that was provided by the user |
 | {NewIssueComment} | ** The new comment text on the issue |
 | {DenyReason} | *** This is the reason text when we deny a request |
