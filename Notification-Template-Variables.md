@@ -14,7 +14,7 @@ Below are all the supported variables.
 | {ApprovedDate} |    The date the request was approved    |
 | {RejectedDate} |    The date the request was rejected|
 | {IssueDate} |  *  The date the issue was raised|
-| {AvailableDate} |  *  The date the request was made available|
+| {AvailableDate} |   The date the request was made available|
 | {Year} |  The release year of the request     |
 | {EpisodesList} |    A comma separated list of Episodes requested    |
 | {SeasonsList} |    A comma separated list of seasons requested   |
