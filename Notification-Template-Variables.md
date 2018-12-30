@@ -11,9 +11,6 @@ Below are all the supported variables.
 | {Type} | The type of the request e.g. Movie, TvShow       |
 | {Title} | The title of the request e.g. Lion King       |
 | {Overview} |    Overview of the requested item    |
-| {ApprovedDate} |    The date the request was approved    |
-| {RejectedDate} |    The date the request was rejected|
-| {IssueDate} |  *  The date the issue was raised|
 | {AvailableDate} |   The date the request was made available|
 | {Year} |  The release year of the request     |
 | {EpisodesList} |    A comma separated list of Episodes requested    |
