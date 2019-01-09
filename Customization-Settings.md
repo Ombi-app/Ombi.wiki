@@ -17,5 +17,6 @@ You are able to provide your own CSS file, please note it requires a MIME type o
 ## Custom Donation
 We have the ability to set a custom donation url and message, this will be displayed to all users unlike the ombi donation message.
 
-## Preset Themes  
-This is new to Ombi, These are themes provided by [layer#Cake](https://github.com/leram84/layer.Cake)
+## Use Custom Page
+This allows you to add a blank page to the Nav bar that you are able to fully customise the HTML with a WYSIWYG editor.
+Once you enable this setting, just refresh the page and you will see the new option in the navigation bar, from there you can edit your page.
