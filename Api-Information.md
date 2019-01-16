@@ -11,4 +11,6 @@ There are two different ways to interact with the API
     * You can use the API key that is found in the Ombi settings page of the application. Using the API key provides admin access to the whole system, so keep this a secret.
     * You can use this by setting an `ApiKey` header with the value being the API key from the settings page
     * NOTE when using the API Key then everything is assumed as admin and there is no user associated with it, If you want it to be associated with a user you need to pass an additional header "UserName" with the value being the username of the user. If the username does not exist then the API call will not work.
+
+
 If you want to use any username (User does not have to exist on Ombi) then pass in a `ApiAlias` header and Ombi will use that.
