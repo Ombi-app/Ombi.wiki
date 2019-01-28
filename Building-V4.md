@@ -11,3 +11,6 @@ This example i'll be using VSCode to edit the frontend
    1. yarn start
 
 You can now make UI changes and it will use Hot Module Reloading to show the changes.
+
+_If you are doing this on your server machine changing the environment will make your ombi install fail to run._
+_Be sure to change the environment back to `production` to re-run ombi._
