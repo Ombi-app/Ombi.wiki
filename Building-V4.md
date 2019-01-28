@@ -1,6 +1,7 @@
 This example i'll be using VSCode to edit the frontend
 
 1. Clone the repo
+1. Change branch to `feature/v4`
 1. Install the .net core SDK (latest) https://dotnet.microsoft.com/download
 1. Go to ~/src/Ombi in the command line and run `dotnet run -- --host http://*:3577`
 1. In VSCode open up the folder `~src/Ombi/ClientApp`
