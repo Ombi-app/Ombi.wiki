@@ -1,9 +1,16 @@
- * [Prerequisites](https://github.com/tidusjar/Ombi/wiki/Prerequisites)
- * **Default port is 5000**
-* [Windows](https://github.com/tidusjar/Ombi/wiki/Installation#windows)
-* [Linux](https://github.com/tidusjar/Ombi/wiki/Installation#linux-systems)
-* [MacOS](https://github.com/tidusjar/Ombi/wiki/Installation#macos)
+* [**Windows**](https://github.com/tidusjar/Ombi/wiki/Installation#windows)
+    * [NSSM Service](https://github.com/tidusjar/Ombi/wiki/Installation/_edit#install-as-a-service-with-nssm)
+    * [Windows Task Scheduler Service](https://github.com/tidusjar/Ombi/wiki/Installation#install-as-a-service-with-windows-task-scheduler)
+* [**Linux**](https://github.com/tidusjar/Ombi/wiki/Installation#linux-systems)
+    * [Apt Repo](https://github.com/tidusjar/Ombi/wiki/Installation#apt-repo-the-easy-way-only-debian-based-distros)
+    * [Ubuntu - PlexGuide Installer](https://github.com/tidusjar/Ombi/wiki/Installation#ubuntu--automated-plexguide-installer)
+    * [Manual Install (all distro's)](https://github.com/tidusjar/Ombi/wiki/Installation#manual-install-the-less-easy-way-all-distros)
+        * [system service](https://github.com/tidusjar/Ombi/wiki/Installation#run-as-systemd-service-ubuntu-1504)
+        * [upstart service (ubuntu pre 15.04)](https://github.com/tidusjar/Ombi/wiki/Installation#run-as-upstart-service-ubuntu-pre-1504)
+* [**MacOS**](https://github.com/tidusjar/Ombi/wiki/Installation#macos)
 
+[Prerequisites](https://github.com/tidusjar/Ombi/wiki/Prerequisites)
+**Default port is 5000**
 # Windows
 
 1. Download the latest `windows.zip`  @ https://github.com/tidusjar/Ombi/releases/latest for stable or use 
