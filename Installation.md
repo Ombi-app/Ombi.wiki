@@ -1,5 +1,5 @@
 * [**Windows**](https://github.com/tidusjar/Ombi/wiki/Installation#windows)
-    * [NSSM Service](https://github.com/tidusjar/Ombi/wiki/Installation/_edit#install-as-a-service-with-nssm)
+    * [NSSM Service](https://github.com/tidusjar/Ombi/wiki/Installation/install-as-a-service-with-nssm)
     * [Windows Task Scheduler Service](https://github.com/tidusjar/Ombi/wiki/Installation#install-as-a-service-with-windows-task-scheduler)
 * [**Linux**](https://github.com/tidusjar/Ombi/wiki/Installation#linux-systems)
     * [Apt Repo](https://github.com/tidusjar/Ombi/wiki/Installation#apt-repo-the-easy-way-only-debian-based-distros)
