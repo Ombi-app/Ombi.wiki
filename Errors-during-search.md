@@ -1,5 +1,15 @@
 # Errors during search
+***
+### When searching for a TV Show, it appears and then disappears straight away! Or doesn't appear at all!
 
+This is due to our TV Provider [TVMaze](https://www.tvmaze.com/) not having the metadata we need to process that TV Show. We require TV Maze to supply us with a TVDBId for that show.
+You can easily check this by calling the TV Maze API: http://api.tvmaze.com/search/shows?q=Dexter
+
+You can see under the `externals` object there should be a `theTvDb` property. If that is `null` then Ombi cannot process that show.
+
+You can request the `theTvDb` id to be added [here](https://www.tvmaze.com/threads/2677/edit-requests)
+
+***
 If you search for a TV show and get this error:
 
 ![sorry](https://i.imgur.com/v4NbRjL.jpg)
