@@ -9,4 +9,4 @@ You can also add UserPreference to Telegram!
 In the User Management settings, Enter each users Telegram Username into the field.
 ![userpreference](https://i.imgur.com/hDdqcOg.png)
 
-In order for the notification to call a user you must add `@{UserPreference}` as a [Notificaion Variable](https://github.com/tidusjar/Ombi/wiki/Notification-Template-Variables) in the Notification Settings.
+In order for the notification to call a user you must add `@{UserPreference}` as a [Notificaion Variable](https://github.com/tidusjar/Ombi/wiki/Notification-Template-Variables) in the Notification Settings.![Notification Settings](https://i.imgur.com/Q6lIpGJ.png).
