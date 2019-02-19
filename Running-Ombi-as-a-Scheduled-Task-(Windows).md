@@ -1,10 +1,4 @@
-[newwinlogo]: http://i.stack.imgur.com/B8Zit.png
-
-This may be worthless.
-
-However for me and a few other Windows users this is the way to go to make the built in updater work properly.
-
-In essence this is like running `Ombi.exe` as if you were double clicking it and running it like a regular executable, except it's hidden from the task bar and can only be closed by the Task Manager or the Task Scheduler.
+As an alternative to NSSM, you can use Task Scheduler to run `Ombi.exe` as if you were double clicking it and running it like a regular executable, except it's hidden from the task bar and can only be closed by the Task Manager or the Task Scheduler.
 
 1. Open 'Task Scheduler' either search for it in start. Or simply Run... <kbd>WIN</kbd></kbd>+<kbd>R</kbd> `%windir%\system32\taskschd.msc`
 2. Click `Create task...` on the right hand side.
