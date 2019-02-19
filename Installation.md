@@ -321,5 +321,6 @@ Generation complete.
 
 1. Download the latest `osx.zip`
 1. Extract to a directory
+1. Open Terminal
 1. Set working directory to where you extracted
 1. Run Ombi `./Ombi`
