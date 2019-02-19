@@ -1,1 +1,1 @@
-[Return to Top](https://github.com/tidusjar/Ombi/wiki/Installation)return to top
+[Return to Top](https://github.com/tidusjar/Ombi/wiki/Installation)
