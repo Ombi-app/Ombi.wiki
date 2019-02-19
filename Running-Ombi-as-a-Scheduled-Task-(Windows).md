@@ -6,8 +6,6 @@ However for me and a few other Windows users this is the way to go to make the b
 
 In essence this is like running `Ombi.exe` as if you were double clicking it and running it like a regular executable, except it's hidden from the task bar and can only be closed by the task manager.
 
-Let's git started.  ⬅ See what I did there?
-
 1. Open 'Scheduled Tasks' either search for it in start. Or simply Run... <kbd>WIN</kbd></kbd>+<kbd>R</kbd> `%windir%\system32\taskschd.msc`
 2. Click `Create task...` on the right hand side.
 3. Give the task a name. _Example:_ Ombi And a description if you want. (Not necessary)
