@@ -74,6 +74,8 @@ As an alternative to NSSM, you can use Task Scheduler to run `Ombi.exe` as if yo
 
 [How to WITH PICTURES!](https://imgur.com/a/oXEWW8z)
 
+***
+
 # Linux systems
 
 ### Apt repo (The easy way, only Debian based distros)
@@ -312,6 +314,8 @@ Generation complete.
 1. `sudo update-rc.d ombi defaults` (this tells the system when to start the service based on run-level)
 1. `sudo service ombi start` (this starts the service)
 1. to ensure service is running: `sudo service ombi status`
+
+***
 
 # MacOS
 
