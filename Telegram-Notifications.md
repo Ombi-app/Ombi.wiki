@@ -4,7 +4,7 @@ You need a bot for Telegram notifications, Visit Telegram create a bot [here](ht
 
 You also need a Chat ID from Telegram. You can get the Chat Id from [here](https://telegram.me/get_id_bot). This also supports Group Chat Id's.
 
-You can also add UserPreference to Telegram!
+* You can also add UserPreference to Telegram!
 
 In the User Management settings, Enter each users Telegram Username into the field.
 ![userpreference](https://i.imgur.com/hDdqcOg.png)
