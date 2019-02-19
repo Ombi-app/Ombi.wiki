@@ -9,7 +9,7 @@
 1. Extract the zip to your preferred directory. **DO NOT** place in the "Program Files" or "ProgramData" folders as the Ombi database will be locked.
 1. Run Ombi.exe
 
-### To Install as a Service
+### Install as a Service with NSSM
 
 1. Download the latest `windows.zip`  @ https://github.com/tidusjar/Ombi/releases/latest for stable or use 
   https://ci.appveyor.com/project/tidusjar/requestplex/branch/develop/artifacts for develop.
@@ -32,7 +32,7 @@ Be sure to adjust directories to your Ombi install location
 **Arguments:** `--host "http://*:PORTNUMBER"`  
 ![Ombi NSSM with Port](https://imgur.com/T8xEvv1.jpg)  
 
-**Run with Windows Task Scheduler**
+### Install as a Service with Windows Task Scheduler
 
 ~~Allows automatic updating on windows:~~ updater currently broken.
 
