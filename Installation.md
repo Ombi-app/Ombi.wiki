@@ -1,7 +1,7 @@
  * [Prerequisites](https://github.com/tidusjar/Ombi/wiki/Prerequisites)
  * **Default port is 5000**
 * [Windows](https://github.com/tidusjar/Ombi/wiki/Installation#windows)
-* [Linux](https://github.com/tidusjar/Ombi/wiki/Installation#linux)
+* [Linux](https://github.com/tidusjar/Ombi/wiki/Installation#linux-systems)
 * [MacOS](https://github.com/tidusjar/Ombi/wiki/Installation#macos)
 
 # Windows
