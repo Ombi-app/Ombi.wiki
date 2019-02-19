@@ -9,9 +9,14 @@
         * [upstart service (ubuntu pre 15.04)](https://github.com/tidusjar/Ombi/wiki/Installation#run-as-upstart-service-ubuntu-pre-1504)
 * [**MacOS**](https://github.com/tidusjar/Ombi/wiki/Installation#macos)
 
+***
+
 [Prerequisites](https://github.com/tidusjar/Ombi/wiki/Prerequisites)
 
 **Default port is 5000**
+
+***
+
 # Windows
 
 1. Download the latest `windows.zip`  @ https://github.com/tidusjar/Ombi/releases/latest for stable or use 
