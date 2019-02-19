@@ -1,8 +1,7 @@
 ###
-**Setting up initially:**
+**Discord Notifications:**
 
-Follow this guide:
-https://support.discordapp.com/hc/en-us/articles/228383668-Intro-to-Webhooks
+You must have a webhook set up for your chosen discord server or channel. [Follow this guide](https://support.discordapp.com/hc/en-us/articles/228383668-Intro-to-Webhooks)
 
 **Setting up mentions:**
 1. Set the users 'Notification Preferences' to the persons discord user ID. This can be found by right clicking their name and selecting "Copy ID". (Option is only visible while in Developer Mode - Can be enabled under Settings > Appearance.)
