@@ -7,12 +7,14 @@
     * [Vote Settings](https://github.com/tidusjar/Ombi/wiki/Vote-Settings)
 * Notification Settings
     * [Notification Template Variables](https://github.com/tidusjar/Ombi/wiki/Notification-Template-Variables)
+    * [Mobile] Ombi App available on Android and iOS.
     * [Newsletter](https://github.com/tidusjar/Ombi/wiki/Newsletter-Settings)
     * [Email Notifications](https://github.com/tidusjar/Ombi/wiki/Email-Notification-Settings)
     * [Pushbullet Notifications](https://github.com/tidusjar/Ombi/wiki/Pushbullet-Notification-Settings)
     * [Pushover Notifications](https://github.com/tidusjar/Ombi/wiki/Pushover-Notification-Settings)
     * [Slack Notifications](https://github.com/tidusjar/Ombi/wiki/Slack-Notification-Settings)
     * [Discord Notifications](https://github.com/tidusjar/Ombi/wiki/Discord-Notification-Settings)
+    * [Telegram]()
 * TV
     * [DogNzb Settings](https://github.com/tidusjar/Ombi/wiki/DogNzb-Settings)
 * System
