@@ -1,3 +1,5 @@
+# Installation Instructions
+
 * [**Windows**](https://github.com/tidusjar/Ombi/wiki/Installation#windows)
     * [NSSM Service](https://github.com/tidusjar/Ombi/wiki/Installation#install-as-a-service-with-nssm)
     * [Windows Task Scheduler Service](https://github.com/tidusjar/Ombi/wiki/Installation#install-as-a-service-with-windows-task-scheduler)
