@@ -5,7 +5,6 @@
     * [Windows Task Scheduler Service](https://github.com/tidusjar/Ombi/wiki/Installation#install-as-a-service-with-windows-task-scheduler)
 * [**Linux**](https://github.com/tidusjar/Ombi/wiki/Installation#linux-systems)
     * [Apt Repo](https://github.com/tidusjar/Ombi/wiki/Installation#apt-repo-the-easy-way-only-debian-based-distros)
-    * [Ubuntu - PlexGuide Installer](https://github.com/tidusjar/Ombi/wiki/Installation#ubuntu--automated-plexguide-installer)
     * [Manual Install (all distro's)](https://github.com/tidusjar/Ombi/wiki/Installation#manual-install-the-less-easy-way-all-distros)
         * [systemd service](https://github.com/tidusjar/Ombi/wiki/Installation#run-as-systemd-service-ubuntu-1504)
         * [upstart service (ubuntu pre 15.04)](https://github.com/tidusjar/Ombi/wiki/Installation#run-as-upstart-service-ubuntu-pre-1504)
