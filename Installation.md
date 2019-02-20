@@ -123,19 +123,8 @@ As an alternative to NSSM, you can use Task Scheduler to run `Ombi.exe` as if yo
 
  * If you ever want to switch branches, you can edit `/etc/apt/sources.list.d/ombi.list`. Replace stable with develop, or the other way around.
 
-### Ubuntu / Automated PlexGuide Installer ###
+### Ubuntu ###
 
-NOTE: PlexGuide Installs Docker on your Machine
-
-1. Install PlexGuide from [https://plexguide.com](https://plexguide.com) - [GITHUB](https://github.com/Admin9705/PlexGuide.com-The-Awesome-Plex-Server) on a Clean UB16/UB18 machine
-2. Select "Program Suite Installer"
-3. Type ombi or ombi4k
-4. Ombi will install in under 15 seconds
-5. Follow screen instructions on how to access (example ombi - ombi.domain.com, ipv4:3579, domain:3579)
-
-![](https://plexguide.com/news/wp-content/uploads/2018/08/Snip20180824_91.png)
-
-### Manual install (The less easy way, all distros)
 1. `mkdir /opt/Ombi`
 1. cd into that directory `cd /opt/Ombi`
 1. Download the latest `linux.tar.gz` @ https://github.com/tidusjar/Ombi/releases/latest for stable and use 
