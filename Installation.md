@@ -122,6 +122,9 @@ As an alternative to NSSM, you can use Task Scheduler to run `Ombi.exe` as if yo
 
  * If you ever want to switch branches, you can edit `/etc/apt/sources.list.d/ombi.list`. Replace stable with develop, or the other way around.
 
+### Fedora 29 ####
+Deps: compat-openssl10 libcurl-devel libunwind-devel openssl-devel
+
 ### Ubuntu ###
 
 1. `mkdir /opt/Ombi`
