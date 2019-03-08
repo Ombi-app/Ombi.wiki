@@ -8,6 +8,7 @@ Below are all the supported variables.
 | {Alias}     |  The Alias of the user (if no alias then it falls back to UserName) |
 | {UserPreference}     |  The value of the preference set on the User Management page for that notification agent |
 | {RequestedDate}      | The Date the media was requested       | 
+| {RequestId}      | Ombi's Internal ID for this request       | 
 | {Type} | The type of the request e.g. Movie, TvShow       |
 | {Title} | The title of the request e.g. Lion King       |
 | {Overview} |    Overview of the requested item    |
