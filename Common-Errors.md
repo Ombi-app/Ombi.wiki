@@ -6,10 +6,9 @@ In certain builds running an update from the web interface fails. In this instan
 * Ombi.db
 * OmbiExternal.db
 * OmbiSettings.db
-* Schedules.db
 4. Delete the contents of the Ombi directory.
 5. Extract the contents of the new version into your Ombi directory.
-6. Copy the 4 backed up db files back into your Ombi directory (Schedules is optional if you haven't adjusted them).
+6. Copy the 3 backed up db files back into your Ombi directory.
 7. Start Ombi again.
 
 ***
