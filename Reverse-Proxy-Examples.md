@@ -2,7 +2,7 @@
 > If your **Base URL** differs, replace all instances of **_/ombi_** with **_/YourBaseURL_**.  
 > If you're using a **subdomain** (ombi.example.com), replace all instances of **_/ombi_** with **_/_**, and remove the first _location_ block.
 
-**Nginx:**
+## **Nginx:**
 
     location /ombi/ {
         proxy_pass http://127.0.0.1:5000;
@@ -18,7 +18,7 @@
 
 ***
 
-**Apache:**
+## **Apache:**
 
         <Location /ombi>
         Allow from 0.0.0.0 
@@ -28,7 +28,7 @@
 
 ***
 
-**IIS:** 
+## **IIS:** 
 - _(Below rules DO WORK with OMBI v3 - Edited 22 APR 18 by @seanvree)_
 
 - _NOTE1:  Below rules assume you have a "virtual directoy" named "OMBI" under your default website in IIS.  That VD should target a physical directory that resides at c:\inetpub\wwwroot\ombi .  Within this directory you would place the below rules in a web.config file. There should be no other files in this directory. (This is/should NOT be your OMBI install directory)_
