@@ -72,3 +72,9 @@ This database contains the information we take from external providers e.g. Plex
 This database contains all of the settings that you have applied to Ombi e.g. Notification Preferences, SMTP Settings, Sonarr Settings, Plex Settings
 
 ***
+### Can I force requests to re-add to client systems?
+Some people make the mistake of letting users request content before they configure the client systems to receive the requests (Sonarr/Radarr/CouchPotato/SickRage/Lidarr etc).<br>
+Unfortunately, with the way Ombi handles passing requests along to the systems you configure, there is no way to force the software to 're-add' the requested item to the downloader/monitoring system.<br>
+This would cause the system to attempt to add duplicates in some cases. Your only option is to add the request to the relevant system manually. Ombi will match the two items and notify the user as it would normally moving forward.
+
+***
