@@ -60,6 +60,8 @@ The mapping goes just before the `</VirtualHost>` closing tag, regardless of the
     ProxyPass /ombi http://ip.of.ombi.host:5000/ombi
     ProxyPassReverse /ombi http://ip.of.ombi.host:5000/ombi
 
+Once all your changes are done, you'll need to run `service apache2 restart` to make the changes go live.
+
 ***
 
 ## **IIS:** 
