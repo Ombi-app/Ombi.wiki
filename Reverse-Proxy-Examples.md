@@ -25,12 +25,40 @@ Server type:<br>
 ***
 
 ## **Apache:**
+To run Apache with a reverse proxy setup, you'll need to activate certain modules.
+#### Ubuntu 18.04
+(assume all commands require sudo):<br>
+````bash
+apt-get install -y libapache2-mod-proxy-html libxml2-dev
+a2enmod proxy
+a2enmod proxy_http
+a2enmod proxy_ajp
+a2enmod rewrite
+a2enmod deflate
+a2enmod headers
+a2enmod proxy_balancer
+a2enmod proxy_connect
+a2enmod proxy_html
+````
+In your Virtualhost configuration file you'll need to add a few things.<br>
+_**Note:** VirtualHost configurations are usually under /etc/apache2/sites-enabled/_<br>
 
-        <Location /ombi>
-        Allow from 0.0.0.0 
-        ProxyPass "http://127.0.0.1:5000/ombi" connectiontimeout=5 timeout=30 keepalive=on 
-        ProxyPassReverse "http://127.0.0.1:5000/ombi" 
-        </Location>
+Just below the `DocumentRoot` entry:<br>
+`ProxyPreserveHost On`<br>
+
+You can then add the configuration for each item you wish to proxy.<br>
+There are two methods for doing this.<br>
+One is with a 'Location' section, the other is simply a direct mapping (the dirty way).<br>
+The mapping goes just before the `</VirtualHost>` closing tag, regardless of the method.
+##### Location:
+    <Location /ombi>
+    Allow from 0.0.0.0 
+    ProxyPass "http://ip.of.ombi.host:5000/ombi" connectiontimeout=5 timeout=30 keepalive=on 
+    ProxyPassReverse "http://ip.of.ombi.host:5000/ombi" 
+    </Location>
+##### Direct Mapping
+    ProxyPass /ombi http://ip.of.ombi.host:5000/ombi
+    ProxyPassReverse /ombi http://ip.of.ombi.host:5000/ombi
 
 ***
 
