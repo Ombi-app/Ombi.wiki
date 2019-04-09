@@ -1,1 +1,0 @@
-Information migrated to [Common Errors](https://github.com/tidusjar/Ombi/wiki/Common-Errors)
