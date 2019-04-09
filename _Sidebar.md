@@ -1,6 +1,6 @@
 [**Home**](https://github.com/tidusjar/Ombi/wiki)<br>
 [**FAQ**](https://github.com/tidusjar/Ombi/wiki/FAQ)<br>
-[**Installation**](https://github.com/tidusjar/Ombi/wiki/Installation)<br>
+[**Installation Guide**](https://github.com/tidusjar/Ombi/wiki/Installation)<br>
 [-Prerequisites](https://github.com/tidusjar/Ombi/wiki/Prerequisites)<br>
 [**Settings**](https://github.com/tidusjar/Ombi/wiki/Settings)<br>
 [-Authentication](https://github.com/tidusjar/Ombi/wiki/Authentication-Settings)<br> 
