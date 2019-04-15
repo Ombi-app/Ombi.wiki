@@ -9,6 +9,17 @@ Server type:<br>
 * [IIS](https://github.com/tidusjar/Ombi/wiki/Reverse-Proxy-Examples#iis)<br>
 
 ## **Nginx:**
+To use nginx as a reverse proxy requires no extra modules, but it does require configuring.<br>
+In the configuration for your nginx site (nginx.conf for the default site), you'll need to add a 'block' for catching ombi as a subpath.<br>
+It goes directly below the default location, which usually looks like this:<br>
+
+    location / {
+        root   html;
+        index  index.html index.htm;
+    }
+
+The block to add looks like this (some changes can be made depending on your setup, but generally this works).<br>
+Nginx is smart enough to match the "ombi" in your location to the "ombi" in your BaseURL.<br>
 
     location /ombi/ {
         proxy_pass http://127.0.0.1:5000;
