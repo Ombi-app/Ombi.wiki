@@ -19,7 +19,6 @@ To fix this you need to Edit your Library > Advanced > Agent = TheTVDB
 
 Refresh the metadata for that library and then once the Plex Sync job runs it should then pick up that the content now has TheTVDB Id's!
 
-
 ***
 
 ### How do I setup Ombi to enable mail notifications, using Office 365 or gmail?
@@ -70,6 +69,17 @@ This database contains the information we take from external providers e.g. Plex
 
 #### OmbiSettings.db
 This database contains all of the settings that you have applied to Ombi e.g. Notification Preferences, SMTP Settings, Sonarr Settings, Plex Settings
+
+***
+### How can I include Ombi logs in Logarr?
+Because Ombi adds the date into the name of the logfile, you can't hardcode to the latest log file - the link will be incorrect the next day.<br>
+Instead, we can use the php date() function and string concatenation (.) to build the path on the fly when we are in Logarr.<br>
+The logs are named in the format `log-yyyymmdd.txt` - so January 14, 2019 would be `log-20190114.txt`. php date(Ymd) gives us the date in that format, and we can concatenate it into our ombi log path in Logarr configs like so: <br>
+_(**Note**: change folder paths to match your own install directory of Ombi.)_<br>
+````
+"Ombi" => 'C:\Services\Ombi\Logs\log-' . date("Ymd") . '.txt',
+````
+_You can also use similar code for any software which hardcodes the date into the config. It's not uncommon._
 
 ***
 ### Can I force requests to re-add to client systems?
