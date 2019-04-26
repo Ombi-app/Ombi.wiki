@@ -4,7 +4,7 @@ Welcome to the Ombi wiki! Please note the wiki is maintained by TidusJar and the
 
 [FAQ](https://github.com/tidusjar/Ombi/wiki/FAQ)
 
-[App Setup](https://github.com/tidusjar/Ombi/wiki/App-Setup)
+[App Setup](https://github.com/tidusjar/Ombi/wiki/Mobile-App-Setup)
 
 [Common Errors](https://github.com/tidusjar/Ombi/wiki/Common-Errors)
 
@@ -18,8 +18,8 @@ Welcome to the Ombi wiki! Please note the wiki is maintained by TidusJar and the
 
 [Translations](https://github.com/tidusjar/Ombi/wiki/Translations)
 
-[Update Script for Systemd](https://github.com/tidusjar/Ombi/wiki/Update-Script-for-Systemd-(Ombi-v3))
+[Update Script for Systemd](https://github.com/tidusjar/Ombi/wiki/Update-Settings#use-script)
 
 [Reverse Proxy examples](https://github.com/tidusjar/Ombi/wiki/Reverse-Proxy-Examples)
 
-[Customize Login and Landing Page Backgrounds](https://github.com/tidusjar/Ombi/wiki/Customize-the-Landing-and-Login-background)
+[Customization](https://github.com/tidusjar/Ombi/wiki/Customization-Settings)
