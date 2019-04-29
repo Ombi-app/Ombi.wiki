@@ -5,7 +5,8 @@
     * [Landing Page Settings](https://github.com/tidusjar/Ombi/wiki/Landing-Page-Settings)
     * [User Importer Settings](https://github.com/tidusjar/Ombi/wiki/User-Importer-Settings)
     * [Vote Settings](https://github.com/tidusjar/Ombi/wiki/Vote-Settings)
-* Notification Settings
+* Notification Settings<br>
+_**Note:** Before any notifications will work properly you'll need to ensure you have configured your application URL under Settings -> Customization._
     * [Notification Template Variables](https://github.com/tidusjar/Ombi/wiki/Notification-Template-Variables)
     * [Mobile Ombi App (Android only)](https://github.com/tidusjar/Ombi/wiki/Mobile-App-Setup)
     * [Newsletter](https://github.com/tidusjar/Ombi/wiki/Newsletter-Settings)
