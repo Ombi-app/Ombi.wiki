@@ -12,6 +12,10 @@ You can see under the `externals` object there should be a `theTvDb` property. I
 You can request the `theTvDb` id to be added [here](https://www.tvmaze.com/threads/2677/edit-requests)
 
 ***
+### Notifications are not sending, but mass email works
+Before any notifications will work properly you'll need to ensure you have configured your application URL under Settings -> Customization. This is due to Ombi needing to know where to send users if they click the links held in notifications.
+
+***
 ### Ombi is not picking up TV shows and episodes as available
 So the main reason for this is that we require TVDB information and your TV library in Plex probably doesn't have this metadata information.
 To fix this you need to Edit your Library > Advanced > Agent = TheTVDB
