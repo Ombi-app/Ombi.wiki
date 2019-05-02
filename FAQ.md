@@ -1,5 +1,6 @@
-Here are some frequently asked questions! 
-If you feel like there should be something added please edit this page!
+# F(requently) A(sked) Q(uestions)! <br>
+If you feel like there should be something added please feel free to edit this page.<br>
+Alternatively, head on over to the `#General` channel on the Ombi Discord and suggest a question to be added.
 
 ***
 ### When searching for a TV Show, it appears and then disappears straight away! Or doesn't appear at all!
@@ -12,15 +13,19 @@ You can see under the `externals` object there should be a `theTvDb` property. I
 You can request the `theTvDb` id to be added [here](https://www.tvmaze.com/threads/2677/edit-requests)
 
 ***
-### Notifications are not sending, but mass email works
-Before any notifications will work properly you'll need to ensure you have configured your application URL under Settings -> Customization. This is due to Ombi needing to know where to send users if they click the links held in notifications.
-
-***
 ### Ombi is not picking up TV shows and episodes as available
 So the main reason for this is that we require TVDB information and your TV library in Plex probably doesn't have this metadata information.
 To fix this you need to Edit your Library > Advanced > Agent = TheTVDB
 
 Refresh the metadata for that library and then once the Plex Sync job runs it should then pick up that the content now has TheTVDB Id's!
+
+***
+### How can I synchronise users between Ombi and Tautulli?
+This is a little more involved than some people are comfortable with, as it's not officially supported.<br>
+If that doesn't worry you, and you're comfortable with running custom scripts and Python code, then you can check out the script created by DirtyCajunRice here [Ombi & Tautulli](https://github.com/tidusjar/Ombi/wiki/Ombi-&-Tautulli).
+***
+### Notifications are not sending, but mass email works
+Before any notifications will work properly you'll need to ensure you have configured your application URL under Settings -> Customization. This is due to Ombi needing to know where to send users if they click the links held in notifications.
 
 ***
 ### How do I setup Ombi to enable mail notifications, using Office 365 or gmail?
