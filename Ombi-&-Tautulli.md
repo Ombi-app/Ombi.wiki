@@ -5,7 +5,9 @@ At present there is no built-in support for this.
 However, one of the Discord users (thanks, DirtyCajunRice) wrote a python script to achieve this.<br>
 Enter the URLs and API keys for your Ombi and Tautulli instances, and save the file as `sync_aliases.py`.<br>
 Once that's done, enter a command prompt/terminal and run `python sync_aliases.py` to run the script and have it match entries.<br>
-If you'd like to make it happen on a schedule, then setting a scheduled task or cron job to run the python script will achieve this. A handy utility for managing this kind of thing is [Chronos](https://github.com/simse/chronos).
+_**Note:** This script requires the requests module to be installed. You can install this with `pip install requests`._<br>
+<br>
+If you'd like to make this sync happen on a schedule, then setting a scheduled task or cron job to run the python script will achieve this. A handy utility for managing this kind of thing is [Chronos](https://github.com/simse/chronos).
 
 ````python
 from requests import Session
