@@ -7,6 +7,7 @@ Server type:<br>
 * [Nginx](https://github.com/tidusjar/Ombi/wiki/Reverse-Proxy-Examples#nginx)<br>
 * [Apache](https://github.com/tidusjar/Ombi/wiki/Reverse-Proxy-Examples#apache)<br>
 * [IIS](https://github.com/tidusjar/Ombi/wiki/Reverse-Proxy-Examples#iis)<br>
+* [Caddy](https://github.com/tidusjar/Ombi/wiki/Reverse-Proxy-Examples#caddy)<br>
 
 ## **Nginx:**
 To use nginx as a reverse proxy requires no extra modules, but it does require configuring.<br>
@@ -150,7 +151,9 @@ Once all your changes are done, you'll need to run `service apache2 restart` to 
 
 ***
 
-**Caddy:**
+## **Caddy:**
+Caddy is a lightweight web server ideal for reverse proxy deployments.<br>
+You can find Caddy [here](https://caddyserver.com/), and their getting started guide [here](https://caddyserver.com/tutorial).
 
 ```   
 proxy /ombi 127.0.0.1:5000 {
