@@ -20,6 +20,7 @@ It goes directly below the default location, which usually looks like this:<br>
     }
 
 The block to add looks like this (some changes can be made depending on your setup, but generally this works).<br>
+Note that if the machine hosting your application is not the same as your web server, then you'll need to replace "127.0.0.1" with the IP of your Ombi host.<br>
 Nginx is smart enough to match the "ombi" in your location to the "ombi" in your BaseURL.<br>
 
     location /ombi/ {
