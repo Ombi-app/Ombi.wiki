@@ -154,7 +154,8 @@ Once all your changes are done, you'll need to run `service apache2 restart` to 
 
 ## **Caddy:**
 Caddy is a lightweight web server ideal for reverse proxy deployments.<br>
-You can find Caddy [here](https://caddyserver.com/), and their getting started guide [here](https://caddyserver.com/tutorial).
+You can find Caddy [here](https://caddyserver.com/), and their getting started guide [here](https://caddyserver.com/tutorial).<br>
+If you'd like a docker image with Let's Encrypt and Caddy already configured to play nicely, then one recommended by the community is [abiosoft/caddy](https://hub.docker.com/r/abiosoft/caddy/).
 
 ```   
 proxy /ombi 127.0.0.1:5000 {
