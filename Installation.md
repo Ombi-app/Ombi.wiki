@@ -20,6 +20,12 @@ Whatever combination of the supported systems you use is up to you - Sonarr, Rad
 
 **Default port is 5000**
 
+## Recommended install workflow
+1. Install Ombi for your preferred OS using the steps provided below.
+2. Configure your [install-specific settings](https://github.com/tidusjar/Ombi/wiki/Customization-Settings) like the application url you'll be using externally.
+3. Configure external access to Ombi. We recommend using SSL and a [reverse proxy](https://github.com/tidusjar/Ombi/wiki/Reverse-Proxy-Examples).
+4. Configure notification methods and system connections (Sonarr, Radarr, etc). <br>Ensure you have systems to handle approved requests _before_ you give users access to the system.
+5. [Import users](https://github.com/tidusjar/Ombi/wiki/User-Importer-Settings) and [assign permissions](https://github.com/tidusjar/Ombi/wiki/User-Roles-Explained).
 ***
 
 # Windows
