@@ -35,11 +35,13 @@ Refresh the metadata for that library and then once the Plex Sync job runs it sh
 ### I updated to Ubuntu 19.04 and now Ombi won't start!
 .Net Core is not yet supported officially on Ubuntu 19.04<br>
 Since the Ombi backend uses .Net Core, we will have to manually install the older version of libssl (from 18.10) in order to make Ombi run.<br>
+To confirm this is the fault, run `journalctl -u Ombi -b` and look for the line "`no usable version of libssl found`" - this will confirm that this is the fix.<br>
 We can do this using the following commands from a terminal:
 ````bash
 wget http://archive.ubuntu.com/ubuntu/pool/main/o/openssl1.0/libssl1.0.0_1.0.2n-1ubuntu6_amd64.deb
 sudo dpkg -i libssl1.0.0_1.0.2n-1ubuntu6_amd64.deb
 ````
+Start the Ombi service with `service Ombi start` and confirm that it's worked with `systemctl status ombi`.
 ***
 ### How can I synchronise users between Ombi and Tautulli?
 This is a little more involved than some people are comfortable with, as it's not officially supported.<br>
