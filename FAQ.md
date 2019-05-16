@@ -2,6 +2,18 @@
 If you feel like there should be something added please feel free to edit this page.<br>
 Alternatively, head on over to the `#General` channel on the Ombi Discord and suggest a question to be added.
 
+#### Contents
+* [Shows disappear during searching](https://github.com/tidusjar/Ombi/wiki/FAQ#when-searching-for-a-tv-show-it-appears-and-then-disappears-straight-away-or-doesnt-appear-at-all)
+* [Ombi not marking episodes as available](https://github.com/tidusjar/Ombi/wiki/FAQ#ombi-is-not-picking-up-tv-shows-and-episodes-as-available)
+* [No compatible libssl (Ubuntu 19.04 error)](https://github.com/tidusjar/Ombi/wiki/FAQ#i-updated-to-ubuntu-1904-and-now-ombi-wont-start)
+* [Sync Ombi & Tautulli Users](https://github.com/tidusjar/Ombi/wiki/FAQ#how-can-i-synchronise-users-between-ombi-and-tautulli)
+* [Mass email works, notifications don't](https://github.com/tidusjar/Ombi/wiki/FAQ#notifications-are-not-sending-but-mass-email-works)
+ [Link Ombi to Plex Cloud](https://github.com/tidusjar/Ombi/wiki/FAQ#how-to-configure-ombi-to-talk-to-plex-cloud)
+* [Request notifications not being received](https://github.com/tidusjar/Ombi/wiki/FAQ#notifications-for-requests-not-being-received)
+* [Language is not defaulting properly in Chrome](https://github.com/tidusjar/Ombi/wiki/FAQ#ombi-does-not-default-to-english-or-my-preferred-language)
+* [Ombi Databases](https://github.com/tidusjar/Ombi/wiki/FAQ#what-are-the-dbs-for)
+* [Adding Ombi to Logarr](https://github.com/tidusjar/Ombi/wiki/FAQ#how-can-i-include-ombi-logs-in-logarr)
+* [Set all requests to 'unapproved'](https://github.com/tidusjar/Ombi/wiki/FAQ#can-i-force-requests-to-re-add-to-client-systems)
 ***
 ### When searching for a TV Show, it appears and then disappears straight away! Or doesn't appear at all!
 
@@ -20,16 +32,22 @@ To fix this you need to Edit your Library > Advanced > Agent = TheTVDB
 Refresh the metadata for that library and then once the Plex Sync job runs it should then pick up that the content now has TheTVDB Id's!
 
 ***
+### I updated to Ubuntu 19.04 and now Ombi won't start!
+.Net Core is not yet supported officially on Ubuntu 19.04<br>
+Since the Ombi backend uses .Net Core, we will have to manually install the older version of libssl (from 18.10) in order to make Ombi run.<br>
+We can do this using the following commands from a terminal:
+````bash
+wget http://archive.ubuntu.com/ubuntu/pool/main/o/openssl1.0/libssl1.0.0_1.0.2n-1ubuntu6_amd64.deb
+sudo dpkg -i libssl1.0.0_1.0.2n-1ubuntu6_amd64.deb
+````
+***
 ### How can I synchronise users between Ombi and Tautulli?
 This is a little more involved than some people are comfortable with, as it's not officially supported.<br>
-If that doesn't worry you, and you're comfortable with running custom scripts and Python code, then you can check out the script created by DirtyCajunRice here [Ombi & Tautulli](https://github.com/tidusjar/Ombi/wiki/Ombi-&-Tautulli).
+If that doesn't worry you, and you're comfortable with running custom scripts and Python code, then you can check out the script created by DirtyCajunRice [here](https://github.com/tidusjar/Ombi/wiki/Ombi-&-Tautulli).
 ***
 ### Notifications are not sending, but mass email works
 Before any notifications will work properly you'll need to ensure you have configured your application URL under Settings -> Customization. This is due to Ombi needing to know where to send users if they click the links held in notifications.
 
-***
-### How do I setup Ombi to enable mail notifications, using Office 365 or gmail?
-See the wiki page on [Email Notifications](https://github.com/tidusjar/Ombi/wiki/Email-Notification-Settings#setting-up-email-notifications)
 ***
 ### How to configure Ombi to talk to Plex Cloud:
 1. Go to https://plex.tv/users/cpms and at the bottom is your plex url. It will be https://something.ric.plex.services
