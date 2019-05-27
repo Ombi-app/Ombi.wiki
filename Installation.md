@@ -9,7 +9,7 @@ Whatever combination of the supported systems you use is up to you - Sonarr, Rad
     * [Allowing Ombi through your firewall](https://github.com/tidusjar/Ombi/wiki/Installation#windows-firewall)
 * [**Linux**](https://github.com/tidusjar/Ombi/wiki/Installation#linux-systems)
     * [Apt Repo](https://github.com/tidusjar/Ombi/wiki/Installation#apt-repo-the-easy-way-only-debian-based-distros)
-    * [Manual Install (all distro's)](https://github.com/tidusjar/Ombi/wiki/Installation#manual-install-the-less-easy-way-all-distros)
+    * [Manual Install (all distro's)](https://github.com/tidusjar/Ombi/wiki/Installation#linux-systems)
         * [systemd service](https://github.com/tidusjar/Ombi/wiki/Installation#run-as-systemd-service-ubuntu-1504)
         * [upstart service (ubuntu pre 15.04)](https://github.com/tidusjar/Ombi/wiki/Installation#run-as-upstart-service-ubuntu-pre-1504)
 * [**MacOS**](https://github.com/tidusjar/Ombi/wiki/Installation#macos)
