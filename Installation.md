@@ -339,6 +339,8 @@ Generation complete.
 1. Set working directory to where you extracted
 1. Run Ombi `./Ombi`
 
+***
+
 # Docker
 The Ombi team do not currently maintain any Docker containers directly.<br>
 However, there are a number of them available, maintained by various members of the community.<br>
