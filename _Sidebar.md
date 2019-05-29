@@ -2,6 +2,7 @@
 [**FAQ**](https://github.com/tidusjar/Ombi/wiki/FAQ)<br>
 [-Syncing Tautulli/Ombi users](https://github.com/tidusjar/Ombi/wiki/Ombi-&-Tautulli)<br>
 [**Installation Guide**](https://github.com/tidusjar/Ombi/wiki/Installation)<br>
+[-Things to consider with Docker](https://github.com/tidusjar/Ombi/wiki/Docker-Containers)<br>
 [-Prerequisites](https://github.com/tidusjar/Ombi/wiki/Prerequisites)<br>
 [**Settings**](https://github.com/tidusjar/Ombi/wiki/Settings)<br>
 [-Authentication](https://github.com/tidusjar/Ombi/wiki/Authentication-Settings)<br> 
