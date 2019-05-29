@@ -1,0 +1,4 @@
+
+Think of docker as a separate network entirely. Your host (in this case, the NAS) is the router for that network. Each container (in this case, Ombi) is a separate address on that network. By default, they can all talk to one another - they're all in the same network, so of course they can.
+To let things on the same network as the host (the actual network, rather than the virtual one that the NAS holds between the hostand the container), we forward ports from the host to the container.
+Local port is the port that the NAS is listening on in the actual network. It then passes that through to the container port, in the virtual network. This is how they're able to co-exist without needing an IP per container.
