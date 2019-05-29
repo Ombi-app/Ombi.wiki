@@ -14,6 +14,7 @@ Alternatively, head on over to the `#General` channel on the Ombi Discord and su
 * [Ombi Databases](https://github.com/tidusjar/Ombi/wiki/FAQ#what-are-the-dbs-for)
 * [Adding Ombi to Logarr](https://github.com/tidusjar/Ombi/wiki/FAQ#how-can-i-include-ombi-logs-in-logarr)
 * [Set all requests to 'unapproved'](https://github.com/tidusjar/Ombi/wiki/FAQ#can-i-force-requests-to-re-add-to-client-systems)
+* [Ombi and Sonarr containers aren't talking to each other](https://github.com/tidusjar/Ombi/wiki/FAQ#docker-issues)
 ***
 ### When searching for a TV Show, it appears and then disappears straight away! Or doesn't appear at all!
 
@@ -71,6 +72,9 @@ Ombi sets whatever is the first language your browser presents, you can run the 
 To get Ombi to display the language you want, make that language appear as the first entry in the above command.
 
 You can do this by going to the language settings in Chrome `(chrome://settings/languages)` > click the down arrow next to Language > click the 3 ellipsis by the language you want to set as default > click move to the top. Please set Chrome to use this as display language as well. 
+
+***
+### Docker Considerations
 
 ***
 ### What are the DB's for?
