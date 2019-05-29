@@ -13,6 +13,7 @@ Whatever combination of the supported systems you use is up to you - Sonarr, Rad
         * [systemd service](https://github.com/tidusjar/Ombi/wiki/Installation#run-as-systemd-service-ubuntu-1504)
         * [upstart service (ubuntu pre 15.04)](https://github.com/tidusjar/Ombi/wiki/Installation#run-as-upstart-service-ubuntu-pre-1504)
 * [**MacOS**](https://github.com/tidusjar/Ombi/wiki/Installation#macos)
+* [**Docker**](https://github.com/tidusjar/Ombi/wiki/Installation#docker)
 
 ***
 
@@ -337,3 +338,10 @@ Generation complete.
 1. Open Terminal
 1. Set working directory to where you extracted
 1. Run Ombi `./Ombi`
+
+# Docker
+The Ombi team do not currently maintain any Docker containers directly.<br>
+However, there are a number of them available, maintained by various members of the community.<br>
+linuxserver.io update their image the most up-to-date, and they have pretty comprehensive instructions for installation. See the page for their image [here](https://hub.docker.com/r/linuxserver/ombi/).<br>
+
+If you are considering running Ombi in a container, and are unfamiliar with how Docker works, please see [Things to consider with Docker](https://github.com/tidusjar/Ombi/wiki/Docker-Containers) to (hopefully) help clear up some things with how networking and access works with a Docker system.
