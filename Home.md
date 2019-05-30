@@ -23,3 +23,5 @@ Welcome to the Ombi wiki! Please note the wiki is maintained by TidusJar and the
 [Reverse Proxy examples](https://github.com/tidusjar/Ombi/wiki/Reverse-Proxy-Examples)
 
 [Customization](https://github.com/tidusjar/Ombi/wiki/Customization-Settings)
+
+[Building from Source](https://github.com/tidusjar/Ombi/wiki/Building-V4)
