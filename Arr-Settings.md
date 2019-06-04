@@ -4,9 +4,6 @@ Under Settings -> Movies / TV / Music, you'll find the configuration sections fo
 * Lidarr
 
 Each one does a different thing, but they're all based on the same codebase - so their configurations are similar.<br>
-Fill in each field with connection info for *__your__* instance of each service (if you have it running).<br>
-If you don't use a particular service, don't tick the 'enable' field. Simple.<br>
-
 As an example address, assume we use a service behind a reverse proxy, with each service being accessible at the following addresses:<br>
 Sonarr: `https://app.example.com/sonarr`<br>
 Lidarr: `https://app.example.com/lidarr`<br>
