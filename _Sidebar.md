@@ -7,7 +7,8 @@
 [**Settings**](https://github.com/tidusjar/Ombi/wiki/Settings)<br>
 [-Authentication](https://github.com/tidusjar/Ombi/wiki/Authentication-Settings)<br> 
 [-Customization](https://github.com/tidusjar/Ombi/wiki/Customization-Settings)<br> 
-[-DogNzb](https://github.com/tidusjar/Ombi/wiki/DogNzb-Settings)<br> 
+[-DogNzb](https://github.com/tidusjar/Ombi/wiki/DogNzb-Settings)<br>
+[-All the *Arrs (Sonarr etc)](https://github.com/tidusjar/Ombi/wiki/Arr-Settings)<br>
 [-Issues](https://github.com/tidusjar/Ombi/wiki/Issue-Settings)<br> 
 [-Jobs/Schedules](https://github.com/tidusjar/Ombi/wiki/Job-Settings)<br> 
 [-Landing Page](https://github.com/tidusjar/Ombi/wiki/Landing-Page-Settings)<br> 
