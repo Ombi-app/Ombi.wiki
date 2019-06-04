@@ -9,8 +9,8 @@
     * [DogNzb Settings](https://github.com/tidusjar/Ombi/wiki/DogNzb-Settings)* Notification Settings<br>
 * TV / Movie / Music
     * [All the *Arrs (Sonarr etc)](https://github.com/tidusjar/Ombi/wiki/Arr-Settings)
+    * [Notification Template Variables](https://github.com/tidusjar/Ombi/wiki/Notification-Template-Variables)<br>
 _**Note:** Before any notifications will work properly you'll need to ensure you have configured your application URL under Settings -> Customization._
-    * [Notification Template Variables](https://github.com/tidusjar/Ombi/wiki/Notification-Template-Variables)
     * [Mobile Ombi App (Android only)](https://github.com/tidusjar/Ombi/wiki/Mobile-App-Setup)
     * [Newsletter](https://github.com/tidusjar/Ombi/wiki/Newsletter-Settings)
     * [Email Notifications](https://github.com/tidusjar/Ombi/wiki/Email-Notification-Settings)
