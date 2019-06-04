@@ -1,3 +1,8 @@
+Please stop asking for an iOS app.<br>
+We had one. Apple removed it.<br>
+We appealed/argued it, and Apple stood by their decision to not allow it in the App Store.<br>
+Users are more than welcome to create their own apps, however future versions of Ombi are being written to look beautiful in mobile browsers regardless - rendering lack of app almost moot.<br>
+
 # Setup
 
 ### Application URL
