@@ -5,7 +5,10 @@
     * [Landing Page Settings](https://github.com/tidusjar/Ombi/wiki/Landing-Page-Settings)
     * [User Importer Settings](https://github.com/tidusjar/Ombi/wiki/User-Importer-Settings)
     * [Vote Settings](https://github.com/tidusjar/Ombi/wiki/Vote-Settings)
-* Notification Settings<br>
+* TV
+    * [DogNzb Settings](https://github.com/tidusjar/Ombi/wiki/DogNzb-Settings)* Notification Settings<br>
+* TV / Movie / Music
+    * [All the *Arrs (Sonarr etc)](https://github.com/tidusjar/Ombi/wiki/Arr-Settings)
 _**Note:** Before any notifications will work properly you'll need to ensure you have configured your application URL under Settings -> Customization._
     * [Notification Template Variables](https://github.com/tidusjar/Ombi/wiki/Notification-Template-Variables)
     * [Mobile Ombi App (Android only)](https://github.com/tidusjar/Ombi/wiki/Mobile-App-Setup)
@@ -16,8 +19,6 @@ _**Note:** Before any notifications will work properly you'll need to ensure you
     * [Slack Notifications](https://github.com/tidusjar/Ombi/wiki/Slack-Notification-Settings)
     * [Discord Notifications](https://github.com/tidusjar/Ombi/wiki/Discord-Notification-Settings)
     * [Telegram](https://github.com/tidusjar/Ombi/wiki/Telegram-Notifications)
-* TV
-    * [DogNzb Settings](https://github.com/tidusjar/Ombi/wiki/DogNzb-Settings)
 * System
     * [Update](https://github.com/tidusjar/Ombi/wiki/Update-Settings)
     * [Jobs](https://github.com/tidusjar/Ombi/wiki/Job-Settings)
