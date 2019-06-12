@@ -21,4 +21,6 @@ Here is an explanation of what the roles mean and what permissions they give
 * Auto Approve Music
     > Users music requests will be automatically approved and sent to Lidarr.
 * Manage Own Requests
-    > 
+    > This will allow the user to Delete requests (should be used in conjunction with the Hide Requests from other users).
+* Custom Page
+    > This allows the user to **edit** the custom page (if enabled)
