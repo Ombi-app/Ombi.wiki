@@ -19,6 +19,7 @@
 [-User Import](https://github.com/tidusjar/Ombi/wiki/User-Importer-Settings)<br> 
 [-Voting](https://github.com/tidusjar/Ombi/wiki/Vote-Settings)<br> 
 **Notifications**<br> 
+[-Roles & Notifications](https://github.com/tidusjar/Ombi/wiki/Roles-and-Notifications)<br> 
 [-Discord](https://github.com/tidusjar/Ombi/wiki/Discord-Notification-Settings)<br> 
 [-Email](https://github.com/tidusjar/Ombi/wiki/Email-Notification-Settings)<br> 
 [-Mass Email](https://github.com/tidusjar/Ombi/wiki/Mass-Email)<br> 
