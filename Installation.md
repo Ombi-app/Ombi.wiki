@@ -38,6 +38,7 @@ Whatever combination of the supported systems you use is up to you - Sonarr, Rad
 1. Run Ombi.exe
 
 ### Install as a Service with NSSM
+(This is the preferred method on Windows)
 
 1. Download the latest `windows.zip`  @ https://github.com/tidusjar/Ombi/releases/latest for stable or use 
   https://ci.appveyor.com/project/tidusjar/requestplex/branch/develop/artifacts for develop.
