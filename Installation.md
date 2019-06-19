@@ -334,11 +334,13 @@ Generation complete.
 
 # MacOS
 
-1. Download the latest `osx.zip`
-1. Extract to a directory
-1. Open Terminal
-1. Set working directory to where you extracted
-1. Run Ombi `./Ombi`
+1. Download the latest MacOS release `osx.tar.gz`
+1. Extract to desired location
+1. Rename the extracted folder `ombi`
+1. Launch Terminal
+1. `cd` to the path of the folder (`cd /Users/“username”/Downloads/ombi`)
+1. Type `./Ombi`. Process will load. 
+1. Ombi should now be reachable at localhost:5000
 
 ***
 
