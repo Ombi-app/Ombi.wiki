@@ -79,3 +79,12 @@ Taken from https://github.com/tidusjar/Ombi/issues/1783#issuecomment-351498238
 `to: deb [arch=amd64] http://repo.ombi.turd.me/stable/ jessie main`
 
 ***
+### Mobile Notifications Not Working (PiHole/Adguard Users Mostly)
+
+When testing mobile notifications you get an error similar to 
+
+`There was an error when sending the Mobile message. Please check your settings`.
+
+Ombi uses OneSignal to send notifications but OneSignal's domain is part of some of the PiHole/Adguard blocklists. 
+
+Check your PiHole/Adguard immediately after hitting the "Test Notification" button and if you see "onesignal.com" being blocked, whitelist it and try again.
