@@ -4,14 +4,15 @@
 <br>
 
 Server type:<br>
-* [Nginx](https://github.com/tidusjar/Ombi/wiki/Reverse-Proxy-Examples#nginx)<br>
-* [Apache](https://github.com/tidusjar/Ombi/wiki/Reverse-Proxy-Examples#apache)<br>
-* [IIS](https://github.com/tidusjar/Ombi/wiki/Reverse-Proxy-Examples#iis)<br>
-* [Caddy](https://github.com/tidusjar/Ombi/wiki/Reverse-Proxy-Examples#caddy)<br>
+* [Nginx](https://github.com/tidusjar/Ombi/wiki/Reverse-Proxy-Examples#nginx)
+  * [Nginx with subdomain](https://github.com/tidusjar/Ombi/wiki/Reverse-Proxy-Examples#nginx-with-subdomain)
+* [Apache](https://github.com/tidusjar/Ombi/wiki/Reverse-Proxy-Examples#apache)
+* [IIS](https://github.com/tidusjar/Ombi/wiki/Reverse-Proxy-Examples#iis)
+* [Caddy](https://github.com/tidusjar/Ombi/wiki/Reverse-Proxy-Examples#caddy)
 
 ## **Nginx:**
 To use nginx as a reverse proxy requires no extra modules, but it does require configuring.<br>
-In the configuration for your nginx site (nginx.conf for the default site), you'll need to add a 'block' for catching ombi as a subpath.<br>
+In the configuration for your nginx site (nginx.conf for the default site), you'll need to add a 'block' for catching ombi as a subpath. If you wish to use a subdomain, there is an [example further down](https://github.com/tidusjar/Ombi/wiki/Reverse-Proxy-Examples#nginx-with-subdomain).<br>
 It goes directly below the default location, which usually looks like this:<br>
 
     location / {
@@ -34,6 +35,31 @@ Nginx is smart enough to match the "ombi" in your location to the "ombi" in your
         proxy_read_timeout  90;
         proxy_redirect http://127.0.0.1:5000 https://$host;
     }
+
+### nginx with Subdomain
+If you wish to use ombi.example.com rather than example.com/ombi, then you need to create a site per service.<br>
+You will also need to ensure that ombi is not configured to use a BaseURL. <br>
+Each site has a separate config file in the sites-available directory. By default, this is `/etc/nginx/sites-available`.<br>
+We're going to use the site name as the file name, so in this case we need to put the following into <br>`/etc/nginx/sites-available/ombi.example.com.conf`<br>
+Note that this example does not enable SSL or generate a certificate, but that can be done afterwards using a tool like Certbot. Certbot will add the `listen 443`, generate, and apply the certificates using LetsEncrypt.<br>
+Of course, replace 127.0.0.1:5000 with whatever IP and port combination you are using for Ombi.<br>
+Ensure your Application Url (in Ombi) matches the `server_name` field.
+
+````conf
+server {
+  listen 80;
+  listen [::]:80;
+
+  server_name ombi.example.com;
+
+  location / {
+      proxy_pass http://127.0.0.1:5000/;
+  }
+}
+````
+Once the config file has been created (_and saved_), we need to enable the site. This is done by symlinking the config file into the sites-enabled directory. The below command will achieve this (obviously, replace the `ombi.example.com` sections with whatever names you used for your setup.<br>
+`ln -s /etc/nginx/sites-available/ombi.example.com.conf /etc/nginx/sites-enabled/ombi.example.com.conf`<br>
+We then restart nginx to load the new config file with `service nginx restart`, at which point your system will be listening on http://ombi.example.com for traffic (after you set up certbot, it will change to https://ombi.example.com).
 
 ***
 
