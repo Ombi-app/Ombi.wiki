@@ -58,11 +58,15 @@ server {
 }
 ````
 Once the config file has been created (_and saved_), we need to enable the site. This is done by symlinking the config file into the sites-enabled directory. The below commands will achieve this (obviously, replace the `ombi.example.com` sections with whatever names you used for your setup.<br>
-Linux:<br>
+__Linux:__<br>
 `ln -s /etc/nginx/sites-available/ombi.example.com.conf /etc/nginx/sites-enabled/ombi.example.com.conf`<br>
-Windows:<br>
-`mklink C:\nginx\conf\sites-available\ombi.example.com.conf C:\nginx\conf\sites-enabled\ombi.example.com.conf`<br>
-We then restart nginx to load the new config file with `service nginx restart`, at which point your system will be listening on http://ombi.example.com for traffic (after you set up certbot, it will change to https://ombi.example.com).
+__Windows:__<br>
+`mklink C:\nginx\conf\sites-enabled\ombi.example.com.conf C:\nginx\conf\sites-available\ombi.example.com.conf`<br>
+We then restart nginx to load the new config file, at which point your system will be listening on http://ombi.example.com for traffic (after you set up certbot, it will change to https://ombi.example.com).<br>
+__Linux:__<br>
+`service nginx restart`<br>
+__Windows:__<br>
+`nginx -s reload`<br>
 
 ***
 
