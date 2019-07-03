@@ -334,7 +334,7 @@ Generation complete.
 
 # MacOS
 
-1. Download the latest MacOS release `osx.tar.gz`
+1. Download the latest MacOS [release](https://github.com/tidusjar/Ombi/releases) `osx.tar.gz`
 1. Extract to desired location
 1. Rename the extracted folder `ombi`
 1. Launch Terminal
