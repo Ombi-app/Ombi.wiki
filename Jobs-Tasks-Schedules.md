@@ -3,8 +3,8 @@ Check [Cronmaker](http://www.cronmaker.com/) should be able to assist you in cre
 
 ### Job Descriptions
 |**Jobs**|**Default Expression**|**CRON Definition**|**Description**|
-|--------------------------|--------------------------|-------------------------------|-----------------|
-| Sonarr Sync              | `0 10 0/1 1/1 * ? *`     | Every hour on the 10th minute |   Pulls in all of the monitored episodes, seasons and series into Ombi, so Ombi can have a quick lookup              |Pulls in all of the monitored episodes, seasons and series into Ombi, so Ombi can have a quick lookup
+|--------------------------|--------------------------|-------------------------------|-------------------------------|
+|Sonarr Sync              | `0 10 0/1 1/1 * ? *`     | Every hour on the 10th minute |   Pulls in all of the monitored episodes, seasons and series into Ombi, so Ombi can have a quick lookup              |Pulls in all of the monitored episodes, seasons and series into Ombi, so Ombi can have a quick lookup
 | SickRage Sync            | `0 35 0/1 1/1 * ? *`     | Every hour on the 35th minute |  Pulls in all of the monitored episodes, seasons and series into Ombi, so Ombi can have a quick lookup               |
 | Radarr Sync              | `0 15 0/1 1/1 * ? *`     | Every hour on the 15th minute |  Pulls in all of the monitored Movies into Ombi, so Ombi can have a quick lookup               |
 | Lidarr Sync              | `0 40 0/1 1/1 * ? *`     | Every hour on the 40th minute |    Pulls in all of the monitored Albums and Artists into Ombi, so Ombi can have a quick lookup             |
