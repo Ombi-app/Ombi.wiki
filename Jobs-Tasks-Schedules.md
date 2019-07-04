@@ -17,5 +17,5 @@ Check [Cronmaker](http://www.cronmaker.com/) should be able to assist you in cre
 | User Importer            | `0 0 0 1/1 * ? *`        | Every 1 day at 00:00          |   Imports the users from Plex/Emby so they can log into Ombi              |
 | Refresh Metadata         | `0 0 12 1/3 * ? *`       | Every 3 days at 12:00         |     Tries to find any missing metadata we might have for our cached data e.g. ImdbId            |
 | Newsletter               | `0 0 12 ? * 6 *`         | Every 7 days at 12:00         |     Sends out the newsletter if enabled            |
-| Issue Purge/Delete       | `0 0 0 1/1 * ? *`        | Every 1 day at 12:00          |   Deleted issues after the specified time setup in the Issue settings              |
+| Issue Purge/Delete       | `0 0 0 1/1 * ? *`        | Every 1 day at 00:00          |   Deleted issues after the specified time setup in the Issue settings              |
 | Media Data Refresh       | `0 0 12 1/5 * ? *`       | Every 5 days at 12:00         |     Deletes all the content we have previously cached with Plex/Emby and then re-caches that data            |
