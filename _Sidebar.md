@@ -10,7 +10,7 @@
 [-Customization](https://github.com/tidusjar/Ombi/wiki/Customization-Settings)<br> 
 [-DogNzb](https://github.com/tidusjar/Ombi/wiki/DogNzb-Settings)<br>
 [-Issues](https://github.com/tidusjar/Ombi/wiki/Issue-Settings)<br> 
-[-Jobs/Schedules](https://github.com/tidusjar/Ombi/wiki/Job-Settings)<br> 
+[-Jobs/Tasks/Schedules](https://github.com/tidusjar/Ombi/wiki/Job-Settings)<br> 
 [-Landing Page](https://github.com/tidusjar/Ombi/wiki/Landing-Page-Settings)<br> 
 [-Mobile App](https://github.com/tidusjar/Ombi/wiki/Mobile-App-Setup)<br> 
 [-Newsletter](https://github.com/tidusjar/Ombi/wiki/Newsletter-Settings)<br> 
