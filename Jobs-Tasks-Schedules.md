@@ -2,7 +2,7 @@ All of the jobs are using CRON expressions.
 Check [Cronmaker](http://www.cronmaker.com/) should be able to assist you in creating the expression or translate the current ones.  
 
 ### Job Descriptions
-| **Jobs**                 | **Default Expression**   | **CRON Definition**                | **Description** |
+|**Jobs**|**Default Expression**|**CRON Definition**|**Description**|
 |--------------------------|--------------------------|-------------------------------|-----------------|
 | Sonarr Sync              | `0 10 0/1 1/1 * ? *`     | Every hour on the 10th minute |   Pulls in all of the monitored episodes, seasons and series into Ombi, so Ombi can have a quick lookup              |Pulls in all of the monitored episodes, seasons and series into Ombi, so Ombi can have a quick lookup
 | SickRage Sync            | `0 35 0/1 1/1 * ? *`     | Every hour on the 35th minute |  Pulls in all of the monitored episodes, seasons and series into Ombi, so Ombi can have a quick lookup               |
