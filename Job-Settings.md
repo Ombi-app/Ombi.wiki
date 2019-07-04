@@ -12,7 +12,7 @@ Check [Cronmaker](http://www.cronmaker.com/) should be able to assist you in cre
 | Automatic Update         | `0 0 0/6 1/1 * ? *`      | Every 6 hours                 |    Automatically updates             |
 | Retry Failed Requests    | `0 0 6 1/1 * ? *`        | Every 1 day at 06:00          |     Retries any requests that failed to send to the DVR application            |
 | Plex Sync                | `0 0 2 1/1 * ? *`        | Every 1 day at 02:00          |      Goes through Plex and Ombi keeps a local copy of what Plex has           |
-| Plex Recently Added Sync | `INSERT DEFAULT VAULUES` |                               |       Goes through the recently added items in Plex and Ombi keeps a local copy of what Plex has           |
+| Plex Recently Added Sync | `0 0/30 * 1/1 * ? *` | Every 30 minutes                              |       Goes through the recently added items in Plex and Ombi keeps a local copy of what Plex has           |
 | Emby Sync                | `0 5 0/1 1/1 * ? *`      | Every hour on the 5th minute  |   Goes through Emby and Ombi keeps a local copy of what Emby has              |
 | User Importer            | `0 0 0 1/1 * ? *`        | Every 1 day at 00:00          |   Imports the users from Plex/Emby so they can log into Ombi              |
 | Refresh Metadata         | `0 0 12 1/3 * ? *`       | Every 3 days at 12:00         |     Tries to find any missing metadata we might have for our cached data e.g. ImdbId            |
