@@ -21,4 +21,4 @@ _**Note:** Before any notifications will work properly you'll need to ensure you
     * [Telegram](https://github.com/tidusjar/Ombi/wiki/Telegram-Notifications)
 * System
     * [Update](https://github.com/tidusjar/Ombi/wiki/Update-Settings)
-    * [Jobs](https://github.com/tidusjar/Ombi/wiki/Job-Settings)
+    * [Jobs](https://github.com/tidusjar/Ombi/wiki/Jobs-Tasks-Schedules)
