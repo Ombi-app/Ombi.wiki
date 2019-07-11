@@ -95,7 +95,9 @@ Just below the `DocumentRoot` entry:<br>
 You can then add the configuration for each item you wish to proxy.<br>
 There are two methods for doing this.<br>
 One is with a 'Location' section, the other is simply a direct mapping (the dirty way).<br>
-The mapping goes just before the `</VirtualHost>` closing tag, regardless of the method.
+The mapping goes just before the `</VirtualHost>` closing tag, regardless of the method.<br>
+If you want to run ombi.example.com instead of site.example.com/ombi, then replace `/ombi` with `/` and drop the `/ombi` from the end of the internal addresses, as well as removing the BaseURL from Ombi itself.
+
 ##### Location:
     <Location /ombi>
     Allow from 0.0.0.0 
