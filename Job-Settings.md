@@ -8,7 +8,7 @@
 | Automatic Update | `0 0 0/6 1/1 * ? *` | Every 6 hours |  |
 | Retry Failed Requests | `0 0 6 1/1 * ? *` | Every 1 day at 06:00 |  |
 | Plex Sync | `0 0 2 1/1 * ? *` | Every 1 day at 02:00 |  |
-| Plex Recently Added Sync | `INSERT DEFAULT VAULUES` |  |  |
+| Plex Recently Added Sync | `0 0/30 * 1/1 * ? *` | Every 30 minutes |  |
 | Emby Sync | `0 5 0/1 1/1 * ? *` | Every hour on the 5th minute |  |
 | User Importer | `0 0 0 1/1 * ? *` | Every 1 day at 00:00 |  |
 | Refresh Metadata | `0 0 12 1/3 * ? *` | Every 3 days at 12:00 |  |
