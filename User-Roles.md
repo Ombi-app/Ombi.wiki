@@ -1,4 +1,4 @@
-Here is an explanation of what the roles mean and what permissions they give.
+Here is an explanation of what the roles mean and what permissions they give.  
 **Changing user roles requires them to log out and in again before they are applied.** 
 
 * Admin
