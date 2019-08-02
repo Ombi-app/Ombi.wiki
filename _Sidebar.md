@@ -37,4 +37,4 @@
 [-Reverse Proxying](https://github.com/tidusjar/Ombi/wiki/Reverse-Proxy-Examples)<br> 
 [-Startup Parameters](https://github.com/tidusjar/Ombi/wiki/Startup-Parameters)<br> 
 [-Translations](https://github.com/tidusjar/Ombi/wiki/Translations)<br> 
-[-User Roles](https://github.com/tidusjar/Ombi/wiki/User-Roles-Explained)
+[-User Roles](https://github.com/tidusjar/Ombi/wiki/User-Roles)
