@@ -24,6 +24,8 @@ Once you enable this setting, just refresh the page and you will see the new opt
 **Note:** You must add the _Edit Custom Page_ Role to your user account before you are able to edit the Custom Page.
 This can be done via the `User Management` page.   
 
+**Disclaimer**: The _Custom Page_ is public and can be accessed without authorization, there are plans to add an authorization toggle to this page.  Use the custom page with caution.   
+
 ## Landing/Login Page Backgrounds
 We do have the ability to change what backgrounds are used on the landing and login pages.
 
