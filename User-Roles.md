@@ -1,4 +1,5 @@
-Here is an explanation of what the roles mean and what permissions they give
+Here is an explanation of what the roles mean and what permissions they give.
+**Changing user roles requires them to log out and in again before they are applied.** 
 
 * Admin
     > This is the role that gives the power to everything! You have full access to all users, manage requests and the ability to view and change any settings.
