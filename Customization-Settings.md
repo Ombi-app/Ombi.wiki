@@ -21,6 +21,9 @@ We have the ability to set a custom donation url and message, this will be displ
 This allows you to add a blank page to the Nav bar that you are able to fully customise the HTML with a WYSIWYG editor.
 Once you enable this setting, just refresh the page and you will see the new option in the navigation bar, from there you can edit your page.
 
+**Note:** You must add the _Edit Custom Page_ Role to your user account before you are able to edit the Custom Page.
+This can be done via the `User Management` page.   
+
 ## Landing/Login Page Backgrounds
 We do have the ability to change what backgrounds are used on the landing and login pages.
 
