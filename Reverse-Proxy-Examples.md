@@ -57,6 +57,14 @@ server {
   }
 }
 ````
+Disable support for Websockets. Disable these items by commenting them out:
+````conf
+    # Allow websockets on all servers
+    #proxy_http_version 1.1;
+    #proxy_set_header Upgrade $http_upgrade;
+    #proxy_set_header Connection "upgrade";
+````
+
 Once the config file has been created (_and saved_), we need to enable the site. This is done by symlinking the config file into the sites-enabled directory. The below commands will achieve this (obviously, replace the `ombi.example.com` sections with whatever names you used for your setup.<br>
 __Linux:__<br>
 `ln -s /etc/nginx/sites-available/ombi.example.com.conf /etc/nginx/sites-enabled/ombi.example.com.conf`<br>
