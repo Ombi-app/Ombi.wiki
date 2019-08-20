@@ -1,15 +1,5 @@
 ### Error updating from Web UI
-In certain builds running an update from the web interface fails. In this instance a manual update is required.<br>
-1. Stop Ombi.
-2. Download the [latest release of Ombi](https://github.com/tidusjar/Ombi/releases/) for your system from the Releases page.
-3. Back up the contents of your Ombi directory. Pay particular attention to:
-* Ombi.db
-* OmbiExternal.db
-* OmbiSettings.db
-4. Delete the contents of the Ombi directory.
-5. Extract the contents of the new version into your Ombi directory.
-6. Copy the 3 backed up db files back into your Ombi directory.
-7. Start Ombi again.
+See [Update Errors](https://github.com/tidusjar/Ombi/wiki/Update-Settings#updater-note)
 
 ***
 ### When searching for a TV Show, it appears and then disappears straight away! Or doesn't appear at all!
