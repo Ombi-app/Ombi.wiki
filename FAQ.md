@@ -15,6 +15,7 @@ Alternatively, head on over to the `#General` channel on the Ombi Discord and su
 * [Ombi Databases](https://github.com/tidusjar/Ombi/wiki/FAQ#what-are-the-dbs-for)
 * [Adding Ombi to Logarr](https://github.com/tidusjar/Ombi/wiki/FAQ#how-can-i-include-ombi-logs-in-logarr)
 * [Set all requests to 'unapproved'](https://github.com/tidusjar/Ombi/wiki/FAQ#can-i-force-requests-to-re-add-to-client-systems)
+* [Updating doesn't work!](https://github.com/tidusjar/Ombi/wiki/Update-Settings#updater-note)
 ***
 ### When searching for a TV Show, it appears and then disappears straight away! Or doesn't appear at all!
 
