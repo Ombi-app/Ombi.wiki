@@ -4,6 +4,26 @@ The developer is aware of this, as is the support team. Current development is f
 Automated container updates via something like WatchTower for docker installs are unaffected - only direct installs using apt/exe deployment.<br>
 If you have a suggestion for an update solution, feel free to either fork the project and submit a pull request, or submit a suggestion over on Discord.
 
+### Manual updates
+#### Windows
+It is possible to update Ombi manually.<br>
+To do so is fairly straightforward. <br>
+
+1. Stop Ombi. You can't do anything if the program is running.
+    * If you're running Ombi as a service, stop the service.
+    * If you're running Ombi manually, kill the process.
+2. Back up the DB files from the Ombi directory. <br>
+There are 3 important ones (see what they do [here](https://github.com/tidusjar/Ombi/wiki/FAQ#what-are-the-dbs-for)) and  one less important one.<br>
+    * Ombi.db
+    * OmbiExternal.db
+    * OmbiSettings.db
+    * Schedules.db (this one is only needed if you've made adjustments to the cron timers).
+3. Delete the contents of the Ombi directory, _excluding_ the db files.
+4. Download the latest `windows.zip`  from the relevant link below:<br>
+[Stable](https://github.com/tidusjar/Ombi/releases/latest) | [Development](https://ci.appveyor.com/project/tidusjar/requestplex/branch/develop/artifacts)
+5. Extract the zip to your Ombi directory. 
+6. Start Ombi again.
+
 ### Use Script
 
 You can use your own update script here, please note that this will have to manage the termination and start of the Ombi process. You will have to terminate Ombi yourself.<br>
