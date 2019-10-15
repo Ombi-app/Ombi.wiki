@@ -342,6 +342,11 @@ Generation complete.
 1. Type `./Ombi`. Process will load. 
 1. Ombi should now be reachable at localhost:5000
 
+**_Note: macOS Catalina has strengthened the Gatekeeper software. <br>
+As a result, allowing apps from 'unverified' sources is now a hidden option. <br>
+It now requires running `sudo spctl --master-disable` in terminal to allow apps from unverified sources before you will be able to launch Ombi reliably.<br>
+Our preferred deployment method for macOS now, as a result, has to be as a docker container (simply to avoid this as a problem until a more secure and stable solution is discovered)._**
+
 ***
 
 # Docker
