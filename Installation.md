@@ -1,7 +1,9 @@
 # Installation Instructions
 <b>Note</b>: After installing the system, be sure to configure your own systems to handle the requests after approval.<br>
 Any requests made without an endpoint to receive it will not be able to be re-processed at this point.<br>
-Whatever combination of the supported systems you use is up to you - Sonarr, Radarr, Couchpotato, Lidarr... Whatever.
+Whatever combination of the supported systems you use is up to you - Sonarr, Radarr, Couchpotato, Lidarr... Whatever.<br>
+<br>
+For a guide on updating, see [Update Settings](https://github.com/tidusjar/Ombi/wiki/Update-Settings)
 
 * [**Windows**](https://github.com/tidusjar/Ombi/wiki/Installation#windows)
     * [NSSM Service](https://github.com/tidusjar/Ombi/wiki/Installation#install-as-a-service-with-nssm)
