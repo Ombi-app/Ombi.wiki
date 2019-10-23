@@ -3,7 +3,8 @@
 Any requests made without an endpoint to receive it will not be able to be re-processed at this point.<br>
 Whatever combination of the supported systems you use is up to you - Sonarr, Radarr, Couchpotato, Lidarr... Whatever.<br>
 <br>
-For a guide on updating, see [Update Settings](https://github.com/tidusjar/Ombi/wiki/Update-Settings)
+For a guide on updating, see [Update Settings](https://github.com/tidusjar/Ombi/wiki/Update-Settings)<br>
+For notes to consider when migrating an existing install rather than starting fresh, see [Migrating Systems](https://github.com/tidusjar/Ombi/wiki/Installation#migrating-systems)
 
 * [**Windows**](https://github.com/tidusjar/Ombi/wiki/Installation#windows)
     * [NSSM Service](https://github.com/tidusjar/Ombi/wiki/Installation#install-as-a-service-with-nssm)
@@ -24,11 +25,23 @@ For a guide on updating, see [Update Settings](https://github.com/tidusjar/Ombi/
 **Default port is 5000**
 
 ## Recommended install workflow
-1. Install Ombi for your preferred OS using the steps provided below.
+1. Install Ombi for your preferred OS using the steps provided below.<br>
+If you are migrating systems, rather than starting fresh, stop here and look at [Migrating Systems](https://github.com/tidusjar/Ombi/wiki/Installation#migrating-systems).
 2. Configure your [install-specific settings](https://github.com/tidusjar/Ombi/wiki/Customization-Settings) like the application url you'll be using externally.
 3. Configure external access to Ombi. We recommend using SSL and a [reverse proxy](https://github.com/tidusjar/Ombi/wiki/Reverse-Proxy-Examples).
 4. Configure notification methods and system connections (Sonarr, Radarr, etc). <br>Ensure you have systems to handle approved requests _before_ you give users access to the system.
 5. [Import users](https://github.com/tidusjar/Ombi/wiki/User-Importer-Settings) and [assign permissions](https://github.com/tidusjar/Ombi/wiki/User-Roles-Explained).
+
+## Migrating Systems
+If you're migrating Ombi from an existing install to a new install, the install process itself is exactly the same as below - with one exception, regardless of what you're migrating from or to.<br>
+From your original Ombi installation you will need:
+* Ombi.db
+* OmbiExternal.db
+* OmbiSettings.db
+* Schedules.db (this one is only needed if you've made adjustments to the cron timers).
+
+When it comes time to actually launch Ombi on your fresh installation, place the above files into the new Ombi directory (wherever you may have put it), and *then* launch Ombi. This way Ombi will load with all of your prior settings, customisations, users, and synced data (so it doesn't require a full re-sync with Plex).<br>
+If you are running docker, place these files into the folder you've passed into the container as "/config" for the installation to find them.
 ***
 
 # Windows
