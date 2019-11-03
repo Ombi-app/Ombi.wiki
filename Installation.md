@@ -38,7 +38,6 @@ From your original Ombi installation you will need:
 * Ombi.db
 * OmbiExternal.db
 * OmbiSettings.db
-* Schedules.db (this one is only needed if you've made adjustments to the cron timers).
 
 When it comes time to actually launch Ombi on your fresh installation, place the above files into the new Ombi directory (wherever you may have put it), and *then* launch Ombi. This way Ombi will load with all of your prior settings, customisations, users, and synced data (so it doesn't require a full re-sync with Plex).<br>
 If you are running docker, place these files into the folder you've passed into the container as "/config" for the installation to find them.
