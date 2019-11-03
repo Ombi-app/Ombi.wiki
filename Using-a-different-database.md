@@ -31,3 +31,6 @@ You can see [here](https://github.com/tidusjar/Ombi/wiki/FAQ#what-are-the-dbs-fo
 | MySQL  |   Server=localhost;Database=Ombi;User=root;Password=123456; |
 
 
+#### MySql
+Please ensure that your database character set is set to `utf8mb4`. You can check your db charset by running the following query `show variables like 'character_set_database';`
+
