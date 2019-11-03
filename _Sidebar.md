@@ -33,7 +33,6 @@
 [-API](https://github.com/tidusjar/Ombi/wiki/Api-Information)<br> 
 [-Building V4](https://github.com/tidusjar/Ombi/wiki/Building-V4)<br> 
 [-Common Errors](https://github.com/tidusjar/Ombi/wiki/Common-Errors)<br> 
-[-PGP](https://github.com/tidusjar/Ombi/wiki/PGP)<br> 
 [-Request Workflow](https://github.com/tidusjar/Ombi/wiki/Request-Workflow)<br> 
 [-Reverse Proxying](https://github.com/tidusjar/Ombi/wiki/Reverse-Proxy-Examples)<br> 
 [-Startup Parameters](https://github.com/tidusjar/Ombi/wiki/Startup-Parameters)<br> 
