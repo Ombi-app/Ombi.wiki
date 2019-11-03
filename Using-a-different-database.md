@@ -20,6 +20,7 @@ The `database.json` file need to look like the following:
 ```
 
 As you can see you can specify a database type and a connectionstring per database that Ombi has.
+You can see [here](https://github.com/tidusjar/Ombi/wiki/FAQ#what-are-the-dbs-for) what each database is used for.
 
 
 
