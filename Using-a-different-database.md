@@ -1,4 +1,4 @@
-Ombi supports multiple databases, the way this works is that Ombi looks for a `database.json` where Ombi is installed (Or if specified a Storage Path at startup, in that location), if the file is not found then Ombi just falls back to the default SQLite database.
+Ombi supports multiple databases, the way this works is that Ombi looks for a `database.json` where Ombi is installed (Or if specified a Storage Path at startup, in that location e.g. AppData), if the file is not found then Ombi just falls back to the default SQLite database.
 
 The `database.json` file need to look like the following:
 
