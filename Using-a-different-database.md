@@ -1,0 +1,32 @@
+Ombi supports multiple databases, the way this works is that Ombi looks for a `database.json` where Ombi is installed (Or if specified a Storage Path at startup, in that location), if the file is not found then Ombi just falls back to the default SQLite database.
+
+The `database.json` file need to look like the following:
+
+```
+{
+    "OmbiDatabase": {
+        "Type":"MySQL",
+        "ConnectionString":"Server=192.168.1.7;Database=Ombi;User=ombi"
+    },
+    "SettingsDatabase": {
+        "Type":"sqlite",
+        "ConnectionString":"Data Source=C:/tmp/Settings.db"
+    },
+    "ExternalDatabase": {
+        "Type":"sqlite",
+        "ConnectionString":"Data Source=C:/tmp/External.db"
+    }
+}
+```
+
+As you can see you can specify a database type and a connectionstring per database that Ombi has.
+
+
+
+### Supported Databases
+| Type | ConnectionString Example |
+| ---- | -----------------|
+| SQLite |    Data Source=C:/tmp/Ombi.db |
+| MySQL  |   Server=localhost;Database=Ombi;User=root;Password=123456; |
+
+
