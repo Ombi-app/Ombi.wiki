@@ -28,7 +28,7 @@ You can see [here](https://github.com/tidusjar/Ombi/wiki/FAQ#what-are-the-dbs-fo
 | Type | ConnectionString Example |
 | ---- | -----------------|
 | SQLite |    Data Source=C:/tmp/Ombi.db |
-| MySQL  |   Server=localhost;Database=Ombi;User=root;Password=123456; |
+| MySQL/MariaDB  |   Server=localhost;Database=Ombi;User=root;Password=123456; |
 
 
 #### MySql
