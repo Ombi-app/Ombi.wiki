@@ -34,3 +34,22 @@ You can see [here](https://github.com/tidusjar/Ombi/wiki/FAQ#what-are-the-dbs-fo
 #### MySql
 Please ensure that your database character set is set to `utf8mb4`. You can check your db charset by running the following query `show variables like 'character_set_database';`
 
+You can also point it all at the same database e.g.
+
+```
+{
+  "OmbiDatabase": {
+    "Type": "MySQL",
+    "ConnectionString": "Server=192.168.1.7;Database=Combined;User=ombi"
+  },
+  "SettingsDatabase": {
+    "Type": "MySQL",
+    "ConnectionString": "Server=192.168.1.7;Database=Combined;User=ombi"
+  },
+  "ExternalDatabase": {
+    "Type": "MySQL",
+    "ConnectionString": "Server=192.168.1.7;Database=Combined;User=ombi"
+  }
+}
+```
+
