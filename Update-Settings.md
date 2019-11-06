@@ -12,13 +12,16 @@ To do so is fairly straightforward. <br>
 1. Stop Ombi. You can't do anything if the program is running.
     * If you're running Ombi as a service, stop the service.
     * If you're running Ombi manually, kill the process.
-2. Back up the DB files from the Ombi directory. <br>
-There are 3 important ones (see what they do [here](https://github.com/tidusjar/Ombi/wiki/FAQ#what-are-the-dbs-for)) and  one less important one.<br>
-    * Ombi.db
-    * OmbiExternal.db
-    * OmbiSettings.db
-    * Schedules.db (this one is only needed if you've made adjustments to the cron timers).
-3. Delete the contents of the Ombi directory, _excluding_ the db files.
+2. Back up the database info from the Ombi directory.<br>
+* SQlite<br>
+There are 3 important db files (see what they do [here](https://github.com/tidusjar/Ombi/wiki/FAQ#what-are-the-dbs-for)).<br>
+    ** Ombi.db<br>
+    ** OmbiExternal.db<br>
+    ** OmbiSettings.db<br>
+If you still have a "schedules.db" file, you can delete it. This isn't used any longer, and is no longer included in newer builds.<br>
+* MySQL<br>
+Keep the "database.json" file. This defines how it connects to the MySQL server.
+3. Delete the contents of the Ombi directory, _excluding_ the files mentioned in step 2.
 4. Download the latest `windows.zip`  from the relevant link below:<br>
 [Stable](https://github.com/tidusjar/Ombi/releases/latest) | [Development](https://ci.appveyor.com/project/tidusjar/requestplex/branch/develop/artifacts)
 5. Extract the zip to your Ombi directory. 
