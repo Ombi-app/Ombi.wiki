@@ -1,8 +1,9 @@
-Ombi supports multiple databases, the way this works is that Ombi looks for a `database.json` where Ombi is installed (Or if specified a Storage Path at startup, in that location e.g. AppData), if the file is not found then Ombi just falls back to the default SQLite database.
+Ombi supports multiple database types.<br>
+The way this works is that Ombi looks for a `database.json` file in the installation directory (or, if you specified a `Storage Path` at startup, in that location e.g. AppData). If the file is not found then Ombi falls back to the default SQLite database.
 
-The `database.json` file need to look like the following:
+The `database.json` file need to look like the below example (replacing usernames, passwords, and server addresses to match your own mysql server as needed).
 
-```
+```json
 {
     "OmbiDatabase": {
         "Type":"MySQL",
@@ -20,9 +21,7 @@ The `database.json` file need to look like the following:
 ```
 
 As you can see you can specify a database type and a connectionstring per database that Ombi has.
-You can see [here](https://github.com/tidusjar/Ombi/wiki/FAQ#what-are-the-dbs-for) what each database is used for.
-
-
+You can see what each database is used for [here](https://github.com/tidusjar/Ombi/wiki/FAQ#what-are-the-dbs-for).
 
 ### Supported Databases
 | Type | ConnectionString Example |
@@ -30,13 +29,11 @@ You can see [here](https://github.com/tidusjar/Ombi/wiki/FAQ#what-are-the-dbs-fo
 | SQLite |    Data Source=C:/tmp/Ombi.db |
 | MySQL/MariaDB  |   Server=localhost;Database=Ombi;User=root;Password=123456; |
 
-
 #### MySql
-Please ensure that your database character set is set to `utf8mb4`. You can check your db charset by running the following query `show variables like 'character_set_database';`
+Please ensure that your database character set is set to `utf8mb4`. You can check your db charset by running the following query: `show variables like 'character_set_database';`<br>
+You can also point all of them at the same database, as each table has a unique name regardless (as below):
 
-You can also point it all at the same database e.g.
-
-```
+```json
 {
   "OmbiDatabase": {
     "Type": "MySQL",
@@ -52,4 +49,7 @@ You can also point it all at the same database e.g.
   }
 }
 ```
-
+### Migrating databases
+Our fellow Discorder vsc55 has written a migration script in python for advanced users.<br>
+Once it has been fully tested we will publish it.<br>
+For those advanced users comfortable with the command line who are willing to risk it, you can find this [here](https://github.com/vsc55/ombi_sqlite_mysql).
