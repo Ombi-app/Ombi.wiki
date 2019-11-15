@@ -23,6 +23,8 @@ The `database.json` file need to look like the below example (replacing username
 As you can see you can specify a database type and a connectionstring per database that Ombi has.
 You can see what each database is used for [here](https://github.com/tidusjar/Ombi/wiki/FAQ#what-are-the-dbs-for).
 
+***
+
 ### Supported Databases
 | Type | ConnectionString Example |
 | ---- | -----------------|
@@ -51,6 +53,9 @@ You can also point all of them at the same database, as each table has a unique 
   }
 }
 ```
+
+***
+
 ### Migrating databases
 #### Create database and user in the server MySql/MariaDB
 On the MySQL/MariaDB server we will create the database and the user that we will use later.
