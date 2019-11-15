@@ -57,6 +57,9 @@ You can also point all of them at the same database, as each table has a unique 
 ***
 
 ### Migrating databases
+This would be the procedure to migrate the Ombi databases from SQLite to a MySQL/MariaDB server.
+If there is an error you can contact Discour or you can open an incident [here](https://github.com/vsc55/ombi_sqlite_mysql/issues).
+
 #### Create database and user in the server MySql/MariaDB
 On the MySQL/MariaDB server we will create the database and the user that we will use later.
 ```mysql
