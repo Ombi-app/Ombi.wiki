@@ -127,10 +127,10 @@ $ python2 ombi_sqlite2mysql.py -c /etc/Ombi --host 192.168.1.100 --db Ombi --use
 Migration tool from SQLite to MySql/MariaDB for ombi (3.0.2) By VSC55
 
 Generate file "migration.json":
-- Keeping in (/etc/Ombi/migration.json)... [✓]
+- Saving in (/etc/Ombi/migration.json)... [✓]
 
 Generate file "database.json":
-- Keeping in (/etc/Ombi/database.json)... [✓]
+- Saving in (/etc/Ombi/database.json)... [✓]
 
 MySQL > Connecting... [✓]
 Check migration.json:
