@@ -92,7 +92,6 @@ Migration tool from SQLite to MySql/MariaDB for ombi (3.0.2) By VSC55
 
 Generate file "database.json":
 - Saving in (/etc/Ombi/database.json)... [✓]
-
 ```
 4. Start ombi and wait for it to create the tables.
 5. We access the ombi website to finish generating the missing tables. ExternalDatabase tables are not created until they are first accessed. 
