@@ -80,8 +80,10 @@ Ombi uses OneSignal to send notifications but OneSignal's domain is part of some
 Check your PiHole/Adguard immediately after hitting the "Test Notification" button and if you see "onesignal.com" being blocked, whitelist it and try again.
 
 ***
-### Docker: No search Movies, SQLite Error 1: 'no such column: x.RequestId'
+### No search Movies, SQLite Error 1: 'no such column: x.RequestId'
 Source [this](https://github.com/tidusjar/Ombi/issues/3214), author Sibicle
+
+#### Docker
 
 Here is a oneliner to fix the issue, assuming you are running in a docker container, your container has `ombi` in the name, your image requires the config dir to be mounted at `/config`, and the host is running Debian, Ubuntu, or a related distro that uses `apt`. If any of these points aren't true, see the details below the command and modify to your needs.
 
@@ -133,4 +135,33 @@ After you are done, you can remove `sqlite3`
 
 ```shell
 sudo apt remove --purge sqlite3
+```
+
+#### Unraid
+RUN:
+```shell
+cd ~
+wget https://www.sqlite.org/2019/sqlite-tools-linux-x86-3300100.zip
+unzip sqlite-tools-linux-x86-3300100.zip
+cd sqlite-tools-linux-x86-3300100
+chmod a+x sqlite3
+./sqlite3 $(find / -name OmbiExternal.db -print0 -quit 2>/dev/null) 'ALTER TABLE PlexServerContent ADD COLUMN RequestId INTEGER NULL'
+```
+
+#### Debian/Ubuntu
+If "sqlite3" is not installed:
+```shell
+$ sudo apt update;
+$ sudo apt install -y sqlite3;
+```
+
+Fix Database:
+Replace "/app/" with the locations of the databases of our Ombi installation.
+```shell
+$ sqlite3 /app/OmbiExternal.db 'ALTER TABLE PlexServerContent ADD COLUMN RequestId INTEGER NULL'
+```
+
+If we want to uninstall "sqlite3" to clean the system.
+```shell
+$ sudo apt remove --purge sqlite3
 ```
