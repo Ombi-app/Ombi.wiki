@@ -78,3 +78,59 @@ When testing mobile notifications you get an error similar to
 Ombi uses OneSignal to send notifications but OneSignal's domain is part of some of the PiHole/Adguard blocklists. 
 
 Check your PiHole/Adguard immediately after hitting the "Test Notification" button and if you see "onesignal.com" being blocked, whitelist it and try again.
+
+***
+### Docker: No search Movies, SQLite Error 1: 'no such column: x.RequestId'
+Source [this](https://github.com/tidusjar/Ombi/issues/3214), author Sibicle
+
+Here is a oneliner to fix the issue, assuming you are running in a docker container, your container has `ombi` in the name, your image requires the config dir to be mounted at `/config`, and the host is running Debian, Ubuntu, or a related distro that uses `apt`. If any of these points aren't true, see the details below the command and modify to your needs.
+
+```shell
+sudo apt update; \
+sudo apt install -y sqlite3; \
+sqlite3 $( \
+  docker inspect --format '{{ range .Mounts }}{{if eq .Destination "/config"}}{{ .Source }}{{end}}{{end}}'  \
+  $(docker ps --filter name=ombi --format '{{.ID}}') \
+)/app/OmbiExternal.db 'ALTER TABLE PlexServerContent ADD COLUMN RequestId INTEGER NULL'
+```
+
+Explanation of parts:
+
+Update `apt` & install `sqlite3`
+
+```shell
+sudo apt update; \
+sudo apt install -y sqlite3;
+```
+
+Inspect container `$CONTAINER_ID`, list mounts, and if the mount destination is `/config`, print the source
+
+```shell
+docker inspect --format \
+  '{{ range .Mounts }}{{if eq .Destination "/config"}}{{ .Source }}{{end}}{{end}}'  \
+  $CONTAINER_ID
+```
+
+List containers, filtering on `ombi`. Format output to only include the container id.
+
+```shell
+docker ps --filter name=ombi --format '{{.ID}}'
+```
+
+Concatenate the inspected directory path with the path to the `.db` file within the `/config` dir
+
+```shell
+$( ... )/app/OmbiExternal.db
+```
+
+Tell `sqlite3` to run the actual query
+
+```shell
+ sqlite3 /opt/ombi/app/OmbiExternal.db 'ALTER TABLE PlexServerContent ADD COLUMN RequestId INTEGER NULL'
+```
+
+After you are done, you can remove `sqlite3`
+
+```shell
+sudo apt remove --purge sqlite3
+```
