@@ -151,12 +151,13 @@ chmod a+x sqlite3
 #### Debian/Ubuntu
 If "sqlite3" is not installed:
 ```shell
-$ sudo apt update;
-$ sudo apt install -y sqlite3;
+$ sudo apt update
+$ sudo apt install -y sqlite3
 ```
 
 Fix Database:
-Replace "/app/" with the locations of the databases of our Ombi installation.
+- Replace "**/app**" with the location of the databases of our Ombi installation.
+> If we have installed ombi with apt-get the location will be "**/etc/Ombi**".
 ```shell
 $ sqlite3 /app/OmbiExternal.db 'ALTER TABLE PlexServerContent ADD COLUMN RequestId INTEGER NULL'
 ```
