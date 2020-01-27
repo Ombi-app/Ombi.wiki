@@ -8,6 +8,8 @@ Server type:<br>
   * [Nginx with subdomain](https://github.com/tidusjar/Ombi/wiki/Reverse-Proxy-Examples#nginx-with-subdomain)
 * [Apache](https://github.com/tidusjar/Ombi/wiki/Reverse-Proxy-Examples#apache)
 * [IIS](https://github.com/tidusjar/Ombi/wiki/Reverse-Proxy-Examples#iis)
+  * [IIS with subdomain](https://github.com/tidusjar/Ombi/wiki/Reverse-Proxy-Examples#iis-with-subdomain)
+  * [IIS with direct domain](https://github.com/tidusjar/Ombi/wiki/Reverse-Proxy-Examples#iis-direct-proxy)
 * [Caddy](https://github.com/tidusjar/Ombi/wiki/Reverse-Proxy-Examples#caddy)
 
 ## **Nginx:**
@@ -122,8 +124,8 @@ Once all your changes are done, you'll need to run `service apache2 restart` to 
 
 ## **IIS:** 
 - _(Below rules DO WORK with OMBI v3 - Edited 22 APR 18 by @seanvree)_
-
-- _NOTE1:  Below rules assume you have a "virtual directoy" named "OMBI" under your default website in IIS.  That VD should target a physical directory that resides at c:\inetpub\wwwroot\ombi .  Within this directory you would place the below rules in a web.config file. There should be no other files in this directory. (This is/should NOT be your OMBI install directory)_
+### **IIS With Subdomain:**
+- _NOTE1:  Below rules assume you have a "virtual directory" named "OMBI" under your default website in IIS.  That VD should target a physical directory that resides at c:\inetpub\wwwroot\ombi .  Within this directory you would place the below rules in a web.config file. There should be no other files in this directory. (This is/should NOT be your OMBI install directory)_
 
 - _NOTE2:  Change "yourdomain.com"_
 
@@ -192,7 +194,52 @@ Once all your changes are done, you'll need to run `service apache2 restart` to 
     </system.webServer>
 </configuration>
 ```
+### **IIS Direct Proxy**
+- _NOTE1:  Below rules assume you have a dedicated site to run Ombi under in IIS. The address for this needs to match your application URL in Ombi. That should target a physical directory that resides at c:\inetpub\ombi.  Within this directory you would place the below rules in a web.config file. There should be no other files in this directory. (This is/should NOT be your OMBI install directory)_
 
+- _NOTE2:  Change "yourdomain.com"_
+- _NOTE 3: Change "ombi_ip:port" to whatever your local address for Ombi is._
+- _NOTE 4: Be sure you set your application URL in Ombi to whatever your site in IIS is listening to._
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+	<system.webServer>
+		<rewrite>
+			<rules>
+	<rule name="HTTP to HTTPS redirect" stopProcessing="true">
+		<match url="(.*)" />
+			<conditions>
+				<add input="{HTTPS}" pattern="off" ignoreCase="true" />
+			</conditions>
+		<action type="Redirect" redirectType="Found" url="https://{HTTP_HOST}/{R:1}" />
+	</rule>
+                <rule name="AddTrailingSlashRule1" stopProcessing="true" enabled="false">
+                    <match url="(.*[^/])$" />
+                    <conditions>
+                        <add input="{REQUEST_FILENAME}" matchType="IsDirectory" negate="true" />
+                        <add input="{REQUEST_FILENAME}" matchType="IsFile" negate="true" />
+                    </conditions>
+                    <action type="Redirect" url="{R:1}/" />
+                </rule>
+				<rule name="RP_Ombi" stopProcessing="true">
+					<match url="(.*)" />
+					<action type="Rewrite" url="http://ombi_IP:port/{R:1}" />
+					<serverVariables>
+					</serverVariables>
+				</rule>
+			</rules>
+	<outboundRules>
+		<clear />
+		<preConditions>
+			<preCondition name="Restore HTTP_ACCEPT_ENCODING}">
+				<add input="{RESPONSE_CONTENT_TYPE}" pattern=".+" />
+			</preCondition>
+		</preConditions>
+	</outboundRules>
+</rewrite>
+</system.webServer>
+</configuration> 
+```
 ***
 
 ## **Caddy:**
