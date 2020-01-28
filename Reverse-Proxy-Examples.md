@@ -8,8 +8,8 @@ Server type:<br>
   * [Nginx with subdomain](https://github.com/tidusjar/Ombi/wiki/Reverse-Proxy-Examples#nginx-with-subdomain)
 * [Apache](https://github.com/tidusjar/Ombi/wiki/Reverse-Proxy-Examples#apache)
 * [IIS](https://github.com/tidusjar/Ombi/wiki/Reverse-Proxy-Examples#iis)
+  * [IIS with subdirectory](https://github.com/tidusjar/Ombi/wiki/Reverse-Proxy-Examples#iis-with-subdirectory)
   * [IIS with subdomain](https://github.com/tidusjar/Ombi/wiki/Reverse-Proxy-Examples#iis-with-subdomain)
-  * [IIS with direct domain](https://github.com/tidusjar/Ombi/wiki/Reverse-Proxy-Examples#iis-direct-proxy)
 * [Caddy](https://github.com/tidusjar/Ombi/wiki/Reverse-Proxy-Examples#caddy)
 
 ## **Nginx:**
@@ -124,7 +124,7 @@ Once all your changes are done, you'll need to run `service apache2 restart` to 
 
 ## **IIS:** 
 - _(Below rules DO WORK with OMBI v3 - Edited 22 APR 18 by @seanvree)_
-### **IIS With Subdomain:**
+### **IIS With Subfolder:**
 - _NOTE1:  Below rules assume you have a "virtual directory" named "OMBI" under your default website in IIS.  That VD should target a physical directory that resides at c:\inetpub\wwwroot\ombi .  Within this directory you would place the below rules in a web.config file. There should be no other files in this directory. (This is/should NOT be your OMBI install directory)_
 
 - _NOTE2:  Change "yourdomain.com"_
@@ -194,7 +194,7 @@ Once all your changes are done, you'll need to run `service apache2 restart` to 
     </system.webServer>
 </configuration>
 ```
-### **IIS Direct Proxy**
+### **IIS With Subdomain**
 - _NOTE1:  Below rules assume you have a dedicated site to run Ombi under in IIS. The address for this needs to match your application URL in Ombi. That should target a physical directory that resides at c:\inetpub\ombi.  Within this directory you would place the below rules in a web.config file. There should be no other files in this directory. (This is/should NOT be your OMBI install directory)_
 
 - _NOTE2:  Change "yourdomain.com"_
