@@ -6,9 +6,9 @@ You must have a webhook set up for your chosen discord server or channel. [Follo
 **Setting up mentions:**
 1. Set the user's 'Notification Preferences' to the person's discord user ID. This can be found by right clicking their name in Discord and selecting "Copy ID". (Option is only visible while in Developer Mode - this can be enabled under "Settings > Appearance".)
 
-2. Add `<@!{UserPreference}>` to whomever you want to mention in your notification template.
-
 ![](https://i.imgur.com/0F9QcB4.png)
+
+2. Add `<@{UserPreference}>` where you want to mention in your notification template.
 
 Refer to the [Notification Template Variables](https://github.com/tidusjar/Ombi/wiki/Notification-Template-Variables) for information on formatting your notifications.
 
