@@ -34,6 +34,8 @@ You can see what each database is used for [here](https://github.com/tidusjar/Om
 #### MySql/MariaDB
 Supported versions: https://github.com/PomeloFoundation/Pomelo.EntityFrameworkCore.MySql#supported-dbms-and-versions
 
+# **NOTE** - Users have mentioned that MariaDB 10.4.12 is the fastest most compatible MySQL server to use.
+
 Please ensure that your database character set is set to `utf8mb4`. You can check your db charset by running the following query: `show variables like 'character_set_database';`<br>
 You can also point all of them at the same database, as each table has a unique name regardless (as below):
 
