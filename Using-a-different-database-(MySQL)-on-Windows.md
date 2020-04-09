@@ -161,3 +161,22 @@ Now we need to install the Microsoft Visual Building tools to make sure we can d
 
 -WORK IN PROGRESS- I am still working some things out about the migration for Windows. Will report back asap!
 
+`CREATE DATABASE IF NOT EXISTS `OmbiSettings` DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_bin;
+CREATE DATABASE IF NOT EXISTS `OmbiExternal` DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_bin;
+GRANT ALL PRIVILEGES ON `OmbiSettings`.* TO 'ombi'@'%' WITH GRANT OPTION;
+GRANT ALL PRIVILEGES ON `OmbiExternal`.* TO 'ombi'@'%' WITH GRANT OPTION;
+alter table ombi.couchpotatocache rename ombiexternal.couchpotatocache;
+alter table ombi.embycontent rename ombiexternal.embycontent;
+alter table ombi.embyepisode rename ombiexternal.embyepisode;
+alter table ombi.lidarralbumcache rename ombiexternal.lidarralbumcache;
+alter table ombi.lidarrartistcache rename ombiexternal.lidarrartistcache;
+alter table ombi.plexepisode rename ombiexternal.plexepisode;
+alter table ombi.plexseasonscontent rename ombiexternal.plexseasonscontent;
+alter table ombi.plexservercontent rename ombiexternal.plexservercontent;
+alter table ombi.radarrcache rename ombiexternal.radarrcache;
+alter table ombi.sickragecache rename ombiexternal.sickragecache;
+alter table ombi.sickrageepisodecache rename ombiexternal.sickrageepisodecache;
+alter table ombi.sonarrcache rename ombiexternal.sonarrcache;
+alter table ombi.sonarrepisodecache rename ombiexternal.sonarrepisodecache;
+alter table ombi.applicationconfiguration rename ombisettings.applicationconfiguration;
+alter table ombi.globalsettings rename ombisettings.globalsettings;`
