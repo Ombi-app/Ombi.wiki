@@ -139,13 +139,13 @@ When Ombi is restarted go to Ombi via the webbrowser (normally http://localhost:
 ### Migrating to MySQL
 Now we want the data and configuration stored in the SQLite databases, to be migrated to the MySQL databases.
 
-####Python
-There is a migration script available but you'll need Python to run the migration script. The version used in this guide is Python V3.8.2. _Download [here](https://www.python.org/downloads/release/python-382/)._
+#### Python
+There is a migration script available but you'll need Python to run the migration script. The version used in this guide is Python V3.8.2. _Download [here](https://www.python.org/downloads/windows/)._ Make sure you download the correct version for your OS. So take the 64-bit if you run a 64-bit OS (this is the most likely one). Same goes for 32-bit.
 
 Whenever you already have an older version of Python installed, please uninstall it first before you install the new one. If you are unable to uninstall it (apps still use V2). Make sure that you configure your PATH environment variables correct. More information can be found [here](https://docs.python.org/3/using/windows.html#excursus-setting-environment-variables).
 
 When you open the installer, check the checkbox "Add Python 3.8 to PATH".
-![Python Installer](https://i.imgur.com/skG1gXi.png)<br>
+![Python Installer](https://i.imgur.com/ioSBPwn.png)<br>
 You can choose to "Customize the installation" or "Install Now". If you choose "Customize the installation", don't forget to check the checkbox which sets your environmental variables.
 
 You can check if Python is installed correctly by opening Command Prompt from the start menu and type: `python`.
@@ -156,8 +156,23 @@ If it returns something else, please check your environmental variable PATH.
 
 Now we need to install the Microsoft Visual Building tools to make sure we can download and install dependencies for Python. This can be downloaded [here](https://visualstudio.microsoft.com/thank-you-downloading-visual-studio/?sku=BuildTools&rel=16).
 
-#### Migration Script
+Make sure you use the following config:
+![](https://i.imgur.com/Zh6Jw50.png)
 
+Once installed you probably need to reboot your system for the changes to take effect.
+
+After you have rebooted, open a command prompt and type the following:
+`pip install mysqlclient`
+Once this is installed it will return: `Successfully installed mysqlclient-1.4.6`
+
+#### Migration Script
+Now it is time to start migrating!
+Download the migration script [here](https://github.com/vsc55/ombi_sqlite_mysql/releases).
+Click on the newest version and download the source code (zip) file.
+Unpack the zip file and copy the ombi_sqlite2mysql.py file.
+Paste it in the Ombi directory.
+
+`python ombi_sqlite2mysql.py -c ./ --host localhost --db Ombi --user ombi --passwd ombi`
 
 -WORK IN PROGRESS- I am still working some things out about the migration for Windows. Will report back asap!
 
