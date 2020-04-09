@@ -134,8 +134,30 @@ We need to close Ombi (if it wasn't closed) and start Ombi. It depends on how yo
 
 When Ombi is restarted go to Ombi via the webbrowser (normally http://localhost:5000). Check if Ombi is running and showing a clean install of Ombi. Yes this is a clean install because your old configuration is stored in the SQLite databases which isn't being used by Ombi. We told it to connect to the MySQL databases. If you encounter problems, look in the log files what errors are shown. If you aren't able to fix it yourself, you can always ask in the Support channel of the [Ombi Discord](https://discord.gg/Sa7wNWb).
 
+***
+
 ### Migrating to MySQL
 Now we want the data and configuration stored in the SQLite databases, to be migrated to the MySQL databases.
+
+####Python
+There is a migration script available but you'll need Python to run the migration script. The version used in this guide is Python V3.8.2. _Download [here](https://www.python.org/downloads/release/python-382/)._
+
+Whenever you already have an older version of Python installed, please uninstall it first before you install the new one. If you are unable to uninstall it (apps still use V2). Make sure that you configure your PATH environment variables correct. More information can be found [here](https://docs.python.org/3/using/windows.html#excursus-setting-environment-variables).
+
+When you open the installer, check the checkbox "Add Python 3.8 to PATH".
+![Python Installer](https://i.imgur.com/skG1gXi.png)<br>
+You can choose to "Customize the installation" or "Install Now". If you choose "Customize the installation", don't forget to check the checkbox which sets your environmental variables.
+
+You can check if Python is installed correctly by opening Command Prompt from the start menu and type: `python`.
+That should return: `Python 3.8.2 (tags/v3.8.2:7b3ab59, Feb 25 2020, 22:45:29) [MSC v.1916 32 bit (Intel)] on win32
+Type "help", "copyright", "credits" or "license" for more information.`
+
+If it returns something else, please check your environmental variable PATH.
+
+Now we need to install the Microsoft Visual Building tools to make sure we can download and install dependencies for Python. This can be downloaded [here](https://visualstudio.microsoft.com/thank-you-downloading-visual-studio/?sku=BuildTools&rel=16).
+
+#### Migration Script
+
 
 -WORK IN PROGRESS- I am still working some things out about the migration for Windows. Will report back asap!
 
