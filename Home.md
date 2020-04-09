@@ -1,5 +1,4 @@
 Welcome to the Ombi wiki! Please note the wiki is maintained by TidusJar and the community.
-
 [**Home**](https://github.com/tidusjar/Ombi/wiki)<br>
 [**FAQ**](https://github.com/tidusjar/Ombi/wiki/FAQ)<br>
 [Syncing Tautulli/Ombi users](https://github.com/tidusjar/Ombi/wiki/Ombi-&-Tautulli)<br>
@@ -7,7 +6,7 @@ Welcome to the Ombi wiki! Please note the wiki is maintained by TidusJar and the
 * [Docker Networking](https://github.com/tidusjar/Ombi/wiki/Docker-Containers)<br>
 * [Prerequisites](https://github.com/tidusjar/Ombi/wiki/Prerequisites)<br>
 * [Using a different database](https://github.com/tidusjar/Ombi/wiki/Using-a-different-database)<br>
-* [_Windows MySQL Instructions_](https://github.com/tidusjar/Ombi/wiki/Using-a-different-database-(MySQL)-on-Windows)<BR>
+* * [_Windows MySQL Instructions_](https://github.com/tidusjar/Ombi/wiki/Using-a-different-database-(MySQL)-on-Windows)
 <!-- end of the list -->
 [**Settings**](https://github.com/tidusjar/Ombi/wiki/Settings)<br>
 * [All the *Arrs (Sonarr etc)](https://github.com/tidusjar/Ombi/wiki/Arr-Settings)<br>
@@ -22,7 +21,7 @@ Welcome to the Ombi wiki! Please note the wiki is maintained by TidusJar and the
 * [Ombi](https://github.com/tidusjar/Ombi/wiki/Ombi-Settings)<br> 
 * [Update](https://github.com/tidusjar/Ombi/wiki/Update-Settings)<br> 
 * [User Import](https://github.com/tidusjar/Ombi/wiki/User-Importer-Settings)<br> 
-* [Voting](https://github.com/tidusjar/Ombi/wiki/Vote-Settings)<br>
+* [Voting](https://github.com/tidusjar/Ombi/wiki/Vote-Settings)
 <!-- end of the list --> 
 **Notifications**<br>
 * [Roles & Notifications](https://github.com/tidusjar/Ombi/wiki/Roles-and-Notifications)<br> 
@@ -33,7 +32,7 @@ Welcome to the Ombi wiki! Please note the wiki is maintained by TidusJar and the
 * [Pushover](https://github.com/tidusjar/Ombi/wiki/Pushover-Notification-Settings)<br> 
 * [Slack](https://github.com/tidusjar/Ombi/wiki/Slack-Notification-Settings)<br> 
 * [Telegram](https://github.com/tidusjar/Ombi/wiki/Telegram-Notifications)<br> 
-* [Notification Variables](https://github.com/tidusjar/Ombi/wiki/Notification-Template-Variables)<br>
+* [Notification Variables](https://github.com/tidusjar/Ombi/wiki/Notification-Template-Variables)
 <!-- end of the list -->
 **Information**<br> 
 * [API](https://github.com/tidusjar/Ombi/wiki/Api-Information)<br> 
