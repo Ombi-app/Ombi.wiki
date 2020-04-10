@@ -25,4 +25,4 @@ _Some_ Roles do not trigger _some_ notifications:
 * **REQUEST DECLINED**
 * **WELCOME EMAIL** _(does nothing for any Agent except email)_
 
-See [here](https://github.com/tidusjar/Ombi/wiki/User-Roles-Explained) for more information on roles.
+See [here](https://github.com/tidusjar/Ombi/wiki/User-Roles) for more information on roles.
