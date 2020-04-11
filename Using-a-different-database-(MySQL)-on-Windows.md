@@ -211,7 +211,8 @@ The Migration script will run and should end with:
 ----------------------------------------------------------------
 
 > Updating database.json...
-- Saving in (./database.json)... [✓]```
+- Saving in (./database.json)... [✓]`
+```
 
 We are finally done! Now run Ombi to check if everything is working!
 
