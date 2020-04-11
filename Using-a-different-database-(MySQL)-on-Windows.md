@@ -22,6 +22,7 @@ Select the following products to install:<br>
 * MySQL Workbench 
 <br>
 Click on next to continue.<br>
+
 ![](https://i.imgur.com/vdLQR1g.png)
 
 #### Installation
