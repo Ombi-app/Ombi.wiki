@@ -168,31 +168,44 @@ Once this is installed it will return: `Successfully installed mysqlclient-1.4.6
 
 #### Migration Script
 Now it is time to start migrating!
-Download the migration script [here](https://github.com/vsc55/ombi_sqlite_mysql/releases).
-Click on the newest version and download the source code (zip) file.
-Unpack the zip file and copy the ombi_sqlite2mysql.py file.
-Paste it in the Ombi directory.
+Download the migration script [here](https://github.com/vsc55/ombi_sqlite_mysql/tree/v3).
+Click on the `ombi_sqlite2mysql.py` and copy the contents in a new Notepad++ file. Save the file in your Ombi directory as `ombi_sqlite2mysql.py`. Do the same for `ombi_sqlite2mysql_multi.py`.
 
-`python ombi_sqlite2mysql.py -c ./ --host localhost --db Ombi --user ombi --passwd ombi`
+Now we'll need to create a one more file which also needs to saved in the Ombi directory:
 
--WORK IN PROGRESS- I am still working some things out about the migration for Windows. Will report back asap!
+##### database_multi.json
+```json
+{  
+	"OmbiDatabase": {
+    "Type": "MySQL",
+    "ConnectionString": "Server=localhost;Port=3306;Database=Ombi;User=ombi;Password=ombi"
+  },
+  "SettingsDatabase": {
+    "Type": "MySQL",
+    "ConnectionString": "Server=localhost;Port=3306;Database=OmbiSettings;User=ombi;Password=ombi"
+  },
+  "ExternalDatabase": {
+    "Type": "MySQL",
+    "ConnectionString": "Server=localhost;Port=3306;Database=OmbiExternal;User=ombi;Password=ombi"
+  }
+}
+```
 
-`CREATE DATABASE IF NOT EXISTS `OmbiSettings` DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_bin;
-CREATE DATABASE IF NOT EXISTS `OmbiExternal` DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_bin;
-GRANT ALL PRIVILEGES ON `OmbiSettings`.* TO 'ombi'@'%' WITH GRANT OPTION;
-GRANT ALL PRIVILEGES ON `OmbiExternal`.* TO 'ombi'@'%' WITH GRANT OPTION;
-alter table ombi.couchpotatocache rename ombiexternal.couchpotatocache;
-alter table ombi.embycontent rename ombiexternal.embycontent;
-alter table ombi.embyepisode rename ombiexternal.embyepisode;
-alter table ombi.lidarralbumcache rename ombiexternal.lidarralbumcache;
-alter table ombi.lidarrartistcache rename ombiexternal.lidarrartistcache;
-alter table ombi.plexepisode rename ombiexternal.plexepisode;
-alter table ombi.plexseasonscontent rename ombiexternal.plexseasonscontent;
-alter table ombi.plexservercontent rename ombiexternal.plexservercontent;
-alter table ombi.radarrcache rename ombiexternal.radarrcache;
-alter table ombi.sickragecache rename ombiexternal.sickragecache;
-alter table ombi.sickrageepisodecache rename ombiexternal.sickrageepisodecache;
-alter table ombi.sonarrcache rename ombiexternal.sonarrcache;
-alter table ombi.sonarrepisodecache rename ombiexternal.sonarrepisodecache;
-alter table ombi.applicationconfiguration rename ombisettings.applicationconfiguration;
-alter table ombi.globalsettings rename ombisettings.globalsettings;`
+Now open CMD (command prompt) and browse to your Ombi directory using CD.
+
+**Example**
+If your Ombi location is C:\Ombi type the following in your cmd window:
+`cd c:\Ombi`
+If your Ombi location is on a different drive you need to change the drive first. So let's say it located on E:\Ombi:
+`E:`
+`CD E:\Ombi`
+
+Once you have done that we are going to run the migration script.
+Type the following:
+`python ombi_sqlite2mysql_multi.py -c ./ --force`
+
+The Migration script will run and should end with `MySQL > Disconnecting... [✓]`
+
+We are finally done! Now run Ombi to check if everything is working!
+
+If you run into any problems, let us know on Discord and we'll do our best to help you!
