@@ -13,20 +13,23 @@ Hit the "Go to Download Page" button and click on the **bottom** "Download" butt
 ### Install and Configure
 When the download is complete, run the installer and follow the steps below:
 #### Choosing a Setup Type
-Make sure the Developer Default is selected and click Next.<br>
-![](https://i.imgur.com/5TdH30s.png)
+Make sure Custom is selected and click Next.<br>
+![](https://i.imgur.com/FP5SV7F.png)
 
-#### Check Requirements
-Click Next and Yes. We do not need the Product requirements stated.<br>
-![](https://i.imgur.com/McUBynB.png)
+#### Select Products and Features
+Select the following products to install:<br>
+* MySQL Server
+* MySQL Workbench
+Click on next to continue.<br>
+![](https://i.imgur.com/vdLQR1g.png)
 
 #### Installation
 Click Execute. When the installation is finished, click on next.<br>
-![](https://i.imgur.com/nAOUwty.png)
+![](https://i.imgur.com/SjXq1yk.png)
 
 #### Product Configuration
 Click Next. <br>
-![](https://i.imgur.com/bYujxo6.png)
+![](https://i.imgur.com/0rPtjG3.png)
 
 #### High Availability
 Make sure the Standalone MySQL Server is selected and click Next.<br>
@@ -51,15 +54,11 @@ You can keep the default settings here and click on Next.<br>
 
 #### Apply Configuration
 Now it is time to actually apply all the configuration we just set. Hit Execute. Once it is done, hit Finish.<br>
-![](https://i.imgur.com/PUdjZTC.png)
+![](https://i.imgur.com/MbLzElI.png)
 
-#### Product Configuration
-For now we are done. Hit Cancel and confirm you want to cancel.<br>
-![](https://i.imgur.com/7goqSts.png)
-
-#### Windows Service
-You can keep the default settings here and click on Next.<br>
-![](https://i.imgur.com/pznYnIN.png)
+#### Apply Configuration 2
+For now we are done. Hit Finish and confirm you want to finish.<br>
+![](https://i.imgur.com/jmrUcAO.png)
 
 ***
 
