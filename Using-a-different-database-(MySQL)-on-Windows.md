@@ -105,7 +105,7 @@ First we need to stop the Ombi process or service. Then we need to create a file
 
 #### Open Notepad++
 If you don't have Notepad++ installed you can get it [here](https://notepad-plus-plus.org/downloads/).
-Once you have opened Notepad++ we are gonna copy the following code in it:"
+Once you have opened Notepad++ make a new file and we are gonna copy the following code in it:"
 
 ```json
 {
