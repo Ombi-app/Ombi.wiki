@@ -152,20 +152,19 @@ Type "help", "copyright", "credits" or "license" for more information.`
 
 If it returns something else, please check your environmental variable PATH.
 
-Time to check if it is working. Open cmd (command prompt) and run the following code: `pip install mysqlclient`.
-If it installs successfully you will get `Successfully installed mysqlclient-1.4.6`.
+Time to check if it is working. Close your previous cmd (command prompt) and open a new one. Run the following code: `pip install mysqlclient`.
+If it installs successfully you will get `Successfully installed mysqlclient-1.4.6`. If it is successfull skip the instructions below and continue with Migration Script.
 
-If you run into errors calling about Microsoft Visual C++ 14.0, follow the instructions below:
+**If you run into errors** about Microsoft Visual C++ 14.0, follow the instructions below:
+> We need to install the Microsoft Visual Building tools to make sure we can download and install dependencies for Python. This can be downloaded [here](https://visualstudio.microsoft.com/thank-you-downloading-visual-studio/?sku=BuildTools&rel=16).
 
-We need to install the Microsoft Visual Building tools to make sure we can download and install dependencies for Python. This can be downloaded [here](https://visualstudio.microsoft.com/thank-you-downloading-visual-studio/?sku=BuildTools&rel=16).
+> Make sure you use the following config:
+> ![](https://i.imgur.com/Zh6Jw50.png)
 
-Make sure you use the following config:
-![](https://i.imgur.com/Zh6Jw50.png)
+> Once installed you probably need to reboot your system for the changes to take effect.
 
-Once installed you probably need to reboot your system for the changes to take effect.
-
-After you have rebooted, try the code again in command prompt:
-`pip install mysqlclient`
+> After you have rebooted, try the code again in command prompt:
+> `pip install mysqlclient`
 
 #### Migration Script
 Now it is time to start migrating!
