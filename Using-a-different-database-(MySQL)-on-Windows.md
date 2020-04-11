@@ -168,7 +168,7 @@ If it installs successfully you will get `Successfully installed mysqlclient-1.4
 
 #### Migration Script
 Now it is time to start migrating!
-Download the migration script [here](https://github.com/vsc55/ombi_sqlite_mysql/tree/v3).
+Download the migration script [here](https://github.com/vsc55/ombi_sqlite_mysql).
 Click on the `ombi_sqlite2mysql.py` and copy the contents in a new Notepad++ file. Save the file in your Ombi directory as `ombi_sqlite2mysql.py`. Do the same for `ombi_sqlite2mysql_multi.py`.
 
 Now we'll need to create a one more file which also needs to saved in the Ombi directory:
