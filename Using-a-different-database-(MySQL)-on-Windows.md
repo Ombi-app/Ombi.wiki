@@ -1,6 +1,3 @@
-# NOTE: 
-## This guide is still a work in progress. At the moment this guide is missing the migration part. You can follow the guide but it will install your Ombi clean like a new installation! Will try to update it as soon as possible so the migration part is also in the guide.
-
 For installing MySQL we need to install the MySQL Community Server. You can download it [here](https://dev.mysql.com/downloads/mysql/). <br>
 
 ***
