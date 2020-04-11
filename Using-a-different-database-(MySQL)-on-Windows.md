@@ -19,7 +19,8 @@ Make sure Custom is selected and click Next.<br>
 #### Select Products and Features
 Select the following products to install:<br>
 * MySQL Server
-* MySQL Workbench <br>
+* MySQL Workbench 
+<br>
 Click on next to continue.<br>
 ![](https://i.imgur.com/vdLQR1g.png)
 
