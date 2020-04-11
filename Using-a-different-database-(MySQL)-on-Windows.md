@@ -23,7 +23,7 @@ Click on next to continue.<br>
 ![](https://i.imgur.com/vdLQR1g.png)
 
 #### Installation
-Click Execute. When the installation is finished, click on next.<br>
+It could give you a message that some requirements are missing. This is fine since it will install those requirements. Click Execute. When the installation is finished, click on next.<br>
 ![](https://i.imgur.com/SjXq1yk.png)
 
 #### Product Configuration
