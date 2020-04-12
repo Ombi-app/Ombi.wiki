@@ -64,7 +64,8 @@ If you are running docker, place these files into the folder you've passed into 
 Be sure to adjust directories to your Ombi install location
 
 **Path:** `C:\Tools\Ombi\Ombi.exe`  
-**Start directory:** `C:\Tools\Ombi`  
+**Start directory:** `C:\Tools\Ombi` 
+ 
 ![Ombi NSSM with Port](https://imgur.com/qyABZrf.jpg)  
 
 ### Standard Setup with different port number
@@ -72,7 +73,8 @@ Be sure to adjust directories to your Ombi install location
 
 **Path:** `C:\Tools\Ombi\Ombi.exe`  
 **Start directory:** `C:\Tools\Ombi`  
-**Arguments:** `--host "http://*:PORTNUMBER"`  
+**Arguments:** `--host "http://*:PORTNUMBER"` 
+ 
 ![Ombi NSSM with Port](https://imgur.com/T8xEvv1.jpg)  
 
 ### Install as a Service with Windows Task Scheduler
@@ -115,51 +117,52 @@ Replace the port in the below commands with your own port if you're running a di
 
 # Linux systems
 
-### Apt repo (The easy way, only Debian based distros)
+### APT repo (The easy way, only Debian-based distros)
 >  * **This repo is maintained by [@louis-lau](https://github.com/louis-lau).** Go bug him on discord if you have problems specifically with the repo. Don't open an issue here.
 >  * Note that as of now only systemd is supported, not upstart. That means Debian jessie and up, and Ubuntu 15.04 and up.
 >  * Builds should be in the repo within 15 minutes after releasing on GitHub (stable) or AppVeyor (develop).
 >  * Yes, I used a funny domain.
 
 1. Add the apt repository to the apt sources list:
-   * _If you would like stable releases execute:_  
+   * _If you would like stable releases, execute:_  
    ```
    echo "deb [arch=amd64,armhf] http://repo.ombi.turd.me/stable/ jessie main" | sudo tee "/etc/apt/sources.list.d/ombi.list"
    ```  
-   * _If you would like development releases execute this instead:_  
+   * _If you would like development releases, execute this instead:_  
    ```
    echo "deb [arch=amd64,armhf] http://repo.ombi.turd.me/develop/ jessie main" | sudo tee "/etc/apt/sources.list.d/ombi.list"
    ```
 
-1. This repo is signed. This means packages get validated before installation. So, to safely download and install Ombi packages the Ombi key needs to be installed:  
+1. This repo is signed. This means packages get validated before installation. So, to safely download and install Ombi packages, the Ombi key needs to be installed:  
    ```
    wget -qO - https://repo.ombi.turd.me/pubkey.txt | sudo apt-key add -
    ```
 
-1. Now update the package list and install Ombi:  
+1. Update the package list and install Ombi:  
    ```
    sudo apt update && sudo apt install ombi
    ```
 
- * If no errors are shown, Ombi has been installed successfully and will automatically start at boot time.  
+ * If no errors are shown, Ombi has been installed successfully and will automatically start during boot. 
+ 
    Ombi should now be reachable on http://your-ip-address:5000
 
- * Packages in this repo use systemd, you can use the `systemctl` or the `service` command to start, stop, and restart Ombi.
+ * Packages in this repo use systemd, you can use the `systemctl` or the `service` command to start, stop, or restart Ombi.
 
- * If there's ever an update to Ombi: 
+ * If an update is available for Ombi: 
    * It will get installed along with all other updates if you:
    ```
    sudo apt update && sudo apt upgrade
    ```
-   * Or you _only_ want to upgrade Ombi:
+   * Or if you _only_ want to update Ombi:
    ```
    sudo apt update && sudo apt install ombi
    ```
 
- * If you ever want to switch branches, you can edit `/etc/apt/sources.list.d/ombi.list`. Replace stable with develop, or the other way around.
+ * If you want to switch branches, you can edit `/etc/apt/sources.list.d/ombi.list`. Replace `stable` with `develop`, or the other way around.
 
 ### Fedora 29 ####
-Deps: compat-openssl10 libcurl-devel libunwind-devel openssl-devel
+Deps: `compat-openssl10 libcurl-devel libunwind-devel openssl-devel`
 
 ### Ubuntu ###
 
@@ -171,11 +174,13 @@ Deps: compat-openssl10 libcurl-devel libunwind-devel openssl-devel
 1. In the /opt/Ombi directory make the Ombi file an executable: `chmod +x Ombi`
 1. Install `libicu-dev` if it isn't already installed: `sudo apt install libicu-dev`
 1. Install `libunwind8` if it isn't already installed: `sudo apt install libunwind8`
-1. Install 'libcurl4-openssl-dev' if it isn't already installed: `sudo apt install libcurl4-openssl-dev`
-1. In the /opt/Ombi directory run Ombi `./Ombi`
+1. Install `libcurl4-openssl-dev` if it isn't already installed: `sudo apt install libcurl4-openssl-dev`
+1. In the `/opt/Ombi` directory run Ombi `./Ombi`
 1. Verify correct Locale settings as this can prevent Ombi from talking to Plex in some LXC container installs:
-``` env | grep LANG ``` should return ```LANG=en_US.UTF-8```
-``` env | grep LC_ALL``` should return ```LC_ALL=en_US.UTF-8```. You can also try the ```locale``` command. In some systems, setting LC_ALL is all that is necessary. If you need to update your locale, you can do so as follows:
+``` env | grep LANG ``` should return ```LANG=en_US.UTF-8```. ``` env | grep LC_ALL``` should return ```LC_ALL=en_US.UTF-8```. 
+
+You can also try the ```locale``` command. In some systems, setting LC_ALL is all that is necessary.
+If you need to update your locale, you can do so as follows:
 ```
 $ sudo locale-gen "en_US.UTF-8"
 Generating locales...
@@ -216,11 +221,11 @@ Generation complete.
    [Install]
    WantedBy=multi-user.target
    ```
-1. Press <kbd>Ctrl</kbd>+<kbd>X</kbd> then <kbd>y</kbd> to save (assuming you're using nano).
+1. Press <kbd>Ctrl</kbd>+<kbd>x</kbd> then <kbd>y</kbd> to save (assuming you're using nano).
 1. `sudo systemctl daemon-reload`
 1. `sudo systemctl start ombi`
-1. to enable Ombi to run on startup: `sudo systemctl enable ombi.service`
-1. to ensure service is running: `sudo systemctl status ombi`
+1. To enable Ombi to run on startup: `sudo systemctl enable ombi.service`
+1. To ensure the service is running: `systemctl status ombi`
 
 #### Run as upstart service (Ubuntu Pre-15.04)
 > Warning: you should create your own user to run Ombi. Using root is not ideal.
@@ -346,25 +351,26 @@ Generation complete.
 
 ***
 
-# MacOS
+# macOS
 
-1. Download the latest MacOS [release](https://github.com/tidusjar/Ombi/releases) `osx.tar.gz`
-1. Extract to desired location
-1. Rename the extracted folder `ombi`
+1. Download the latest macOS [release](https://github.com/tidusjar/Ombi/releases) `osx.tar.gz`
+1. Extract to the desired location
+1. Rename the extracted folder to `ombi`
 1. Launch Terminal
-1. `cd` to the path of the folder (`cd /Users/“username”/Downloads/ombi`)
-1. Type `./Ombi`. Process will load. 
+1. `cd` to the path of the folder (e.g. `cd /Users/“username”/Downloads/ombi`)
+1. Execute `./Ombi`. Process should load. 
 1. Ombi should now be reachable at localhost:5000
 
-**_Note: macOS Catalina has strengthened the Gatekeeper software. <br>
+**_Note: macOS Catalina has strengthened Gatekeeper. <br>
 As a result, allowing apps from 'unverified' sources is now a hidden option. <br>
-It now requires running `sudo spctl --master-disable` in terminal to allow apps from unverified sources before you will be able to launch Ombi reliably.<br>
-Our preferred deployment method for macOS now, as a result, has to be as a docker container (simply to avoid this as a problem until a more secure and stable solution is discovered)._**
+It requires executing `sudo spctl --master-disable` in Terminal to allow apps from unverified sources before Ombi can be launched reliably.<br>
+Our preferred deployment method for macOS now, as a result, has to be as a Docker container (simply to avoid this as a problem until a more secure and stable solution is discovered)._**
 
 ***
 
 # Docker
 The Ombi team do not currently maintain any Docker containers directly.<br>
+
 However, there are a number of them available, maintained by various members of the community.<br>
 linuxserver.io update their image the most up-to-date, and they have pretty comprehensive instructions for installation. See the page for their image [here](https://hub.docker.com/r/linuxserver/ombi/).<br>
 
