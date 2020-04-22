@@ -5,7 +5,7 @@
 [-Docker Networking](https://github.com/tidusjar/Ombi/wiki/Docker-Containers)<br>
 [-Prerequisites](https://github.com/tidusjar/Ombi/wiki/Prerequisites)<br>
 [-Using a different database](https://github.com/tidusjar/Ombi/wiki/Using-a-different-database)<br>
-[-Migration DB from SQLite to MySQL](https://github.com/tidusjar/Ombi/wiki/Migration-procedure-from-SQLite-to-MySQL-MariaDB)<br>
+[-Migration DB from SQLite to MySQL](https://github.com/tidusjar/Ombi/wiki/Migration-procedure-from-SQLite-to-MySQL-or-MariaDB)<br>
 [-Windows MySQL Instructions](https://github.com/tidusjar/Ombi/wiki/Using-a-different-database-(MySQL)-on-Windows)<br>
 [**Settings**](https://github.com/tidusjar/Ombi/wiki/Settings)<br>
 [-All the *Arrs (Sonarr etc)](https://github.com/tidusjar/Ombi/wiki/Arr-Settings)<br>
