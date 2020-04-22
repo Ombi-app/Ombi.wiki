@@ -457,5 +457,24 @@ Options:
 
 ## 6. F.A.Q.
 
+**When running `pip install mysqlclient` on Windows, I get error messages about Microsoft Visual C ++ 14.0**:
+
+We need to install the Microsoft Visual Building tools to make sure we can download and install dependencies for Python. This can be downloaded [here](https://visualstudio.microsoft.com/thank-you-downloading-visual-studio/?sku=BuildTools&rel=16).
+
+Make sure you use the following config:
+![](https://i.imgur.com/Zh6Jw50.png)
+
+Once installed you probably need to reboot your system for the changes to take effect.
+
+After you have rebooted, try the code again in command prompt:
+```cmd
+C:\> pip install mysqlclient
+```
+
+
+
+
+
+
 [Go Up](#steps)
 
