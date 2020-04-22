@@ -1,14 +1,14 @@
 # Steps
-* 1\. Create database and user in the server MySql/MariaDB
-    * 1.1\. A Single Database
-    * 1.2\. In Multiple DataBases or Servers MySql/MariaDB
-* 2\. Download Script and install dependencies
-* 3\. Create and prepare tables
-* 4\. Data Migration
-    * 4.1\. Data Migration (*Single Database*)
-    * 4.2\. Data Migration (*Multiple DataBases or Servers MySql/MariaDB*)
-* 5\. Help
-* 6\. F.A.Q.
+* 1\. [Create database and user in the server MySql/MariaDB](#1-create-database-and-user-in-the-server-mysqlmariadb)
+    * 1.1\. [A Single Database](#11-a-single-database)
+    * 1.2\. [In Multiple DataBases or Servers MySql/MariaDB](#12-in-multiple-databases-or-servers-mysqlmariadb)
+* 2\. [Download Script and install dependencies](#2-download-script-and-install-dependencies)
+* 3\. [Create and prepare tables](#3-create-and-prepare-tables)
+* 4\. [Data Migration](#4-data-migration)
+    * 4.1\. [Data Migration (*Single Database*)](#41-data-migration-single-database)
+    * 4.2\. [Data Migration (*Multiple DataBases or Servers MySql/MariaDB*)](#42-data-migration-multiple-databases-or-servers-mysqlmariadb)
+* 5\. [Help](#5-help)
+* 6\. [F.A.Q.](#6-faq)
 
 This would be the procedure to migrate the Ombi databases from SQLite to a MySQL/MariaDB server.
 If there is an error you can contact Discour or you can open an incident [here](https://github.com/vsc55/ombi_sqlite_mysql/issues).
