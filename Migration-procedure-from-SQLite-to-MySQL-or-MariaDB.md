@@ -37,6 +37,7 @@ GRANT ALL PRIVILEGES ON `Ombi_External`.* TO 'ombi'@'%' WITH GRANT OPTION;
 ```
 
 _You need to_ `GRANT ALL PRIVILEGES` _for every database you create._
+[Go Up](#steps)
 
 
 ## 2. Download Script and install dependencies
@@ -52,6 +53,8 @@ _You need to_ `GRANT ALL PRIVILEGES` _for every database you create._
     $ emerge -va mysqlclient            # Gentoo
     $ pip install mysqlclient           # Python Pip
     ```
+[Go Up](#steps)
+
 
 ## 3. Create and prepare tables
 1. Update to the latest version of ombi.
@@ -89,6 +92,7 @@ _You need to_ `GRANT ALL PRIVILEGES` _for every database you create._
 6. We access the ombi website to finish generating the missing tables. ExternalDatabase tables are not created until they are first accessed. 
    > **No need to start the wizard, just access the web.**
 7. Stop ombi.
+[Go Up](#steps)
 
 
 ## 4. Data Migration
@@ -168,6 +172,7 @@ Content `migration.json`:
     $
     ```
 2. Start ombi and test if everything works fine.
+[Go Up](#steps)
 
 
 ### 4.2. Data Migration (*Multiple DataBases or Servers MySql/MariaDB*)
@@ -396,6 +401,8 @@ Content `migration.json`:
     ```
 
 3. Start ombi and test if everything works fine.
+[Go Up](#steps)
+
 
 ## 5. Help
 ```bash
@@ -439,5 +446,10 @@ Options:
   --force               Force clear all tables.
   --save_dump           Save all query insert in the file.
 ```
+[Go Up](#steps)
+
 
 ## 6. F.A.Q.
+
+[Go Up](#steps)
+
