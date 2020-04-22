@@ -507,14 +507,14 @@ C:\> pip install mysqlclient
 - [!!] -> userqualityprofiles -> [SQLite (0) / MySQL (20)] = -20
 - Checking  [############################################################] 43/43
 ```
-S: We will have to force the elimination of the data in all the tables of the following mantra.
+S: We will have to force the elimination of the data in all the tables with the parameter `--force` as follows.
 ```bash
 # Single Database:
 $ python ombi_sqlite2mysql.py -c /etc/Ombi --force --host 192.168.1.100 --db Ombi --user ombi --passwd ombi
 ```
 ```bash
 # Multiple DataBases or Servers MySql/MariaDB:
-$ python ombi_sqlite2mysql_multi.py -c /etc/Ombi --force 
+$ python ombi_sqlite2mysql_multi.py -c /etc/Ombi --force
 ```
 
 ---
