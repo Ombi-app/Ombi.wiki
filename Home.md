@@ -7,7 +7,7 @@ Welcome to the Ombi wiki! Please note the wiki is maintained by TidusJar and the
 * [Prerequisites](https://github.com/tidusjar/Ombi/wiki/Prerequisites)<br>
 * [Using a different database](https://github.com/tidusjar/Ombi/wiki/Using-a-different-database)<br>
 * * [_Windows MySQL Instructions_](https://github.com/tidusjar/Ombi/wiki/Using-a-different-database-(MySQL)-on-Windows)
-* * [_Migration procedure from SQLite to MySQL/MariaDB_](https://github.com/tidusjar/Ombi/wiki/Migration-procedure-from-SQLite-to-MySQL-MariaDB)<br>
+* * [_Migration procedure from SQLite to MySQL/MariaDB_](https://github.com/tidusjar/Ombi/wiki/Migration-procedure-from-SQLite-to-MySQL-or-MariaDB)<br>
 <!-- end of the list -->
 [**Settings**](https://github.com/tidusjar/Ombi/wiki/Settings)<br>
 * [All the *Arrs (Sonarr etc)](https://github.com/tidusjar/Ombi/wiki/Arr-Settings)<br>
