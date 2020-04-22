@@ -1,3 +1,4 @@
+# Steps
 * 1\. Create database and user in the server MySql/MariaDB
     * 1.1\. A Single Database
     * 1.2\. In Multiple DataBases or Servers MySql/MariaDB
