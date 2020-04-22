@@ -217,7 +217,7 @@ Content `migration.json`:
         "ExternalDatabase": {
             "Type": "MySQL",
             "ConnectionString": "Server=192.168.1.200;Port=3306;Database=Ombi_External;User=ombi;Password=ombi",
-            "Skip": "True"
+            "Skip": true
         }
     }
     ```
