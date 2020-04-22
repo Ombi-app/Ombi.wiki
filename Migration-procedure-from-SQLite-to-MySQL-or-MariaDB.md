@@ -470,10 +470,54 @@ After you have rebooted, try the code again in command prompt:
 ```cmd
 C:\> pip install mysqlclient
 ```
+
 ---
 
+**P: Errors appear in the verification of the migrated data saying that there is more data in SQLite than in MySQL or vice versa.**
+```bash
+- Running   [############################################################] 9242/9242
+- [!!] -> __efmigrationshistory -> [SQLite (0) / MySQL (41)] = -41
+- [!!] -> applicationconfiguration -> [SQLite (0) / MySQL (3)] = -3
+- [!!] -> aspnetroles -> [SQLite (0) / MySQL (12)] = -12
+- [!!] -> aspnetuserroles -> [SQLite (0) / MySQL (190)] = -190
+- [!!] -> aspnetusers -> [SQLite (0) / MySQL (41)] = -41
+- [!!] -> audit -> [SQLite (0) / MySQL (15)] = -15
+- [!!] -> childrequests -> [SQLite (0) / MySQL (11)] = -11
+- [!!] -> episoderequests -> [SQLite (0) / MySQL (407)] = -407
+- [!!] -> globalsettings -> [SQLite (0) / MySQL (13)] = -13
+- [!!] -> issuecategory -> [SQLite (0) / MySQL (4)] = -4
+- [!!] -> issuecomments -> [SQLite (0) / MySQL (1)] = -1
+- [!!] -> issues -> [SQLite (0) / MySQL (3)] = -3
+- [!!] -> movierequests -> [SQLite (0) / MySQL (198)] = -198
+- [!!] -> notificationtemplates -> [SQLite (0) / MySQL (100)] = -100
+- [!!] -> notificationuserid -> [SQLite (0) / MySQL (2)] = -2
+- [!!] -> plexepisode -> [SQLite (0) / MySQL (2174)] = -2174
+- [!!] -> plexseasonscontent -> [SQLite (0) / MySQL (150)] = -150
+- [!!] -> plexservercontent -> [SQLite (0) / MySQL (349)] = -349
+- [!!] -> radarrcache -> [SQLite (0) / MySQL (270)] = -270
+- [!!] -> recentlyaddedlog -> [SQLite (0) / MySQL (2566)] = -2566
+- [!!] -> requestlog -> [SQLite (0) / MySQL (247)] = -247
+- [!!] -> requestqueue -> [SQLite (0) / MySQL (6)] = -6
+- [!!] -> requestsubscription -> [SQLite (0) / MySQL (18)] = -18
+- [!!] -> seasonrequests -> [SQLite (0) / MySQL (28)] = -28
+- [!!] -> sonarrcache -> [SQLite (0) / MySQL (43)] = -43
+- [!!] -> sonarrepisodecache -> [SQLite (0) / MySQL (2194)] = -2194
+- [!!] -> tvrequests -> [SQLite (0) / MySQL (11)] = -11
+- [!!] -> usernotificationpreferences -> [SQLite (0) / MySQL (125)] = -125
+- [!!] -> userqualityprofiles -> [SQLite (0) / MySQL (20)] = -20
+- Checking  [############################################################] 43/43
+```
+S: We will have to force the elimination of the data in all the tables of the following mantra.
+```bash
+# Single Database:
+$ python ombi_sqlite2mysql.py -c /etc/Ombi --force --host 192.168.1.100 --db Ombi --user ombi --passwd ombi
+```
+```bash
+# Multiple DataBases or Servers MySql/MariaDB:
+$ python ombi_sqlite2mysql_multi.py -c /etc/Ombi --force 
+```
 
-
+---
 
 
 [Go Up](#steps)
