@@ -59,4 +59,4 @@ You can also point all of them at the same database, as each table has a unique 
 ***
 
 # Migration procedure
-This information has been moved to the next page: [Migration procedure from SQLite to MySQL/MariaDB](https://github.com/tidusjar/Ombi/wiki/Migration-procedure-from-SQLite-to-MySQL-MariaDB)<br>
+This information has been moved to the next page: [Migration procedure from SQLite to MySQL/MariaDB](https://github.com/tidusjar/Ombi/wiki/Migration-procedure-from-SQLite-to-MySQL-or-MariaDB)<br>
