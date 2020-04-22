@@ -13,18 +13,18 @@ This would be the procedure to migrate the Ombi databases from SQLite to a MySQL
 If there is an error you can contact Discour or you can open an incident [here](https://github.com/vsc55/ombi_sqlite_mysql/issues).
 
 
-# 1. Create database and user in the server MySql/MariaDB
+## 1. Create database and user in the server MySql/MariaDB
 
 On the MySQL/MariaDB server we will create the database and the user that we will use later.
 
-## 1.1. A Single Database
+### 1.1. A Single Database
 ```mysql
 CREATE DATABASE IF NOT EXISTS `Ombi` DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_bin;
 CREATE USER 'ombi'@'%' IDENTIFIED BY 'ombi';
 GRANT ALL PRIVILEGES ON `Ombi`.* TO 'ombi'@'%' WITH GRANT OPTION;
 ```
 
-## 1.2. In Multiple DataBases or Servers MySql/MariaDB
+### 1.2. In Multiple DataBases or Servers MySql/MariaDB
 ```mysql
 CREATE DATABASE IF NOT EXISTS `Ombi` DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_bin;
 CREATE DATABASE IF NOT EXISTS `Ombi_Settings` DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_bin;
@@ -38,7 +38,7 @@ GRANT ALL PRIVILEGES ON `Ombi_External`.* TO 'ombi'@'%' WITH GRANT OPTION;
 _You need to_ `GRANT ALL PRIVILEGES` _for every database you create._
 
 
-# 2. Download Script and install dependencies
+## 2. Download Script and install dependencies
 1. Download the script.
     ```bash
     $ git clone https://github.com/vsc55/ombi_sqlite_mysql.git ombi_sqlite_mysql
@@ -52,7 +52,7 @@ _You need to_ `GRANT ALL PRIVILEGES` _for every database you create._
     $ pip install mysqlclient           # Python Pip
     ```
 
-# 3. Create and prepare tables
+## 3. Create and prepare tables
 1. Update to the latest version of ombi.
 2. Stop ombi
 3. Create or Modify `database.json` to use mysql.
@@ -90,8 +90,8 @@ _You need to_ `GRANT ALL PRIVILEGES` _for every database you create._
 7. Stop ombi.
 
 
-# 4. Data Migration
-## 4.1. Data Migration (*Single Database*)
+## 4. Data Migration
+### 4.1. Data Migration (*Single Database*)
 > For data migration we will need the file `migration.json` that contains the locations of the SQLite databases.
 > 
 > If this file does not exist, it will be created and will search the databases in the folder specified with the parameter `--config`.
@@ -169,7 +169,7 @@ Content `migration.json`:
 2. Start ombi and test if everything works fine.
 
 
-## 4.2. Data Migration (*Multiple DataBases or Servers MySql/MariaDB*)
+### 4.2. Data Migration (*Multiple DataBases or Servers MySql/MariaDB*)
 > For data migration to multiple databases or servers we will need the file **"database_multi.json"** that contains the locations of the servers where we are going to export the data.
 
 1. To create the file **"database_multi.json"** we will use the file **"database.json"** so we will only have to rename it.
@@ -396,7 +396,7 @@ Content `migration.json`:
 
 3. Start ombi and test if everything works fine.
 
-# 5. Help
+## 5. Help
 ```bash
 $ python ombi_sqlite2mysql.py -h
 Migration tool from SQLite to MySql/MariaDB for ombi (3.0.4) By VSC55
@@ -439,4 +439,4 @@ Options:
   --save_dump           Save all query insert in the file.
 ```
 
-# 6. F.A.Q.
+## 6. F.A.Q.
