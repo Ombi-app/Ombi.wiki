@@ -58,7 +58,20 @@ You can also point all of them at the same database, as each table has a unique 
 
 ***
 
-## Create database and user in the server MySql/MariaDB
+# Migration procedure
+* 1\.   Create database and user in the server MySql/MariaDB
+* 2\.   Download Script and install dependencies
+* 3\.   Create and prepare tables
+* 4\.   Data Migration
+    * 4.1\. Data Migration (*Single Database*)
+    * 4.2\. Data Migration (*Multiple DataBases or Servers MySql/MariaDB*)
+* 5\.   Help
+
+This would be the procedure to migrate the Ombi databases from SQLite to a MySQL/MariaDB server.
+If there is an error you can contact Discour or you can open an incident [here](https://github.com/vsc55/ombi_sqlite_mysql/issues).
+
+
+## 1. Create database and user in the server MySql/MariaDB
 
 On the MySQL/MariaDB server we will create the database and the user that we will use later.
 
@@ -82,35 +95,32 @@ GRANT ALL PRIVILEGES ON `Ombi_External`.* TO 'ombi'@'%' WITH GRANT OPTION;
 
 _You need to_ `GRANT ALL PRIVILEGES` _for every database you create._
 
-## Migrating databases
-This would be the procedure to migrate the Ombi databases from SQLite to a MySQL/MariaDB server.
-If there is an error you can contact Discour or you can open an incident [here](https://github.com/vsc55/ombi_sqlite_mysql/issues).
 
-### Download Script and install dependencies
+## 2. Download Script and install dependencies
 1. Download the script.
-```bash
-$ git clone https://github.com/vsc55/ombi_sqlite_mysql.git ombi_sqlite_mysql
-$ cd ombi_sqlite_mysql
-$ chmod +x *.py
-```
+    ```bash
+    $ git clone https://github.com/vsc55/ombi_sqlite_mysql.git ombi_sqlite_mysql
+    $ cd ombi_sqlite_mysql
+    $ chmod +x *.py
+    ```
 2. Install the dependencies according to the operating system we use.
-```bash
-$ apt-get install python-mysqldb    # Debian/Ubuntu
-$ emerge -va mysqlclient            # Gentoo
-$ pip install mysqlclient           # Python Pip
-```
+    ```bash
+    $ apt-get install python-mysqldb    # Debian/Ubuntu
+    $ emerge -va mysqlclient            # Gentoo
+    $ pip install mysqlclient           # Python Pip
+    ```
 
-### Create and prepare tables
+## 3. Create and prepare tables
 1. Update to the latest version of ombi.
 2. Stop ombi
 3. Create or Modify `database.json` to use mysql.
-```bash
-$ python2 ombi_sqlite2mysql.py -c /etc/Ombi --only_db_json --host 192.168.1.100 --db Ombi --user ombi --passwd ombi
-Migration tool from SQLite to MySql/MariaDB for ombi (3.0.2) By VSC55
+    ```bash
+    $ python2 ombi_sqlite2mysql.py -c /etc/Ombi --only_db_json --host 192.168.1.100 --db Ombi --user ombi --passwd ombi
+    Migration tool from SQLite to MySql/MariaDB for ombi (3.0.2) By VSC55
 
-Generate file "database.json":
-- Saving in (/etc/Ombi/database.json)... [✓]
-```
+    Generate file "database.json":
+    - Saving in (/etc/Ombi/database.json)... [✓]
+    ```
 4. **Only if we are going to use *Multiple DataBases* or *Multiple Servers*.**
 
    To be able to use multiple servers or databases we will need to manually edit **database.json**.
@@ -137,7 +147,9 @@ Generate file "database.json":
    > **No need to start the wizard, just access the web.**
 7. Stop ombi.
 
-## Data Migration (*Single Database*)
+
+### 4. Data Migration
+### 4.1. Data Migration (*Single Database*)
 > For data migration we will need the file `migration.json` that contains the locations of the SQLite databases.
 > 
 > If this file does not exist, it will be created and will search the databases in the folder specified with the parameter `--config`.
@@ -169,53 +181,53 @@ Content `migration.json`:
 ```
 
 1. Start data migration.
-The script will empty the tables from the MySQL/MariaDB database and automatically migrate the data from SQLite to MySQL/MariaDB.
-```bash
-$ python2 ombi_sqlite2mysql.py -c /etc/Ombi --host 192.168.1.100 --db Ombi --user ombi --passwd ombi
-Migration tool from SQLite to MySql/MariaDB for ombi (3.0.2) By VSC55
+    > The script will empty the tables from the MySQL/MariaDB database and automatically migrate the data from SQLite to MySQL/MariaDB.
+    ```bash
+    $ python2 ombi_sqlite2mysql.py -c /etc/Ombi --host 192.168.1.100 --db Ombi --user ombi --passwd ombi
+    Migration tool from SQLite to MySql/MariaDB for ombi (3.0.2) By VSC55
 
-Generate file "migration.json":
-- Saving in (/etc/Ombi/migration.json)... [✓]
+    Generate file "migration.json":
+    - Saving in (/etc/Ombi/migration.json)... [✓]
 
-Generate file "database.json":
-- Saving in (/etc/Ombi/database.json)... [✓]
+    Generate file "database.json":
+    - Saving in (/etc/Ombi/database.json)... [✓]
 
-MySQL > Connecting... [✓]
-Check migration.json:
-- SettingsDatabase [SQLite >> Migrate]
-- OmbiDatabase [SQLite >> Migrate]
-- ExternalDatabase [SQLite >> Migrate]
+    MySQL > Connecting... [✓]
+    Check migration.json:
+    - SettingsDatabase [SQLite >> Migrate]
+    - OmbiDatabase [SQLite >> Migrate]
+    - ExternalDatabase [SQLite >> Migrate]
 
-Dump SQLite:
-- SettingsDatabase  [############################################################] 27/27
-- OmbiDatabase      [############################################################] 117106/117106
-- ExternalDatabase  [############################################################] 574/574
+    Dump SQLite:
+    - SettingsDatabase  [############################################################] 27/27
+    - OmbiDatabase      [############################################################] 117106/117106
+    - ExternalDatabase  [############################################################] 574/574
 
-Start clean tables:
-- [CLEAN ] -> ApplicationConfiguration -> rows: 3
-- [CLEAN ] -> AspNetRoles -> rows: 12
-- [CLEAN ] -> AspNetUserRoles -> rows: 18
-- [CLEAN ] -> AspNetUsers -> rows: 6
-- [CLEAN ] -> GlobalSettings -> rows: 12
-- [CLEAN ] -> NotificationTemplates -> rows: 90
-- [BACKUP] -> __EFMigrationsHistory
-- [SKIP  ] -> __EFMigrationsHistory -> rows: 3
+    Start clean tables:
+    - [CLEAN ] -> ApplicationConfiguration -> rows: 3
+    - [CLEAN ] -> AspNetRoles -> rows: 12
+    - [CLEAN ] -> AspNetUserRoles -> rows: 18
+    - [CLEAN ] -> AspNetUsers -> rows: 6
+    - [CLEAN ] -> GlobalSettings -> rows: 12
+    - [CLEAN ] -> NotificationTemplates -> rows: 90
+    - [BACKUP] -> __EFMigrationsHistory
+    - [SKIP  ] -> __EFMigrationsHistory -> rows: 3
 
-- Running   [############################################################] 8/8
-Clean tables [✓]
+    - Running   [############################################################] 8/8
+    Clean tables [✓]
 
-Start Migration:
-- Preparing [############################################################] 117716/117716
-- Running   [############################################################] 117641/117641
-- Checking  [############################################################] 43/43
+    Start Migration:
+    - Preparing [############################################################] 117716/117716
+    - Running   [############################################################] 117641/117641
+    - Checking  [############################################################] 43/43
 
-MySQL > Disconnecting... [✓]
-$
-```
+    MySQL > Disconnecting... [✓]
+    $
+    ```
 2. Start ombi and test if everything works fine.
 
 
-### Data Migration (*Multiple DataBases or Servers MySql/MariaDB*)
+### 4.2. Data Migration (*Multiple DataBases or Servers MySql/MariaDB*)
 > For data migration to multiple databases or servers we will need the file **"database_multi.json"** that contains the locations of the servers where we are going to export the data.
 
 1. To create the file **"database_multi.json"** we will use the file **"database.json"** so we will only have to rename it.
@@ -274,7 +286,7 @@ $
         "ExternalDatabase": {
             "Type": "MySQL",
             "ConnectionString": "Server=192.168.1.100;Port=3306;Database=Ombi_External;User=ombi;Password=ombi"
-        }
+        },
         "OmbiDatabase": {
             "Type": "MySQL",
             "ConnectionString": "Server=192.168.1.200;Port=3306;Database=Ombi;User=ombi;Password=ombi"
@@ -442,8 +454,7 @@ $
 
 3. Start ombi and test if everything works fine.
 
-
-### Help
+## 5. Help
 ```bash
 $ python ombi_sqlite2mysql.py -h
 Migration tool from SQLite to MySql/MariaDB for ombi (3.0.4) By VSC55
