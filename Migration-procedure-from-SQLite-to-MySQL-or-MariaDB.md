@@ -91,6 +91,7 @@ _You need to_ `GRANT ALL PRIVILEGES` _for every database you create._
     ```
 
    And we need to create **database_multi.json**
+```json
 $ vi database_multi.json
     {
         "OmbiDatabase": {
