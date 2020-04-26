@@ -73,7 +73,25 @@ _You need to_ `GRANT ALL PRIVILEGES` _for every database you create._
 
    To be able to use multiple servers or databases we will need to manually edit **database.json**.
     ```json
-    $ vi database_multi.json
+    $ vi database.json
+    {
+        "OmbiDatabase": {
+            "Type": "MySQL",
+            "ConnectionString": "Server=192.168.1.100;Port=3306;Database=Ombi;User=ombi;Password=ombi"
+        },
+        "SettingsDatabase": {
+            "Type": "MySQL",
+            "ConnectionString": "Server=192.168.1.100;Port=3306;Database=Ombi_Settings;User=ombi;Password=ombi"
+        },
+        "ExternalDatabase": {
+            "Type": "MySQL",
+            "ConnectionString": "Server=192.168.1.200;Port=3306;Database=Ombi_External;User=ombi;Password=ombi"
+        }
+    }
+    ```
+
+   And we need to create **database_multi.json**
+$ vi database_multi.json
     {
         "OmbiDatabase": {
             "Type": "MySQL",
