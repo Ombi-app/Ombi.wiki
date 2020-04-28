@@ -33,6 +33,7 @@ Welcome to the Ombi wiki! Please note the wiki is maintained by TidusJar and the
 * [Pushover](https://github.com/tidusjar/Ombi/wiki/Pushover-Notification-Settings)<br> 
 * [Slack](https://github.com/tidusjar/Ombi/wiki/Slack-Notification-Settings)<br> 
 * [Telegram](https://github.com/tidusjar/Ombi/wiki/Telegram-Notifications)<br> 
+* [Whatsapp/Twilio](https://github.com/tidusjar/Ombi/wiki/twilio)<br> 
 * [Notification Variables](https://github.com/tidusjar/Ombi/wiki/Notification-Template-Variables)
 <!-- end of the list -->
 **Information**<br> 
