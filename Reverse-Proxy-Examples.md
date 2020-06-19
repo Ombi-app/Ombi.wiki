@@ -3,6 +3,8 @@
 > If you're using a **subdomain** (ombi.example.com), replace all instances of **_/ombi_** with **_/_**, and remove the first _location_ block.
 <br>
 
+[v4 Reverse Proxy (WIP)](https://github.com/tidusjar/Ombi/wiki/Reverse-Proxy-v4)<br>
+
 Server type:<br>
 * [Nginx](https://github.com/tidusjar/Ombi/wiki/Reverse-Proxy-Examples#nginx)
   * [Nginx with subdomain](https://github.com/tidusjar/Ombi/wiki/Reverse-Proxy-Examples#nginx-with-subdomain)
