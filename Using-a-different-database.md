@@ -78,6 +78,7 @@ _It is recommended to use separate databases for each, as it is much easier to d
 ## Create database and user in the server MySql/MariaDB
 
 On the MySQL/MariaDB server we will create the database and the user that we will use later.
+_You need to_ `GRANT ALL PRIVILEGES` _for every database you create._
 
 ### A Single Database
 ```mysql
@@ -97,7 +98,6 @@ GRANT ALL PRIVILEGES ON `Ombi_Settings`.* TO 'ombi'@'%' WITH GRANT OPTION;
 GRANT ALL PRIVILEGES ON `Ombi_External`.* TO 'ombi'@'%' WITH GRANT OPTION;
 ```
 
-_You need to_ `GRANT ALL PRIVILEGES` _for every database you create._
 ***
 
 So long as your `database.json` exists and connects to a mysql server, and the databases and user exists, restarting ombi should generate the tables and start up ombi like it would normally.
