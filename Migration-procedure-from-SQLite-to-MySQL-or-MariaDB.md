@@ -1,3 +1,5 @@
+_This guide assumes you already have [MySQL/MariaDB](https://github.com/tidusjar/Ombi/wiki/Using-a-different-database) working with ombi._
+
 # Steps
 * 1\. [Download Script and install dependencies](#1-download-script-and-install-dependencies)
 * 2\. [Create and prepare tables](#2-create-and-prepare-tables)
