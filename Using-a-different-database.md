@@ -80,6 +80,8 @@ _It is recommended to use separate databases for each, as it is much easier to d
 On the MySQL/MariaDB server we will create the database and the user that we will use later.<br>
 _You need to_ `GRANT ALL PRIVILEGES` _for every database you create._
 
+This is done in the mysql console.
+
 ### A Single Database
 ```mysql
 CREATE DATABASE IF NOT EXISTS `Ombi` DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_bin;
