@@ -53,7 +53,29 @@ You can also point all of them at the same database, as each table has a unique 
   }
 }
 ```
+## Create database and user in the server MySql/MariaDB
 
+On the MySQL/MariaDB server we will create the database and the user that we will use later.
+
+### A Single Database
+```mysql
+CREATE DATABASE IF NOT EXISTS `Ombi` DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_bin;
+CREATE USER 'ombi'@'%' IDENTIFIED BY 'ombi';
+GRANT ALL PRIVILEGES ON `Ombi`.* TO 'ombi'@'%' WITH GRANT OPTION;
+```
+
+### In Multiple DataBases or Servers MySql/MariaDB
+```mysql
+CREATE DATABASE IF NOT EXISTS `Ombi` DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_bin;
+CREATE DATABASE IF NOT EXISTS `Ombi_Settings` DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_bin;
+CREATE DATABASE IF NOT EXISTS `Ombi_External` DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_bin;
+CREATE USER 'ombi'@'%' IDENTIFIED BY 'ombi';
+GRANT ALL PRIVILEGES ON `Ombi`.* TO 'ombi'@'%' WITH GRANT OPTION;
+GRANT ALL PRIVILEGES ON `Ombi_Settings`.* TO 'ombi'@'%' WITH GRANT OPTION;
+GRANT ALL PRIVILEGES ON `Ombi_External`.* TO 'ombi'@'%' WITH GRANT OPTION;
+```
+
+_You need to_ `GRANT ALL PRIVILEGES` _for every database you create._
 ***
 
 # Migration procedure
