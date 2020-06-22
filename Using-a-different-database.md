@@ -56,7 +56,7 @@ You can also point all of them at the same database, as each table has a unique 
 ```
 _The above example shows using a single mysql "ombi" database for all ombi databases._
 
-_It is recommended to use separate databases for each, as it is much easier to drop a database then to drop specific tables._
+_It is recommended to use separate databases for each, as it is much easier to drop a database than to drop specific tables._
 
 **Multiple Databases**
 ```json
