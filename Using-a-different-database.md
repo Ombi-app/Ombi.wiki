@@ -100,5 +100,10 @@ GRANT ALL PRIVILEGES ON `Ombi_External`.* TO 'ombi'@'%' WITH GRANT OPTION;
 _You need to_ `GRANT ALL PRIVILEGES` _for every database you create._
 ***
 
-# Migration procedure
-This information has been moved to the next page: [Migration procedure from SQLite to MySQL/MariaDB](https://github.com/tidusjar/Ombi/wiki/Migration-procedure-from-SQLite-to-MySQL-or-MariaDB)<br>
+So long as your `database.json` exists and connects to a mysql server, and the databases and user exists, restarting ombi should generate the tables and start up ombi like it would normally.
+
+_This will not migrate any existing settings._
+
+You effectively have a clean ombi install.
+
+**You can migrate the existing sqlite databses to mysql if you choose by following the [Migration Guide](https://github.com/tidusjar/Ombi/wiki/Migration-procedure-from-SQLite-to-MySQL-or-MariaDB)**
