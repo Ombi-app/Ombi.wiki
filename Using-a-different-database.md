@@ -77,7 +77,7 @@ _It is recommended to use separate databases for each, as it is much easier to d
 ```
 ## Create database and user in the server MySql/MariaDB
 
-On the MySQL/MariaDB server we will create the database and the user that we will use later.
+On the MySQL/MariaDB server we will create the database and the user that we will use later.<br>
 _You need to_ `GRANT ALL PRIVILEGES` _for every database you create._
 
 ### A Single Database
