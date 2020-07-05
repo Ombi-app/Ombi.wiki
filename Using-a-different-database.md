@@ -67,11 +67,11 @@ _It is recommended to use separate databases for each, as it is much easier to d
   },
   "SettingsDatabase": {
     "Type": "MySQL",
-    "ConnectionString": "Server=192.168.1.7;Database=OmbiSettings;User=ombi"
+    "ConnectionString": "Server=192.168.1.7;Database=Ombi_Settings;User=ombi"
   },
   "ExternalDatabase": {
     "Type": "MySQL",
-    "ConnectionString": "Server=192.168.1.7;Database=OmbiExternal;User=ombi"
+    "ConnectionString": "Server=192.168.1.7;Database=Ombi_External;User=ombi"
   }
 }
 ```
