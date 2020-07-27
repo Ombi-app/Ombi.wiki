@@ -51,6 +51,17 @@ location /swagger {
 ## Subdirectory Configuration
 This is an NGINX reverse proxy configuration that **DOES** use baseurl. This has been tested both from a localhost redirect as well as through a router from a DMZ machine on Unbuntu 18.04.
 
+The advantage of this configuration is that it allows for a single certificate to provide ssl services for many different web apps.
+
+    e.g.
+    www.somedomain.com/ombi
+    www.somedomain.com/sonarr
+    www.somedomain.com/radarr
+
+You would only need to install/support a certificate for **www.somedomain.com**.
+
+**Important note that you should use extreme care when exposing services to the internet**
+
 This configuration is if you want to run a subdirectory configuration. Note, Ombi must be started with the _--basurl /ombi_ option
 
 ### Location Block
