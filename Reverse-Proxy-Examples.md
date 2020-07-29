@@ -13,6 +13,8 @@ Server type:<br>
   * [IIS with subdirectory](https://github.com/tidusjar/Ombi/wiki/Reverse-Proxy-Examples#iis-with-subdirectory)
   * [IIS with subdomain](https://github.com/tidusjar/Ombi/wiki/Reverse-Proxy-Examples#iis-with-subdomain)
 * [Caddy](https://github.com/tidusjar/Ombi/wiki/Reverse-Proxy-Examples#caddy)
+  * [Caddy with subdirectory](https://github.com/tidusjar/Ombi/wiki/Reverse-Proxy-Examples#subdirectory)
+  * [Caddy with subdomain](https://github.com/tidusjar/Ombi/wiki/Reverse-Proxy-Examples#subdomain)
 * [Traefik](https://github.com/tidusjar/Ombi/wiki/Reverse-Proxy-Examples#traefik)
   * [Traefik with subdirectory](https://github.com/tidusjar/Ombi/wiki/Reverse-Proxy-Examples#traefik-with-subdirectory)
   * [Traefik with subdomain](https://github.com/tidusjar/Ombi/wiki/Reverse-Proxy-Examples#traefik-with-subdomain)
@@ -247,13 +249,6 @@ You can find Caddy [here](https://caddyserver.com/), and their docs can be found
 An official docker image can be found [here](https://hub.docker.com/r/abiosoft/caddy/).<br> Otherwise you can direct install using a binary found [here](https://github.com/caddyserver/caddy/releases).
 _**Note:** The official binaries and Docker image do not include any of the DNS plugins required for wildcard certificates or DNS verification instead of port 80 verification. If your connection blocks port 80, you will need to build your own binary or image to include these._
 
-### Subdomain
-```   
-ombi.yourdomain.tld {
-    reverse_proxy 127.0.0.1:5000
-  }
-```
-
 ### Subdirectory
 ```
 your.domain.tld {
@@ -261,6 +256,13 @@ your.domain.tld {
         reverse_proxy 127.0.0.1
     }
 }
+```
+
+### Subdomain
+```   
+ombi.yourdomain.tld {
+    reverse_proxy 127.0.0.1:5000
+  }
 ```
 
 ## **Traefik:**
