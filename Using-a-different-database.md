@@ -1,5 +1,5 @@
 Ombi supports multiple database types.<br>
-The way this works is that Ombi looks for a `database.json` file in the installation directory (or, if you specified a `Storage Path` at startup, in that location e.g. AppData). If the file is not found then Ombi falls back to the default SQLite database.
+The way this works is that Ombi looks for a `database.json` file in the installation directory (or, if you specified a `Storage Path` at startup, in that location e.g. AppData). If the file is not found then Ombi falls back to the default, with SQLite databases in the Ombi directory.
 
 The `database.json` file need to look like the below example (replacing usernames, passwords, and server addresses to match your own mysql server as needed).
 
