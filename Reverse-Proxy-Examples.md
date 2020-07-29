@@ -242,15 +242,25 @@ IIS admin -> Application Request Routing Cache -> Server Proxy Settings, tick "E
 ***
 
 ## **Caddy:**
-Caddy is a lightweight web server ideal for reverse proxy deployments.<br>
-You can find Caddy [here](https://caddyserver.com/), and their getting started guide [here](https://caddyserver.com/tutorial).<br>
-If you'd like a docker image with Let's Encrypt and Caddy already configured to play nicely, then one recommended by the community is [abiosoft/caddy](https://hub.docker.com/r/abiosoft/caddy/).<br>
-_**Note:** the abiosoft image does not include any of the DNS plugins needed for wildcard certificates or DNS verification instead of port 80 verification. If your connection blocks port 80, this image will not work for you out of the box._
+Caddy 2 is a powerful, enterprise-ready, open source web server with automatic HTTPS written in Go.<br>
+You can find Caddy [here](https://caddyserver.com/), and their docs can be found [here](https://caddyserver.com/docs/).<br>
+An official docker image can be found [here](https://hub.docker.com/r/abiosoft/caddy/).<br> Otherwise you can direct install using a binary found [here](https://github.com/caddyserver/caddy/releases).
+_**Note:** The official binaries and Docker image do not include any of the DNS plugins required for wildcard certificates or DNS verification instead of port 80 verification. If your connection blocks port 80, you will need to build your own binary or image to include these._
 
+### Subdomain
 ```   
-proxy /ombi 127.0.0.1:5000 {
-  transparent
+ombi.yourdomain.tld {
+    reverse_proxy 127.0.0.1:5000
   }
+```
+
+### Subdirectory
+```
+your.domain.tld {
+    route /ombi* {
+        reverse_proxy 127.0.0.1
+    }
+}
 ```
 
 ## **Traefik:**
