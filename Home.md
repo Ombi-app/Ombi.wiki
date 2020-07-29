@@ -1,5 +1,4 @@
 Welcome to the Ombi wiki! Please note the wiki is maintained by TidusJar and the community.<br><br>
-[**Home**](https://github.com/tidusjar/Ombi/wiki)<br>
 [**FAQ**](https://github.com/tidusjar/Ombi/wiki/FAQ)<br>
 [Syncing Tautulli/Ombi users](https://github.com/tidusjar/Ombi/wiki/Ombi-&-Tautulli)<br>
 [**Installation Guide**](https://github.com/tidusjar/Ombi/wiki/Installation)<BR>
