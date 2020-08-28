@@ -10,7 +10,7 @@ Server type:<br>
   * [Nginx with subdomain](https://github.com/tidusjar/Ombi/wiki/Reverse-Proxy-Examples#nginx-with-subdomain)
 * [Apache](https://github.com/tidusjar/Ombi/wiki/Reverse-Proxy-Examples#apache)
 * [IIS](https://github.com/tidusjar/Ombi/wiki/Reverse-Proxy-Examples#iis)
-  * [IIS with subdirectory](https://github.com/tidusjar/Ombi/wiki/Reverse-Proxy-Examples#iis-with-subdirectory)
+  * [IIS with subdirectory](https://github.com/tidusjar/Ombi/wiki/Reverse-Proxy-Examples#iis-with-subfolder)
   * [IIS with subdomain](https://github.com/tidusjar/Ombi/wiki/Reverse-Proxy-Examples#iis-with-subdomain)
 * [Caddy](https://github.com/tidusjar/Ombi/wiki/Reverse-Proxy-Examples#caddy)
   * [Caddy with subdirectory](https://github.com/tidusjar/Ombi/wiki/Reverse-Proxy-Examples#subdirectory)
