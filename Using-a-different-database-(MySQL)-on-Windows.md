@@ -75,8 +75,8 @@ Enter the following code in the Query 1 text section:
 
 ```mysql
 CREATE DATABASE IF NOT EXISTS `Ombi` DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_bin;
-CREATE DATABASE IF NOT EXISTS `OmbiSettings` DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_bin;
-CREATE DATABASE IF NOT EXISTS `OmbiExternal` DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_bin;
+CREATE DATABASE IF NOT EXISTS `Ombi_Settings` DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_bin;
+CREATE DATABASE IF NOT EXISTS `Ombi_External` DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_bin;
 CREATE USER 'ombi'@'%' IDENTIFIED BY 'ombi';
 GRANT ALL PRIVILEGES ON `Ombi`.* TO 'ombi'@'%' WITH GRANT OPTION;
 GRANT ALL PRIVILEGES ON `OmbiSettings`.* TO 'ombi'@'%' WITH GRANT OPTION;
@@ -115,11 +115,11 @@ Once you have opened Notepad++ make a new file and we are gonna copy the followi
   },
   "SettingsDatabase": {
     "Type": "MySQL",
-    "ConnectionString": "Server=localhost;Port=3306;Database=OmbiSettings;User=ombi;Password=ombi"
+    "ConnectionString": "Server=localhost;Port=3306;Database=Ombi_Settings;User=ombi;Password=ombi"
   },
   "ExternalDatabase": {
     "Type": "MySQL",
-    "ConnectionString": "Server=localhost;Port=3306;Database=OmbiExternal;User=ombi;Password=ombi"
+    "ConnectionString": "Server=localhost;Port=3306;Database=Ombi_External;User=ombi;Password=ombi"
   }
 }
 ```
@@ -182,11 +182,11 @@ Now we'll need to create a one more file which also needs to saved in the Ombi d
   },
   "SettingsDatabase": {
     "Type": "MySQL",
-    "ConnectionString": "Server=localhost;Port=3306;Database=OmbiSettings;User=ombi;Password=ombi"
+    "ConnectionString": "Server=localhost;Port=3306;Database=Ombi_Settings;User=ombi;Password=ombi"
   },
   "ExternalDatabase": {
     "Type": "MySQL",
-    "ConnectionString": "Server=localhost;Port=3306;Database=OmbiExternal;User=ombi;Password=ombi"
+    "ConnectionString": "Server=localhost;Port=3306;Database=Ombi_External;User=ombi;Password=ombi"
   }
 }
 ```
