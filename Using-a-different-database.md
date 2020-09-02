@@ -7,7 +7,7 @@ The `database.json` file need to look like the below example (replacing username
 {
     "OmbiDatabase": {
         "Type":"MySQL",
-        "ConnectionString":"Server=192.168.1.7;Database=Ombi;User=ombi"
+        "ConnectionString":"Server=192.168.1.7;Port=3306;Database=Ombi;User=ombi;Password=ombi"
     },
     "SettingsDatabase": {
         "Type":"sqlite",
@@ -42,15 +42,15 @@ You can also point all of them at the same database, as each table has a unique 
 {
   "OmbiDatabase": {
     "Type": "MySQL",
-    "ConnectionString": "Server=192.168.1.7;Database=ombi;User=ombi"
+    "ConnectionString": "Server=localhost;Port=3306;Database=Ombi;User=ombi;Password=ombi"
   },
   "SettingsDatabase": {
     "Type": "MySQL",
-    "ConnectionString": "Server=192.168.1.7;Database=ombi;User=ombi"
+    "ConnectionString": "Server=localhost;Port=3306;Database=Ombi;User=ombi;Password=ombi"
   },
   "ExternalDatabase": {
     "Type": "MySQL",
-    "ConnectionString": "Server=192.168.1.7;Database=ombi;User=ombi"
+    "ConnectionString": "Server=localhost;Port=3306;Database=Ombi;User=ombi;Password=ombi"
   }
 }
 ```
@@ -63,15 +63,15 @@ _It is recommended to use separate databases for each, as it is much easier to d
 {
   "OmbiDatabase": {
     "Type": "MySQL",
-    "ConnectionString": "Server=192.168.1.7;Database=Ombi;User=ombi"
+    "ConnectionString": "Server=localhost;Port=3306;Database=Ombi;User=ombi;Password=ombi"
   },
   "SettingsDatabase": {
     "Type": "MySQL",
-    "ConnectionString": "Server=192.168.1.7;Database=Ombi_Settings;User=ombi"
+    "ConnectionString": "Server=localhost;Port=3306;Database=Ombi_Settings;User=ombi;Password=ombi"
   },
   "ExternalDatabase": {
     "Type": "MySQL",
-    "ConnectionString": "Server=192.168.1.7;Database=Ombi_External;User=ombi"
+    "ConnectionString": "Server=localhost;Port=3306;Database=Ombi_External;User=ombi;Password=ombi"
   }
 }
 ```
