@@ -83,7 +83,7 @@ If there is an error you can contact Discord or you can open an incident [here](
     > The example above will export the **"OmbiDatabase"** and **"SettingsDatabase"** databases to server **"192.168.0.100"** but to different databases on the same server, while the **"ExternalDatabase"** database will be sent to server **"192.168.1.200"**.
 5. Start ombi and wait for it to create the tables.
 6. We access the ombi website to finish generating the missing tables. ExternalDatabase tables are not created until they are first accessed. 
-   > **No need to start the wizard, just access the web.**
+   > **No need to start the wizard, just access the web (if possible in a private window to avoid problems with cookies and browser cache).**
 7. Stop ombi.
 
 [Go Up](#steps)
