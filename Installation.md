@@ -17,6 +17,7 @@ For notes to consider when migrating an existing install rather than starting fr
         * [upstart service (ubuntu pre 15.04)](https://github.com/tidusjar/Ombi/wiki/Installation#run-as-upstart-service-ubuntu-pre-1504)
 * [**MacOS**](https://github.com/tidusjar/Ombi/wiki/Installation#macos)
 * [**Docker**](https://github.com/tidusjar/Ombi/wiki/Installation#docker)
+* [**Helm**](https://github.com/tidusjar/Ombi/wiki/Installation#helm)
 
 ***
 
@@ -375,3 +376,11 @@ However, there are a number of them available, maintained by various members of 
 linuxserver.io update their image the most up-to-date, and they have pretty comprehensive instructions for installation. See the page for their image [here](https://hub.docker.com/r/linuxserver/ombi/).<br>
 
 If you are considering running Ombi in a container, and are unfamiliar with how Docker works, please see [Things to consider with Docker](https://github.com/tidusjar/Ombi/wiki/Docker-Containers) to (hopefully) help clear up some things with how networking and access works with a Docker system.
+
+***
+
+# Helm
+The Ombi team does not currently maintain a helm chart directly.<br>
+
+A popular helm chart is maintained by the guys over at [k8s@home](https://github.com/k8s-at-home/charts).<br>
+Installation, upgrade, and removal docs are all on the [artifacthub.io page](https://artifacthub.io/packages/helm/k8s-at-home/ombi)<br>
