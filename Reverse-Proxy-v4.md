@@ -86,11 +86,14 @@ This configuration is if you want to run a subdirectory configuration. Note, Omb
     # Basic Proxy Config
     proxy_set_header Host $host:$server_port;
     proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header X-Forwarded-Host $server_name
     proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
     proxy_set_header X-Forwarded-Proto https;
     proxy_redirect  http://  $scheme://;
     proxy_http_version 1.1;
-    proxy_set_header Connection "";
+    proxy_set_header Upgrade $http_upgrade;
+    proxy_set_header Connection "upgrade";
     proxy_cache_bypass $cookie_session;
     proxy_no_cache $cookie_session;
     proxy_buffers 32 4k;
+    proxy_redirect http://<ip addr or hostname>::5000 https://$host;
