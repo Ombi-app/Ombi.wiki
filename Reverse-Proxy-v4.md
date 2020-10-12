@@ -96,4 +96,4 @@ This configuration is if you want to run a subdirectory configuration. Note, Omb
     proxy_cache_bypass $cookie_session;
     proxy_no_cache $cookie_session;
     proxy_buffers 32 4k;
-    proxy_redirect http://<ip addr or hostname>::5000 https://$host;
+    proxy_redirect http://<ip addr or hostname>:5000 https://$host;
