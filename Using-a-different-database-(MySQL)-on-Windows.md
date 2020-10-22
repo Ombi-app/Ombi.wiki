@@ -79,8 +79,8 @@ CREATE DATABASE IF NOT EXISTS `Ombi_Settings` DEFAULT CHARACTER SET utf8mb4 COLL
 CREATE DATABASE IF NOT EXISTS `Ombi_External` DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_bin;
 CREATE USER 'ombi'@'%' IDENTIFIED BY 'ombi';
 GRANT ALL PRIVILEGES ON `Ombi`.* TO 'ombi'@'%' WITH GRANT OPTION;
-GRANT ALL PRIVILEGES ON `OmbiSettings`.* TO 'ombi'@'%' WITH GRANT OPTION;
-GRANT ALL PRIVILEGES ON `OmbiExternal`.* TO 'ombi'@'%' WITH GRANT OPTION;
+GRANT ALL PRIVILEGES ON `Ombi_Settings`.* TO 'ombi'@'%' WITH GRANT OPTION;
+GRANT ALL PRIVILEGES ON `Ombi_External`.* TO 'ombi'@'%' WITH GRANT OPTION;
 ```
 Now we need to run that code! Click on the Lightning Bolt above the code.
 
