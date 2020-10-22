@@ -14,3 +14,4 @@ Refer to the [Notification Template Variables](https://github.com/tidusjar/Ombi/
 
 Extra tip: 
 You can disable posting of everyone to make it a bot only channel, and the webhook can still post.
+You can @ people by using: `<@{Alias}>`. Be sure their Discord alias is known in the user profile of Ombi under Alias.
