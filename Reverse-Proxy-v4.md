@@ -30,7 +30,6 @@ server {
 		gzip_disable "MSIE [1-6]\.";
     
     location / {
-        auth_request off;
         proxy_pass http://127.0.0.1:5000;
 	proxy_http_version 1.1;
 	proxy_set_header Upgrade $http_upgrade;
@@ -42,7 +41,6 @@ location /api {
 }
 # This allows access to the documentation for the api
 location /swagger {
-        auth_request off;
         proxy_pass http://127.0.0.1:5000;
 }
 }
