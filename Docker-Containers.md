@@ -2,12 +2,20 @@
 If you're running Ombi in a Docker container, then chances are you're running other services in one as well.<br>
 There are things to consider when doing this - primarily, how are your containers going to communicate with each other/other machines?<br>
 
-* [**Considerations**](https://github.com/tidusjar/Ombi/wiki/Docker-Containers#host-vs-bridge-networking)
-    * [NSSM Service](https://github.com/tidusjar/Ombi/wiki/Installation#install-as-a-service-with-nssm)
-    * [Windows Task Scheduler Service](https://github.com/tidusjar/Ombi/wiki/Installation#install-as-a-service-with-windows-task-scheduler)
-    * [Allowing Ombi through your firewall](https://github.com/tidusjar/Ombi/wiki/Installation#windows-firewall)
-* [**Linux**](https://github.com/tidusjar/Ombi/wiki/Installation#linux-systems)
- 
+* [**Installation**](https://github.com/tidusjar/Ombi/wiki/Docker-Containers#installation)
+    * [Direct Install](https://github.com/tidusjar/Ombi/wiki/Docker-Containers#direct-install)
+    * [Docker Compose](https://github.com/tidusjar/Ombi/wiki/Docker-Containers#dockker-compose)
+* [**Things to Consider**](https://github.com/tidusjar/Ombi/wiki/Docker-Containers#considerations)
+    * [Host vs Bridge Networking](https://github.com/tidusjar/Ombi/wiki/Docker-Containers#host-vs-bridge-networking)
+    * [Talking to other services/containers](https://github.com/tidusjar/Ombi/wiki/Docker-Containers#talking-to-other-services)
+    * [Finding a container IP](https://github.com/tidusjar/Ombi/wiki/Docker-Containers#finding-container-ip-address)
+
+# Installation
+## Direct Command
+
+## Docker Compose
+
+
 # Considerations
 
 ## Host vs Bridge Networking
