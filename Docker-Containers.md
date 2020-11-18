@@ -50,7 +50,7 @@ mkdir -p /opt/ombi/mysql/
   }
 }
 ```
-3. Create a "docker-compose-yml"-file in the folder from step 1 with this content:
+3. Create a "docker-compose.yml"-file in the folder from step 1 with this content:
 ```
 ---
 version: "2"
