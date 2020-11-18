@@ -3,8 +3,8 @@ If you're running Ombi in a Docker container, then chances are you're running ot
 There are things to consider when doing this - primarily, how are your containers going to communicate with each other/other machines?<br>
 
 * [**Installation**](https://github.com/tidusjar/Ombi/wiki/Docker-Containers#installation)
-    * [Direct Install](https://github.com/tidusjar/Ombi/wiki/Docker-Containers#direct-install)
-    * [Docker Compose](https://github.com/tidusjar/Ombi/wiki/Docker-Containers#dockker-compose)
+    * [Direct Install](https://github.com/tidusjar/Ombi/wiki/Docker-Containers#direct-command)
+    * [Docker Compose](https://github.com/tidusjar/Ombi/wiki/Docker-Containers#docker-compose)
 * [**Things to Consider**](https://github.com/tidusjar/Ombi/wiki/Docker-Containers#considerations)
     * [Host vs Bridge Networking](https://github.com/tidusjar/Ombi/wiki/Docker-Containers#host-vs-bridge-networking)
     * [Talking to other services/containers](https://github.com/tidusjar/Ombi/wiki/Docker-Containers#talking-to-other-services)
@@ -12,8 +12,21 @@ There are things to consider when doing this - primarily, how are your container
 
 # Installation
 ## Direct Command
+If you just want Ombi to run, it's entirely possible to do this without having to do much actual configuration.<br>
+You'll (ideally) need a location mounted for Ombi to put config files (`/opt/ombi/config/` tends to be a good option on linux based systems).<br>
+To create the folder and run Ombi on port 3579 (the default for v4), run the following from the terminal/shell:<br>
+```
+mkdir -p /opt/ombi/config/
+
+docker run -d --name=ombi -p 3579:3579 --restart=unless-stopped -v /opt/ombi/config:/config linuxserver/ombi:v4-preview
+```
+This will create the folder and a container named "ombi" that you can then manage like any other docker container.<br>
+If you wish to use mysql as a database for ombi, then you'll need to create a "database.json" file in the config folder created before.<br>
+Details for the file can be found [here](https://github.com/tidusjar/Ombi/wiki/Using-a-different-database).
 
 ## Docker Compose
+_Coming soon_
+
 
 
 # Considerations
