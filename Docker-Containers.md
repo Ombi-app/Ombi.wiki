@@ -45,11 +45,14 @@ To access the service from outside of the Docker *__host__*, you'd browse to the
 ## Talking to Other Services
 If you have an Ombi container, and a Sonarr container (or Radarr/Lidarr/CouchPotato etc), then these services will all need to talk to each other.<br>
 If you've configured your containers to use __host__ networking, then all you'll need to do is use the LAN IP of the Docker *__host__* as the IP of the service.<br>
-However, if you've used __bridge__, then you can use the *__container__* IP instead (as this stays inside the virtual network that the *__host__* created for all the containers to communicate via).<br>
-If the Sonarr *__container__* is on 172.17.0.17, then you put that in as the address for Ombi to talk to Sonarr on. This will avoid any issues with NAT that could occur.<br>
+However, if you've used __bridge__, then you can use either the *__container__* IP or the *__container__* name instead (as this stays inside the virtual network that the *__host__* created for all the containers to communicate via).<br>
+For example, if you have a Sonarr *__container__* named "sonarr" that has an IP of 172.17.0.17, then you could either enter "sonarr" or "172.17.0.17" as the address for Ombi to reach Sonarr.<br>
+
+
 
 ## Finding Container IP address
-If you want to get the container IP, then you'll need to query docker for it. Most GUI options for Docker will report it (Portainer is a good one).<br>
+If you want to get the container IP, then you'll need to query docker for it.<br>
+Most GUI options for Docker will report it (Portainer is a good one).<br>
 If you prefer the CLI/console/bash/shell, then you can inspect the container that way with the below command:
 ```` bash
 docker inspect <container name> | grep "IPAddress"
