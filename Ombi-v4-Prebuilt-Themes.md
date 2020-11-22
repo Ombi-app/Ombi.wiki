@@ -1,4 +1,4 @@
-## OmbiFlix Prebuilt Theme
+### OmbiFlix Prebuilt Themes
 
 [OmbiFlix Dark (coming soon)]()
 
