@@ -52,7 +52,7 @@ jeroenpeeters/docker-ssh
 5. once ssh into container run this to get to the directory `sudo nano /opt/ombi/ClientApp/dist/index.html`
 6. Make the below edits to the file. Add `<link rel="stylesheet" href="CustomCSS.css">` right under `<link rel="stylesheet" href="styles.4d16b0dc8c12c7d965e8.css"><link rel="stylesheet" href="main.8ae492ffa0cbafb195ba.css">` and before `</head>`
 7. CTRL+ O and then CTRL+X
-8. Now run this command `touch CustomCSS.css`
+8. Now run this command `touch /opt/ombi/ClientApp/dist/CustomCSS.css`
 9. Now edit your new CSS `nano /opt/ombi/ClientApp/dist/CustomCSS.css`
 10. Edit Your CSS to your liking
 11. Success and Rejoice
