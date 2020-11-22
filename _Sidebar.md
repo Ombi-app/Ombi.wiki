@@ -31,7 +31,7 @@
 [-Slack](https://github.com/tidusjar/Ombi/wiki/Slack-Notification-Settings)<br> 
 [-Telegram](https://github.com/tidusjar/Ombi/wiki/Telegram-Notifications)<br> 
 [-Notification Variables](https://github.com/tidusjar/Ombi/wiki/Notification-Template-Variables)<br> 
-**Customizing Ombi v4**<br>
+**Ombi v4 Styling**<br>
 [-Ombi v4 Inline CSS Hotfix](https://github.com/tidusjar/Ombi/wiki/Ombi-v4-Inline-CSS-Hotfix)<br> 
 [-Ombi v4 Customizing CSS](https://github.com/tidusjar/Ombi/wiki/Ombi-v4-Customizing-CSS)<br>
 [-Ombi v4 Prebuilt Themes (Coming Soon)]()<br>
