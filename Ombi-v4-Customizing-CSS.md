@@ -136,12 +136,11 @@ display: none;
 }
 ```
 
-I will be adding more soon. I will be also uploading a custom Theme that is netflix inspired please watch out for that. I will put in here once done.
-
-**Please thank all the people posting there custom CSS and the people below. Not all of these are mine and im giving credit when due.**
-
 ## Contributors
 
+**I will be adding more soon. I will be also uploading a custom Theme that is netflix inspired please watch out for that. I will put in here once done.**
+
+**Please thank all the people posting there custom CSS and the people below. Not all of these are mine and im giving credit when due.**
 ### Reddit
 [sokotaro](https://www.reddit.com/user/sokotaro/)
 * Remove Sign In with Ombi
