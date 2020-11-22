@@ -1,4 +1,4 @@
-# Ombi v4 Inline CSS Hotfix
+## Important to Know Before Starting
 
 **Important Note: Currently Ombi v4 inline CSS is not working to fix please do the below. There are two options either a docker install or Regular Baremetal install Please choose the one that suits you.**
 
