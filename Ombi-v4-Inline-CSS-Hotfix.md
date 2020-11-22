@@ -57,3 +57,13 @@ jeroenpeeters/docker-ssh
 10. Edit Your CSS to your liking
 11. Success and Rejoice
 ***
+
+## Contributors
+
+**I will be adding more soon. I will be also uploading a custom Theme that is netflix inspired please watch out for that. I will put in here once done.**
+
+**Please thank all the people posting there custom CSS and the people below. Not all of these are mine and im giving credit when due.**
+
+### Github
+[Cookie-Monster-Coder](https://github.com/Cookie-Monster-Coder)
+* Ombi v4 Inline CSS Hotfix
