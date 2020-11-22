@@ -14,7 +14,7 @@ IE. if were using my example of where its install it would be
 `C:/ombi/ClientApp/dist/`
 3. Open the file index.html in your preferred editor and make the edit below. Add `<link rel="stylesheet" href="CustomCSS.css">` right under `<link rel="stylesheet" href="styles.4d16b0dc8c12c7d965e8.css"><link rel="stylesheet" href="main.8ae492ffa0cbafb195ba.css">` and before `</head>`
 4. Save and Close the Document
-5. Go back to directory C:/ombi/ClientApp/dist/
+5. Go back to directory `C:/ombi/ClientApp/dist/`
 6. Right click in the folder and select on the dropdown for new
 Then select text document
 7. It should make a document in the folder ready for it to be name name it CustomCSS.css
@@ -32,7 +32,7 @@ You should get a prompt telling you do you want to change this file type select 
 `sudo nano /opt/ombi/ClientApp/dist/index.html`
 4. Add `<link rel="stylesheet" href="CustomCSS.css">` right under `<link rel="stylesheet" href="styles.4d16b0dc8c12c7d965e8.css"><link rel="stylesheet" href="main.8ae492ffa0cbafb195ba.css">` and before `</head>`
 5. CTRL+O to save and CTRL+X to exit
-6. Now run this command `touch CustomCSS.css`
+6. Now run this command `touch /opt/ombi/ClientApp/dist/CustomCSS.css`
 7. Now edit your new CSS `nano /opt/ombi/ClientApp/dist/CustomCSS.css`
 8. Edit Your CSS to your liking
 9. Please continue to the Custom CSS Section for more CSS edits
