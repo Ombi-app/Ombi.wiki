@@ -13,7 +13,7 @@ Welcome to the Ombi wiki! Please note the wiki is maintained by TidusJar and the
 * [Authentication](https://github.com/tidusjar/Ombi/wiki/Authentication-Settings)<br> 
 * [Customization](https://github.com/tidusjar/Ombi/wiki/Customization-Settings)<br>
 * [Ombi V4 CSS Hotfix](https://github.com/tidusjar/Ombi/wiki/Ombi-v4-Inline-CSS-Hotfix)<br>
-* [Ombi v4 Custom CSS] (https://github.com/tidusjar/Ombi/wiki/Ombi-v4-Customizing-CSS)<br>
+* [Ombi v4 Custom CSS](https://github.com/tidusjar/Ombi/wiki/Ombi-v4-Customizing-CSS)<br>
 * [DogNzb](https://github.com/tidusjar/Ombi/wiki/DogNzb-Settings)<br>
 * [Issues](https://github.com/tidusjar/Ombi/wiki/Issue-Settings)<br> 
 * [Jobs/Tasks/Schedules](https://github.com/tidusjar/Ombi/wiki/Jobs-Tasks-Schedules)<br> 
