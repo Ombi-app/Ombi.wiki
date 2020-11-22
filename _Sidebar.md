@@ -34,7 +34,7 @@
 **Ombi v4 Styling**<br>
 [-Ombi v4 Inline CSS Hotfix](https://github.com/tidusjar/Ombi/wiki/Ombi-v4-Inline-CSS-Hotfix)<br> 
 [-Ombi v4 Customizing CSS](https://github.com/tidusjar/Ombi/wiki/Ombi-v4-Customizing-CSS)<br>
-[-Ombi v4 Prebuilt Themes (Coming Soon)]()<br>
+[-Ombi v4 Prebuilt Themes](https://github.com/tidusjar/Ombi/wiki/Ombi-v4-Prebuilt-Themes)<br>
 **Information**<br> 
 [-API](https://github.com/tidusjar/Ombi/wiki/Api-Information)<br> 
 [-Building V4](https://github.com/tidusjar/Ombi/wiki/Building-V4)<br> 
