@@ -11,8 +11,6 @@
 [-All the *Arrs (Sonarr etc)](https://github.com/tidusjar/Ombi/wiki/Arr-Settings)<br>
 [-Authentication](https://github.com/tidusjar/Ombi/wiki/Authentication-Settings)<br> 
 [-Customization](https://github.com/tidusjar/Ombi/wiki/Customization-Settings)<br>
-[-Ombi v4 Inline CSS Hotfix](https://github.com/tidusjar/Ombi/wiki/Ombi-v4-Inline-CSS-Hotfix)<br> 
-[-Ombi v4 Customizing CSS](https://github.com/tidusjar/Ombi/wiki/Ombi-v4-Customizing-CSS)<br>
 [-DogNzb](https://github.com/tidusjar/Ombi/wiki/DogNzb-Settings)<br>
 [-Issues](https://github.com/tidusjar/Ombi/wiki/Issue-Settings)<br> 
 [-Jobs/Tasks/Schedules](https://github.com/tidusjar/Ombi/wiki/Jobs-Tasks-Schedules)<br> 
@@ -43,3 +41,5 @@
 [-Startup Parameters](https://github.com/tidusjar/Ombi/wiki/Startup-Parameters)<br> 
 [-Translations](https://github.com/tidusjar/Ombi/wiki/Translations)<br> 
 [-User Roles](https://github.com/tidusjar/Ombi/wiki/User-Roles)
+[-Ombi v4 Inline CSS Hotfix](https://github.com/tidusjar/Ombi/wiki/Ombi-v4-Inline-CSS-Hotfix)<br> 
+[-Ombi v4 Customizing CSS](https://github.com/tidusjar/Ombi/wiki/Ombi-v4-Customizing-CSS)<br>
