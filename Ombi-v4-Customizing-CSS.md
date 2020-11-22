@@ -1,5 +1,3 @@
-# Ombi v4 Customizing CSS
-
 ## Hotfix for Inline CSS on Ombi v4
 
 **IMPORTANT Note: Please Read and execute the following instructions**
