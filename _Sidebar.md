@@ -21,7 +21,7 @@
 [-Update](https://github.com/tidusjar/Ombi/wiki/Update-Settings)<br> 
 [-User Import](https://github.com/tidusjar/Ombi/wiki/User-Importer-Settings)<br> 
 [-Voting](https://github.com/tidusjar/Ombi/wiki/Vote-Settings)<br> 
-[**Notifications**]<br> 
+**Notifications**<br> 
 [-Roles & Notifications](https://github.com/tidusjar/Ombi/wiki/Roles-and-Notifications)<br> 
 [-Discord](https://github.com/tidusjar/Ombi/wiki/Discord-Notification-Settings)<br> 
 [-Email](https://github.com/tidusjar/Ombi/wiki/Email-Notification-Settings)<br> 
@@ -31,11 +31,11 @@
 [-Slack](https://github.com/tidusjar/Ombi/wiki/Slack-Notification-Settings)<br> 
 [-Telegram](https://github.com/tidusjar/Ombi/wiki/Telegram-Notifications)<br> 
 [-Notification Variables](https://github.com/tidusjar/Ombi/wiki/Notification-Template-Variables)<br> 
-[**Customizing Ombi v4**]<br>
+**Customizing Ombi v4**<br>
 [-Ombi v4 Inline CSS Hotfix](https://github.com/tidusjar/Ombi/wiki/Ombi-v4-Inline-CSS-Hotfix)<br> 
 [-Ombi v4 Customizing CSS](https://github.com/tidusjar/Ombi/wiki/Ombi-v4-Customizing-CSS)<br>
-[-Ombi v4 Prebuilt Themes](coming soon)
-[**Information**]<br> 
+[-Ombi v4 Prebuilt Themes (Coming Soon)]()<br>
+**Information**<br> 
 [-API](https://github.com/tidusjar/Ombi/wiki/Api-Information)<br> 
 [-Building V4](https://github.com/tidusjar/Ombi/wiki/Building-V4)<br> 
 [-Common Errors](https://github.com/tidusjar/Ombi/wiki/Common-Errors)<br> 
