@@ -11,7 +11,9 @@ Welcome to the Ombi wiki! Please note the wiki is maintained by TidusJar and the
 [**Settings**](https://github.com/tidusjar/Ombi/wiki/Settings)<br>
 * [All the *Arrs (Sonarr etc)](https://github.com/tidusjar/Ombi/wiki/Arr-Settings)<br>
 * [Authentication](https://github.com/tidusjar/Ombi/wiki/Authentication-Settings)<br> 
-* [Customization](https://github.com/tidusjar/Ombi/wiki/Customization-Settings)<br> 
+* [Customization](https://github.com/tidusjar/Ombi/wiki/Customization-Settings)<br>
+* [Ombi V4 CSS Hotfix](https://github.com/tidusjar/Ombi/wiki/Ombi-v4-Inline-CSS-Hotfix)
+* [Ombi v4 Custom CSS (coming soon)] (Coming Soon)
 * [DogNzb](https://github.com/tidusjar/Ombi/wiki/DogNzb-Settings)<br>
 * [Issues](https://github.com/tidusjar/Ombi/wiki/Issue-Settings)<br> 
 * [Jobs/Tasks/Schedules](https://github.com/tidusjar/Ombi/wiki/Jobs-Tasks-Schedules)<br> 
