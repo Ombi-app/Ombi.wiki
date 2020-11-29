@@ -10,6 +10,7 @@ e.g. Password reset email - we use the Application URL to take them to a page wh
 
 ## Custom Logo
 This is used for the Login Page, Landing Page and also any notifications that we send a logo e.g. Email Notifications
+
 format: `http://url.to.picture/`
 
 ## Custom CSS  
