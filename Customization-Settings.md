@@ -11,7 +11,8 @@ e.g. Password reset email - we use the Application URL to take them to a page wh
 ## Custom Logo
 This is used for the Login Page, Landing Page and also any notifications that we send a logo e.g. Email Notifications
 
-format: `http://url.to.picture/`
+#### Format:
+`http://url.to.picture/`
 
 ## Custom CSS  
 You are able to provide your own CSS file, please note it requires a MIME type of `text/css` or the browser will not load it as a stylesheet.
