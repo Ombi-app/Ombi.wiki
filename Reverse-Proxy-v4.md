@@ -60,7 +60,7 @@ You would only need to install/support a certificate for **www.somedomain.com**.
 
 **Important note that you should use extreme care when exposing services to the internet**
 
-This configuration is if you want to run a subdirectory configuration. Note, Ombi must be started with the _--baseurl /ombi_ option
+This configuration is if you want to run a subdirectory configuration. Note, Ombi must be started with the `--baseurl /ombi` option
 
 ### Location Block
     location /ombi {
