@@ -44,5 +44,5 @@
 [v4 Reverse Proxy (WIP)](https://github.com/tidusjar/Ombi/wiki/Reverse-Proxy-v4)<br>
 [-Startup Parameters](https://github.com/tidusjar/Ombi/wiki/Startup-Parameters)<br> 
 [-Translations](https://github.com/tidusjar/Ombi/wiki/Translations)<br> 
-[-User Roles](https://github.com/tidusjar/Ombi/wiki/User-Roles)
+[-User Roles](https://github.com/tidusjar/Ombi/wiki/User-Roles)<br> 
 [-Backups](https://github.com/tidusjar/Ombi/wiki/Backups)
