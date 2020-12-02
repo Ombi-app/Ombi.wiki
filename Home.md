@@ -50,4 +50,5 @@ Welcome to the Ombi wiki! Please note the wiki is maintained by TidusJar and the
 * [Startup Parameters](https://github.com/tidusjar/Ombi/wiki/Startup-Parameters)<br> 
 * [Translations](https://github.com/tidusjar/Ombi/wiki/Translations)<br> 
 * [User Roles](https://github.com/tidusjar/Ombi/wiki/User-Roles)
+* [Backups](https://github.com/tidusjar/Ombi/wiki/Backups)
 <!-- end of the list --><br>
