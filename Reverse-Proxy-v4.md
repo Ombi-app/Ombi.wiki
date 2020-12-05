@@ -68,6 +68,15 @@ This configuration is if you want to run a subdirectory configuration. Note, Omb
        include /etc/nginx/proxy.conf;
     }
 
+    # This allows access to the actual api
+    location /ombi/api {
+       proxy_pass http://<ip addr or hostname>:5000;
+    }
+    # This allows access to the documentation for the api
+    location /ombi/swagger {
+        proxy_pass http://<ip addr or hostname>:5000;
+    }
+
 ### proxy.conf
     client_max_body_size 10m;
     client_body_buffer_size 128k;
