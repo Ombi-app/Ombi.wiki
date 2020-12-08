@@ -46,20 +46,18 @@ If you are running docker, place these files into the folder you've passed into 
 
 # Windows
 
-1. Download the latest `windows.zip`  @ https://github.com/tidusjar/Ombi/releases/latest for stable or use 
-  https://ci.appveyor.com/project/tidusjar/requestplex/branch/develop/artifacts for develop.
-1. Right click > Properties > Unblock
-1. Extract the zip to your preferred directory. **DO NOT** place in the "Program Files" or "ProgramData" folders as the Ombi database will be locked.
-1. Run Ombi.exe
+1. Download the latest `win10-xxx.zip` (x64 or x86 depends on your system) from https://github.com/tidusjar/ombi.releases/releases
+2. Right click > Properties > Unblock
+3. Extract the zip to your preferred directory. **DO NOT** place in the "Program Files" or "ProgramData" folders as the Ombi database will be locked.
+4. Run Ombi.exe
 
 ### Install as a Service with NSSM
 (This is the preferred method on Windows)
 
-1. Download the latest `windows.zip`  @ https://github.com/tidusjar/Ombi/releases/latest for stable or use 
-  https://ci.appveyor.com/project/tidusjar/requestplex/branch/develop/artifacts for develop.
-1. Right click > Properties > Unblock
-1. Extract the zip to your preferred directory. **DO NOT** place in the "Program Files" or "ProgramData" folders as the Ombi database will be locked.
-1. Use [NSSM](https://nssm.cc/) to manage Ombi. Extract either the 32-/64-bit version to *C:\Windows\system32*. Open command prompt as an Administrator and type *nssm install Ombi*. Use one of the following settings depending on whether you want to keep or change the default port.
+1. Download the latest `win10-xxx.zip` (x64 or x86 depends on your system) from https://github.com/tidusjar/ombi.releases/releases
+2. Right click > Properties > Unblock
+3. Extract the zip to your preferred directory. **DO NOT** place in the "Program Files" or "ProgramData" folders as the Ombi database will be locked.
+4. Use [NSSM](https://nssm.cc/) to manage Ombi. Extract either the 32-/64-bit version to *C:\Windows\system32*. Open command prompt as an Administrator and type *nssm install Ombi*. Use one of the following settings depending on whether you want to keep or change the default port.
 
 ### Standard Setup
 Be sure to adjust directories to your Ombi install location
@@ -354,7 +352,7 @@ Generation complete.
 
 # macOS
 
-1. Download the latest macOS [release](https://github.com/tidusjar/Ombi/releases) `osx.tar.gz`
+1. Download the latest osx [release](https://github.com/tidusjar/ombi.releases/releases) `osx-x64.tar.gz`
 1. Extract to the desired location
 1. Rename the extracted folder to `ombi`
 1. Launch Terminal
@@ -374,6 +372,7 @@ The Ombi team do not currently maintain any Docker containers directly.<br>
 
 However, there are a number of them available, maintained by various members of the community.<br>
 linuxserver.io update their image the most up-to-date, and they have pretty comprehensive instructions for installation. See the page for their image [here](https://hub.docker.com/r/linuxserver/ombi/).<br>
+We currently recommended using the tag `v4-preview` until they shift v4 to the `latest` tag.
 
 If you are considering running Ombi in a container, and are unfamiliar with how Docker works, please see [Things to consider with Docker](https://github.com/tidusjar/Ombi/wiki/Docker-Containers) to (hopefully) help clear up some things with how networking and access works with a Docker system.
 
