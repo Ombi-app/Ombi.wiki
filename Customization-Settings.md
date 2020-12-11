@@ -15,7 +15,9 @@ This is used for the Login Page, Landing Page and also any notifications that we
 `http://url.to.picture/`
 
 ## Custom CSS  
-You are able to provide your own CSS file, please note it requires a MIME type of `text/css` or the browser will not load it as a stylesheet.
+You are able to provide your own CSS file. Please note it requires a MIME type of `text/css` or the browser will not load it as a stylesheet.<br>
+You are also able to load the CSS into the Custom CSS box directly, which will save it in the database.<br>
+You can find some common customisations under [V4 Custom Themes](https://github.com/tidusjar/Ombi/wiki/Ombi-v4-Custom-Themes)
 
 ## Custom Donation
 We have the ability to set a custom donation url and message, this will be displayed to all users unlike the ombi donation message.
