@@ -13,8 +13,9 @@ Radarr: `https://app.example.com/radarr`<br>
 This tells Ombi whether to use this service or not. Don't run the service? Don't enable it.<br>
 
 ## V3 (tickbox)
-This is a Sonarr thing.<br>
-Currently Sonarr is in the process of migrating from V2 to V3, and is actively maintaining both versions. If you're running V3, tick this, otherwise leave it blank.<br>
+Currently Sonarr is in the process of migrating from V2 to V3, and is actively maintaining both versions.<br>
+Radarr have already made V3 their 'release' version.<br>
+If you're running the V3 release of either of these things, tick this (in the relevant page), otherwise leave it blank.<br>
 
 ## Hostname
 This is the address you use to connect to the service. If it's running on the same machine as Ombi, localhost usually works.<br>
