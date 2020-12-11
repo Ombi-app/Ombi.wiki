@@ -35,11 +35,6 @@ Welcome to the Ombi wiki! Please note the wiki is maintained by TidusJar and the
 * [Whatsapp/Twilio](https://github.com/tidusjar/Ombi/wiki/twilio)<br> 
 * [Notification Variables](https://github.com/tidusjar/Ombi/wiki/Notification-Template-Variables)
 <!-- end of the list --><br>
-**Customizing Ombi v4**<br>
-* [Ombi V4 CSS Hotfix](https://github.com/tidusjar/Ombi/wiki/Ombi-v4-Inline-CSS-Hotfix)<br>
-* [Ombi v4 Custom CSS](https://github.com/tidusjar/Ombi/wiki/Ombi-v4-Customizing-CSS)<br>
-* [Ombi Custom Prebuilt Themes](https://github.com/tidusjar/Ombi/wiki/Ombi-v4-Prebuilt-Themes)<br>
-<!-- end of the list --><br>
 **Information**<br> 
 * [API](https://github.com/tidusjar/Ombi/wiki/Api-Information)<br> 
 * [Building V4](https://github.com/tidusjar/Ombi/wiki/Building-V4)<br> 
