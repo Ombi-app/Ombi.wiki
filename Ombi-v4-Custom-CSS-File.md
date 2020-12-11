@@ -14,12 +14,3 @@ Add `<link rel="stylesheet" href="CustomCSS.css">` right under `<link rel="style
 7. Edit this CSS to your liking.
 8. Save and refresh your Ombi browser window without cache (usually ctrl+F5).
 ***
-
-## Contributors
-
-**I will be adding more soon. I will be also uploading a custom Theme that is netflix inspired please watch out for that. I will put in here once done.**
-
-**Please thank all the people posting there custom CSS and the people below. Not all of these are mine and im giving credit when due.**
-
-### Github
-[Cookie-Monster-Coder](https://github.com/Cookie-Monster-Coder)
