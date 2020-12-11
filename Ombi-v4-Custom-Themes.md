@@ -1,9 +1,3 @@
-## Hotfix for Inline CSS on Ombi v4
-
-**IMPORTANT Note: Please Read and execute the following instructions**
-
-[Ombi v4 Inline CSS Hotfix](https://github.com/tidusjar/Ombi/wiki/Ombi-v4-Inline-CSS-Hotfix)
-
 ## Dark and Light Theme Defaults
 
 ### Make Ombi Dark Mode with Red Default:
@@ -136,9 +130,7 @@ display: none;
 
 ## Contributors
 
-**I will be adding more soon. I will be also uploading a custom Theme that is netflix inspired please watch out for that. I will put in here once done.**
-
-**Please thank all the people posting there custom CSS and the people below. Not all of these are mine and im giving credit when due.**
+**Please thank all the people posting their custom CSS and the people below. Most of these are from the community at large, so credit where credit is due.**
 ### Reddit
 [sokotaro](https://www.reddit.com/user/sokotaro/)
 * Remove Sign In with Ombi
@@ -153,7 +145,3 @@ display: none;
 
 [zimreapers](https://www.reddit.com/user/zimreapers/)
 * Hide Movies,TV-Shows,and Music Tabs
-
-### Github
-[Cookie-Monster-Coder](https://github.com/Cookie-Monster-Coder)
-* Ombi v4 Inline CSS Hotfix
