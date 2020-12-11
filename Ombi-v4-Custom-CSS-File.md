@@ -23,4 +23,3 @@ Add `<link rel="stylesheet" href="CustomCSS.css">` right under `<link rel="style
 
 ### Github
 [Cookie-Monster-Coder](https://github.com/Cookie-Monster-Coder)
-* Ombi v4 Inline CSS Hotfix
