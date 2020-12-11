@@ -43,6 +43,6 @@
 [-User Roles](https://github.com/tidusjar/Ombi/wiki/User-Roles)<br> 
 [-Backups](https://github.com/tidusjar/Ombi/wiki/Backups)<br>
 **Archive**<br>
-[-Ombi v4 Inline CSS Hotfix](https://github.com/tidusjar/Ombi/wiki/Ombi-v4-Inline-CSS-Hotfix)<br> 
+[-Ombi v4 Inline CSS](https://github.com/tidusjar/Ombi/wiki/Ombi-v4-Custom-CSS-File)<br> 
 [-Ombi v4 Customizing CSS](https://github.com/tidusjar/Ombi/wiki/Ombi-v4-Customizing-CSS)<br>
 [-Ombi v4 Prebuilt Themes](https://github.com/tidusjar/Ombi/wiki/Ombi-v4-Prebuilt-Themes)<br>
