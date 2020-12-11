@@ -353,12 +353,15 @@ Generation complete.
 # macOS
 
 1. Download the latest osx [release](https://github.com/tidusjar/ombi.releases/releases) `osx-x64.tar.gz`
-1. Extract to the desired location
-1. Rename the extracted folder to `ombi`
+1. Extract the contents to the desired location (we suggest something like /opt/Ombi/)
 1. Launch Terminal
-1. `cd` to the path of the folder (e.g. `cd /Users/“username”/Downloads/ombi`)
+1. `cd` to the path of the folder (e.g. `cd /opt/Ombi`)
 1. Execute `./Ombi`. Process should load. 
 1. Ombi should now be reachable at localhost:5000
+
+**Startup**<br>
+To have Ombi run at startup, add `RunAtLoad WorkingDirectory /opt/Ombi` to the command.<br>
+i.e.  `/opt/Ombi/Ombi RunAtLoad WorkingDirectory /opt/Ombi`
 
 **_Note: macOS Catalina has strengthened Gatekeeper. <br>
 As a result, allowing apps from 'unverified' sources is now a hidden option. <br>
