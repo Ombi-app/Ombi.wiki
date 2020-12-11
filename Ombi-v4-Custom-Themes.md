@@ -141,7 +141,10 @@ display: none;
 * Default Dark Theme
 
 [bigworm50](https://www.reddit.com/user/bigworm50/)
-*Custom Colored UI
+* Custom Colored UI
 
 [zimreapers](https://www.reddit.com/user/zimreapers/)
 * Hide Movies,TV-Shows,and Music Tabs
+### Github
+[DevilsCoder](https://github.com/DevilsDesigns/)
+* [OmbiFlix Dark Netflix Clone](https://github.com/DevilsDesigns/OmbiFlix-Themes)
