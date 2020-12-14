@@ -81,6 +81,14 @@ height: 5px;
 
 **Note: I only wanted users to see "Sign in with Plex" option. This css mod attempts to hide the "Sign in with Ombi" option but does not disable it. A user could inspect the HTML element and "unhide" the ombi login option, but my hope is "out of sight == out of mind".**
 
+V3:
+```
+.login-buttons button:nth-of-type(1) {
+  display:none;
+}
+```
+
+V4:
 ```
 button#sign-in{
 display:none;
