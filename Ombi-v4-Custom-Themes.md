@@ -82,8 +82,8 @@ height: 5px;
 **Note: I only wanted users to see "Sign in with Plex" option. This css mod attempts to hide the "Sign in with Ombi" option but does not disable it. A user could inspect the HTML element and "unhide" the ombi login option, but my hope is "out of sight == out of mind".**
 
 ```
-button.mat-focus-indicator.ng-tns-c126-0.mat-raised-button.mat-button-base.mat-primary {
-    display: none;
+button#sign-in{
+display:none;
 }
 ```
 ***
