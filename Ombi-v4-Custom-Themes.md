@@ -53,8 +53,8 @@ height: 5px;
 ```
 ***
 
-## Remove "Sign in with Ombi" (Only "Sign in with Plex")
-
+## Remove "Sign in with Ombi"
+(Only show "Sign in with Plex")<br>
 **Note:** This css mod hides the "Sign in with Ombi" option (but does not disable it). A user _could_ inspect the HTML element and "unhide" the ombi login option, but the hope is "out of sight == out of mind".
 
 V3:
