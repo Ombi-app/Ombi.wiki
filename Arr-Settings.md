@@ -17,6 +17,12 @@ Currently Sonarr is in the process of migrating from V2 to V3, and is actively m
 Radarr have already made V3 their 'release' version.<br>
 If you're running the V3 release of either of these things, tick this (in the relevant page), otherwise leave it blank.<br>
 
+## Scan for Availability (tickbox)
+This option will allow Ombi to sync with the Arrs to check for availability. If you have your Plex sync set up, you won't have to use this.<br>
+
+## Do not search for Movies (tickbox)
+When a movie/serie gets requested and approved, it will be added as unmonitored to the Arrs. So it will not auto download.
+
 ## Hostname
 This is the address you use to connect to the service. If it's running on the same machine as Ombi, localhost usually works.<br>
 If you're running the services (and Ombi itself) in docker containers, you could use the [container IP](https://github.com/tidusjar/Ombi/wiki/Docker-Containers).<br>
