@@ -18,7 +18,7 @@ Radarr have already made V3 their 'release' version.<br>
 If you're running the V3 release of either of these things, tick this (in the relevant page), otherwise leave it blank.<br>
 
 ## Scan for Availability (tickbox)
-This option will allow Ombi to sync with the Arrs to check for availability. If you have your Plex sync set up, you won't have to use this.<br>
+This option will allow Ombi to sync with the Arrs to check for availability. If you have set up your Plex (or Emby) sync to detect what is available you won't have to use this.<br>
 
 ## Do not search for Movies (tickbox)
 When a movie/serie gets requested and approved, it will be added as unmonitored to the Arrs. So it will not auto download.
