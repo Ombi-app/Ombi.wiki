@@ -3,6 +3,7 @@ This example i'll be using VSCode to edit the frontend
 1. Clone the repo
 1. Change branch to `feature/v4`
 1. Install the .net core SDK (latest) https://dotnet.microsoft.com/download
+1. Install [NodeJS](https://nodejs.org/en/download/)
 1. Install [Yarn](https://yarnpkg.com/en/)
 1. Set the env variable to development `$export ASPNETCORE_Environment=Development` or `$env:ASPNETCORE_ENVIRONMENT = "Development"` in Powershell 
 1. Go to ~/src/Ombi in the command line and run `dotnet run -- --host http://*:3577`
