@@ -1,0 +1,1 @@
+The wiki is dead! Long live [the wiki!](https://docs.ombi.app)
